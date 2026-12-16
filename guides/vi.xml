@@ -1,415 +1,519 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261214">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261216">
 <channel id="VN1#HTV7.HD.vn"><display-name>HTV7 HD</display-name></channel>
 <channel id="VN1#HTV9.HD.vn"><display-name>HTV9 HD</display-name></channel>
 <channel id="VN1#HTV.Thể.thao.vn"><display-name>HTV Thể thao</display-name></channel>
 <channel id="VN1#VTV2.HD.vn"><display-name>VTV2 HD</display-name></channel>
 <channel id="VN1#VTV3.HD.vn"><display-name>VTV3 HD</display-name></channel>
 <channel id="VN1#VTV9.HD.vn"><display-name>VTV9 HD</display-name></channel>
-<programme start="20261214001000 +0000" stop="20261214003000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Hỏi bác sĩ chuyên khoa</title></programme>
-<programme start="20261214003000 +0000" stop="20261214010000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261214010000 +0000" stop="20261214013000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Dây tơ hồng</title></programme>
-<programme start="20261214013000 +0000" stop="20261214020000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thanh xuân tỏa sáng</title></programme>
-<programme start="20261214020000 +0000" stop="20261214023000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Bản lĩnh đối mặt</title></programme>
-<programme start="20261214023000 +0000" stop="20261214040000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">2 ngày 1 đêm</title></programme>
-<programme start="20261214040000 +0000" stop="20261214043000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chạm 5S - Không cần ồn ảo để được lắng nghe</title></programme>
-<programme start="20261214043000 +0000" stop="20261214050500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Studio H9 - Hẹn cuối tuần - Quản lý nghệ sĩ Phan Anh</title></programme>
-<programme start="20261214050500 +0000" stop="20261214053000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214053000 +0000" stop="20261214060000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tâm đầu ý hợp</title></programme>
-<programme start="20261214060000 +0000" stop="20261214061500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tâm đầu ý hợp</title></programme>
-<programme start="20261214061500 +0000" stop="20261214073000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sao nhập ngũ</title></programme>
-<programme start="20261214073000 +0000" stop="20261214081500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Việt Nam: Mày râu làm vợ - Tập 2</title></programme>
-<programme start="20261214081500 +0000" stop="20261214083000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Nghệ thuật &amp;amp; cuộc sống</title></programme>
-<programme start="20261214083000 +0000" stop="20261214091500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Việt Nam: Vó ngựa trời Nam - Tập 30</title></programme>
-<programme start="20261214091500 +0000" stop="20261214094000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Dây tơ hồng</title></programme>
-<programme start="20261214094000 +0000" stop="20261214110200 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Bản lĩnh đối mặt</title></programme>
-<programme start="20261214110200 +0000" stop="20261214112500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thể dục Aerobic</title></programme>
-<programme start="20261214112500 +0000" stop="20261214115500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261214115500 +0000" stop="20261214123000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sitcom: Gia đình là số 1 - Tập 196</title></programme>
-<programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261214130000 +0000" stop="20261214131500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Bác sĩ của bạn</title></programme>
-<programme start="20261214131500 +0000" stop="20261214132000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Đi khắp Việt Nam</title></programme>
-<programme start="20261214132000 +0000" stop="20261214141500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tranh tài đọ sức</title></programme>
-<programme start="20261214141500 +0000" stop="20261214144500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214144500 +0000" stop="20261214160000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
-<programme start="20261214160000 +0000" stop="20261214161500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Kiến thức cuộc sống - Dinh dưỡng cho phụ nữ tiền mãn kinh</title></programme>
-<programme start="20261214161500 +0000" stop="20261214163000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sitcom: Học viện Lala School - Phần 1 - Tập 17</title></programme>
-<programme start="20261214163000 +0000" stop="20261214164500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sức khỏe cho mọi người - Vaccin phòng bệnh</title></programme>
-<programme start="20261214164500 +0000" stop="20261214170000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Dấu ấn thương hiệu Việt</title></programme>
-<programme start="20261214170000 +0000" stop="20261214175000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Hàn Quốc: Lời hứa của tình yêu - Tập 16</title></programme>
-<programme start="20261214175000 +0000" stop="20261214180000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Món ngon mỗi ngày</title></programme>
-<programme start="20261214180000 +0000" stop="20261214183000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261214183000 +0000" stop="20261214190000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Thái Lan: Thần Chết biết yêu - Tập 35</title></programme>
-<programme start="20261214190000 +0000" stop="20261214194500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Trung Quốc: Mật mã nụ cười - Tập 29</title></programme>
-<programme start="20261214194500 +0000" stop="20261214195000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thị trường 365</title></programme>
-<programme start="20261214195000 +0000" stop="20261214210000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chuyện bốn mùa - Vũ khúc trên biển</title></programme>
-<programme start="20261214210000 +0000" stop="20261214211500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">A Bạn đây rồi - Trend Giáng sinh</title></programme>
-<programme start="20261214211500 +0000" stop="20261214223000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
-<programme start="20261214223000 +0000" stop="20261214224500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phóng sự - Hội tụ phương Nam</title></programme>
-<programme start="20261214224500 +0000" stop="20261214233000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Đài Loan: Bà trùm - Tập 2</title></programme>
-<programme start="20261214233000 +0000" stop="20261214234500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sức khỏe 24 giờ</title></programme>
-<programme start="20261214234500 +0000" stop="20261215003000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Việt Nam: Trinh thám nghiệp dư - Tập 23</title></programme>
-<programme start="20261215003000 +0000" stop="20261215010000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261215010000 +0000" stop="20261215013000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Vén màn bí ẩn</title></programme>
-<programme start="20261215013000 +0000" stop="20261215020000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim Việt đặc sắc: Nhà bạc tỷ - Tập 19</title></programme>
-<programme start="20261215020000 +0000" stop="20261215023000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Hẹn hò với chính mình</title></programme>
-<programme start="20261215023000 +0000" stop="20261215030000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Vợ chồng son</title></programme>
-<programme start="20261215030000 +0000" stop="20261215035000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Hồng Kông: Nữ hoàng tin tức - Tập 3</title></programme>
-<programme start="20261215035000 +0000" stop="20261215042000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Thái Lan: Chuỗi vòng ám ảnh - Tập 3</title></programme>
-<programme start="20261215042000 +0000" stop="20261215052000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chuyện bốn mùa - Vũ khúc trên biển</title></programme>
-<programme start="20261215052000 +0000" stop="20261215054500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214001000 +0000" stop="20261214003000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Cà phê TEK</title></programme>
-<programme start="20261214003000 +0000" stop="20261214010000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261214010000 +0000" stop="20261214014500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tiếp sóng VTV</title></programme>
-<programme start="20261214014500 +0000" stop="20261214015000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc</title></programme>
-<programme start="20261214015000 +0000" stop="20261214020000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể thao 365</title></programme>
-<programme start="20261214020000 +0000" stop="20261214022800 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình thời sự HTV</title></programme>
-<programme start="20261214022800 +0000" stop="20261214023100 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thời tiết du ký</title></programme>
-<programme start="20261214023100 +0000" stop="20261214023800 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thế giới 24/7</title></programme>
-<programme start="20261214023800 +0000" stop="20261214025000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thế giới 24 giờ</title></programme>
-<programme start="20261214025000 +0000" stop="20261214030000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Alo Anh thợ điện</title></programme>
-<programme start="20261214030000 +0000" stop="20261214043000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Truyền tiếp: Thay lời muốn nói &quot;Cảm ơn ta là vợ chồng&quot;</title></programme>
-<programme start="20261214043000 +0000" stop="20261214060000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Hà Nội mùa Đông 1946</title></programme>
-<programme start="20261214060000 +0000" stop="20261214074000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Câu lạc bộ thể thao</title></programme>
-<programme start="20261214074000 +0000" stop="20261214081000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Nghệ sĩ và sàn diễn: Tinh hoa nghệ thuật xiếc</title></programme>
-<programme start="20261214081000 +0000" stop="20261214084000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Alo, phim nghe</title></programme>
-<programme start="20261214084000 +0000" stop="20261214085500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Đảng và cuộc sống: Metro số 1 - Từ Nghị quyết đến thực tiễn vận hành</title></programme>
-<programme start="20261214085500 +0000" stop="20261214091500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214091500 +0000" stop="20261214093000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214093000 +0000" stop="20261214110200 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261214110200 +0000" stop="20261214112000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể dục cơ bản</title></programme>
-<programme start="20261214112000 +0000" stop="20261214113000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể dục dưỡng sinh</title></programme>
-<programme start="20261214113000 +0000" stop="20261214120000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể thao là cuộc sống</title></programme>
-<programme start="20261214120000 +0000" stop="20261214123000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tin buổi sáng</title></programme>
-<programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261214130000 +0000" stop="20261214131500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Hội tụ phương Nam</title></programme>
-<programme start="20261214131500 +0000" stop="20261214133000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Góc nhỏ kỳ diệu: Trang trí Noel</title></programme>
-<programme start="20261214133000 +0000" stop="20261214134000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thế giới 24/7</title></programme>
-<programme start="20261214134000 +0000" stop="20261214140000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Công nghệ thay đổi cuộc sống: Công nghệ nuôi cấy phôi timelapse 24/7 tích hợp AI</title></programme>
-<programme start="20261214140000 +0000" stop="20261214142000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Chung một ngọn cờ - Tập 8</title></programme>
-<programme start="20261214142000 +0000" stop="20261214144000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chính sách với đời sống: Phát triển kinh tế nông thôn, không chỉ là thu nhập - Phần 2</title></programme>
-<programme start="20261214144000 +0000" stop="20261214151000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Giai điệu từ những vần thơ: Nhà thơ Phùng Hoàng Anh</title></programme>
-<programme start="20261214151000 +0000" stop="20261214155000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vì chất lượng cuộc sống</title></programme>
-<programme start="20261214155000 +0000" stop="20261214170500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bạn hỏi - Thầy thuốc trả lời</title></programme>
-<programme start="20261214170500 +0000" stop="20261214173000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình thể thao</title></programme>
-<programme start="20261214173000 +0000" stop="20261214180000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bản tin trưa</title></programme>
-<programme start="20261214180000 +0000" stop="20261214183000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261214183000 +0000" stop="20261214183500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Khí chất Nam Bộ qua truyện Sơn Nam</title></programme>
-<programme start="20261214183500 +0000" stop="20261214190000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Địa phương hội nhập và phát triển</title></programme>
-<programme start="20261214190000 +0000" stop="20261214193000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Phía bên kia bức tường - Tập 23</title></programme>
-<programme start="20261214193000 +0000" stop="20261214194500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tạp chí Khoa học sáng tạo</title></programme>
-<programme start="20261214194500 +0000" stop="20261214210000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bạn hỏi - Thầy thuốc trả lời</title></programme>
-<programme start="20261214210000 +0000" stop="20261214212500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Những milimet im lặng - Tập 1</title></programme>
-<programme start="20261214212500 +0000" stop="20261214215500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vươn khơi</title></programme>
-<programme start="20261214215500 +0000" stop="20261214222500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Nghệ sĩ và sàn diễn: Âm hưởng chèo trong cuộc sống hiện đại</title></programme>
-<programme start="20261214222500 +0000" stop="20261214224000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214224000 +0000" stop="20261214224500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Kiến tạo xanh - Dòng chảy tương lai</title></programme>
-<programme start="20261214224500 +0000" stop="20261214230000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Kích cầu tiêu dùng cho mục tiêu tăng trưởng 2 con số</title></programme>
-<programme start="20261214230000 +0000" stop="20261214234000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Doanh nghiệp chuyển đổi số trong kỷ nguyên AI</title></programme>
-<programme start="20261214234000 +0000" stop="20261215001000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Sống khỏe thời 4.0</title></programme>
-<programme start="20261215001000 +0000" stop="20261215003000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Sắc màu Việt Nam</title></programme>
-<programme start="20261215003000 +0000" stop="20261215010000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
-<programme start="20261215010000 +0000" stop="20261215014500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tiếp sóng VTV</title></programme>
-<programme start="20261215014500 +0000" stop="20261215015000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc</title></programme>
-<programme start="20261215015000 +0000" stop="20261215020000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể thao 365</title></programme>
-<programme start="20261215020000 +0000" stop="20261215022700 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình thời sự HTV</title></programme>
-<programme start="20261215022700 +0000" stop="20261215022900 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thời tiết du ký</title></programme>
-<programme start="20261215022900 +0000" stop="20261215023300 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Ăn sạch sống khỏe</title></programme>
-<programme start="20261215023300 +0000" stop="20261215024500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thế giới 24 giờ</title></programme>
-<programme start="20261215024500 +0000" stop="20261215030000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vì bình yên cuộc sống: An ninh thành phố</title></programme>
-<programme start="20261215030000 +0000" stop="20261215031000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Truyền hình thanh niên</title></programme>
-<programme start="20261215031000 +0000" stop="20261215033000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Kiến thức cuộc sống: Di sản từ lá trầu - Phần 5</title></programme>
-<programme start="20261215033000 +0000" stop="20261215034000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bảo hiểm xã hội, Bảo hiểm y tế</title></programme>
-<programme start="20261215034000 +0000" stop="20261215040000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Thành phố Hồ Chí Minh - Nửa thế kỷ tên Người - Tập 5</title></programme>
-<programme start="20261215040000 +0000" stop="20261215044500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Đảo ngọc tình yêu - Tập 30</title></programme>
-<programme start="20261215044500 +0000" stop="20261215050000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Sức khỏe cho mọi người: Chăm sóc sức khỏe mắt</title></programme>
-<programme start="20261215050000 +0000" stop="20261215053000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Sắc màu âm nhạc: Mùa thu cho em</title></programme>
-<programme start="20261215053000 +0000" stop="20261215055000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Chung một ngọn cờ - Tập 8</title></programme>
-<programme start="20261214011000 +0000" stop="20261214012500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214012500 +0000" stop="20261214013000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214013000 +0000" stop="20261214015000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214015000 +0000" stop="20261214021000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261214021000 +0000" stop="20261214021500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
-<programme start="20261214021500 +0000" stop="20261214023000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe</title></programme>
-<programme start="20261214023000 +0000" stop="20261214023500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261214023500 +0000" stop="20261214024500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể Thao 365</title></programme>
-<programme start="20261214024500 +0000" stop="20261214031000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Muôn Màu Thể Thao</title></programme>
-<programme start="20261214031000 +0000" stop="20261214032000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: MMA</title></programme>
-<programme start="20261214032000 +0000" stop="20261214032500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214032500 +0000" stop="20261214033500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Nguyễn Hải Đăng</title></programme>
-<programme start="20261214033500 +0000" stop="20261214034000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214034000 +0000" stop="20261214041000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214041000 +0000" stop="20261214041500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214041500 +0000" stop="20261214042000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261214042000 +0000" stop="20261214043000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể Thao 365</title></programme>
-<programme start="20261214043000 +0000" stop="20261214045500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Muôn Màu Thể Thao</title></programme>
-<programme start="20261214045500 +0000" stop="20261214050500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
-<programme start="20261214050500 +0000" stop="20261214052000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe</title></programme>
-<programme start="20261214052000 +0000" stop="20261214052500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214052500 +0000" stop="20261214053500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Xe đạp</title></programme>
-<programme start="20261214053500 +0000" stop="20261214055500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214055500 +0000" stop="20261214060000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214060000 +0000" stop="20261214061000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214061000 +0000" stop="20261214061500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214061500 +0000" stop="20261214062500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Roller</title></programme>
-<programme start="20261214062500 +0000" stop="20261214070500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Kéo co</title></programme>
-<programme start="20261214070500 +0000" stop="20261214084500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Đại hội thể thao 2026 - Boxing</title></programme>
-<programme start="20261214084500 +0000" stop="20261214085000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214085000 +0000" stop="20261214090000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Cầu mây</title></programme>
-<programme start="20261214090000 +0000" stop="20261214094500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Cầu lông</title></programme>
-<programme start="20261214094500 +0000" stop="20261214095000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
-<programme start="20261214095000 +0000" stop="20261214100500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261214100500 +0000" stop="20261214101000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe: Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261214101000 +0000" stop="20261214110000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214110000 +0000" stop="20261214110500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Yoga chào buổi sáng</title></programme>
-<programme start="20261214110500 +0000" stop="20261214111500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Nguyễn Hải Đăng</title></programme>
-<programme start="20261214111500 +0000" stop="20261214113000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261214113000 +0000" stop="20261214114000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể dục buổi sáng</title></programme>
-<programme start="20261214114000 +0000" stop="20261214115500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214115500 +0000" stop="20261214120000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214120000 +0000" stop="20261214120500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261214120500 +0000" stop="20261214121500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể Thao 365</title></programme>
-<programme start="20261214121500 +0000" stop="20261214122000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
-<programme start="20261214122000 +0000" stop="20261214125500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214125500 +0000" stop="20261214142500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Đại hội thể thao 2026 - Lân Sư Rồng</title></programme>
-<programme start="20261214142500 +0000" stop="20261214145000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Muôn Màu Thể Thao</title></programme>
-<programme start="20261214145000 +0000" stop="20261214150000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe: Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261214150000 +0000" stop="20261214151500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261214151500 +0000" stop="20261214153000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe</title></programme>
-<programme start="20261214153000 +0000" stop="20261214154000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214154000 +0000" stop="20261214162000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Dấu ấn ĐT Quần vợt TP.HCM tại Đại hội</title></programme>
-<programme start="20261214162000 +0000" stop="20261214162500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Xe đạp</title></programme>
-<programme start="20261214162500 +0000" stop="20261214165500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261214165500 +0000" stop="20261214170500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe: Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261214170500 +0000" stop="20261214184000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Đại hội thể thao 2026 - Boxing</title></programme>
-<programme start="20261214184000 +0000" stop="20261214201500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Bóng chuyền bãi biển</title></programme>
-<programme start="20261214201500 +0000" stop="20261214204000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Muôn Màu Thể Thao</title></programme>
-<programme start="20261214204000 +0000" stop="20261214205000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214205000 +0000" stop="20261214210500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261214210500 +0000" stop="20261214212500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe</title></programme>
-<programme start="20261214212500 +0000" stop="20261214213000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe: Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261214213000 +0000" stop="20261214232000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Vovinam</title></programme>
-<programme start="20261214232000 +0000" stop="20261214232500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
-<programme start="20261214232500 +0000" stop="20261214234500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
-<programme start="20261214234500 +0000" stop="20261214235000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261214235000 +0000" stop="20261215001000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261215001000 +0000" stop="20261215002500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí Golf</title></programme>
-<programme start="20261215002500 +0000" stop="20261215003500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
-<programme start="20261215003500 +0000" stop="20261215020500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Đại hội thể thao 2026 - Lân Sư Rồng</title></programme>
-<programme start="20261215020500 +0000" stop="20261215023500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261215023500 +0000" stop="20261215024000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261215024000 +0000" stop="20261215025000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể Thao 365</title></programme>
-<programme start="20261215025000 +0000" stop="20261215031500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Muôn Màu Thể Thao</title></programme>
-<programme start="20261215031500 +0000" stop="20261215032500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: MMA</title></programme>
-<programme start="20261215032500 +0000" stop="20261215033000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261215033000 +0000" stop="20261215033500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Nguyễn Hải Đăng</title></programme>
-<programme start="20261215033500 +0000" stop="20261215041000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
-<programme start="20261215041000 +0000" stop="20261215041500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
-<programme start="20261215041500 +0000" stop="20261215042000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc 2026</title></programme>
-<programme start="20261215042000 +0000" stop="20261215042500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể Thao 365</title></programme>
-<programme start="20261214000000 +0000" stop="20261214001500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Kiến thức cộng đồng: Luật Bảo hiểm tiền gửi 2025</title></programme>
-<programme start="20261214001500 +0000" stop="20261214003000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những bông hoa nhỏ: Những bông hoa nhỏ số 206</title></programme>
-<programme start="20261214003000 +0000" stop="20261214010000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 3</title></programme>
-<programme start="20261214010000 +0000" stop="20261214014500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Tình yêu trong ngõ nhỏ - Tập 33</title></programme>
-<programme start="20261214014500 +0000" stop="20261214020000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Sách hay thay đổi cuộc đời</title></programme>
-<programme start="20261214020000 +0000" stop="20261214024500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">AI thực chiến</title></programme>
-<programme start="20261214024500 +0000" stop="20261214031500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Edutalk - Bàn luận giáo dục: Quản trị giáo dục bằng dữ liệu</title></programme>
-<programme start="20261214031500 +0000" stop="20261214034500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phụ nữ là để yêu thương: Bạn được quyền hạnh phúc</title></programme>
-<programme start="20261214034500 +0000" stop="20261214041500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những mảnh ghép của cuộc sống: Giải mã gene người Việt - Tập 2</title></programme>
-<programme start="20261214041500 +0000" stop="20261214044500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 3</title></programme>
-<programme start="20261214044500 +0000" stop="20261214051500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Sự sống trong đại dương - Tập 1</title></programme>
-<programme start="20261214051500 +0000" stop="20261214054000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
-<programme start="20261214054000 +0000" stop="20261214060000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Tình quê trong lá</title></programme>
-<programme start="20261214060000 +0000" stop="20261214065100 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 41</title></programme>
-<programme start="20261214065100 +0000" stop="20261214070400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Thiên nhiên Côn Đảo - Tập 2</title></programme>
-<programme start="20261214070400 +0000" stop="20261214074900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông</title></programme>
-<programme start="20261214074900 +0000" stop="20261214080100 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Đi về phía mặt trời</title></programme>
-<programme start="20261214080100 +0000" stop="20261214083000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Những người bạn đặc biệt - Tập 6</title></programme>
-<programme start="20261214083000 +0000" stop="20261214085600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Biết sử dụng AI, lương bạn có tăng?</title></programme>
-<programme start="20261214085600 +0000" stop="20261214092900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
-<programme start="20261214092900 +0000" stop="20261214095700 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 3</title></programme>
-<programme start="20261214095700 +0000" stop="20261214104600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 42</title></programme>
-<programme start="20261214104600 +0000" stop="20261214110000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Rác sỹ Hội An</title></programme>
-<programme start="20261214110000 +0000" stop="20261214112700 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Làn tốc độ cao trên cao tốc</title></programme>
-<programme start="20261214112700 +0000" stop="20261214121400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông</title></programme>
-<programme start="20261214121400 +0000" stop="20261214124600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Bệnh da tự miễn ở người cao tuổi</title></programme>
-<programme start="20261214124600 +0000" stop="20261214130000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Thiên nhiên Côn Đảo - Tập 3</title></programme>
-<programme start="20261214130000 +0000" stop="20261214133300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Nông nghiệp thông minh: Khi khoa học trở thành động lực tăng trưởng</title></programme>
-<programme start="20261214133300 +0000" stop="20261214140300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim tài liệu: Bản giao hưởng màu xanh</title></programme>
-<programme start="20261214140300 +0000" stop="20261214144600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Bệnh da tự miễn và rối loạn miễn dịch ở người cao tuổi</title></programme>
-<programme start="20261214144600 +0000" stop="20261214145800 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Sức sống từ trà</title></programme>
-<programme start="20261214145800 +0000" stop="20261214152300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Trả tiền cho AI - Nhận lại được gì?</title></programme>
-<programme start="20261214152300 +0000" stop="20261214152900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Trái tim cho em: Một trái tim, hai cuộc chiến</title></programme>
-<programme start="20261214152900 +0000" stop="20261214160000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
-<programme start="20261214160000 +0000" stop="20261214161500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Đọt choại đồng bưng</title></programme>
-<programme start="20261214161500 +0000" stop="20261214164500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Giành giật sự sống từ tay tử thần</title></programme>
-<programme start="20261214164500 +0000" stop="20261214170000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Vì một Việt Nam bền vững: Chủ động phòng chống thiên tai</title></programme>
-<programme start="20261214170000 +0000" stop="20261214173000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Những người bạn đặc biệt - Tập 7</title></programme>
-<programme start="20261214173000 +0000" stop="20261214181500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 43</title></programme>
-<programme start="20261214181500 +0000" stop="20261214183000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Cuộc sống nhiệm màu</title></programme>
-<programme start="20261214183000 +0000" stop="20261214190000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Ô tô mua dễ - Nuôi khó</title></programme>
-<programme start="20261214190000 +0000" stop="20261214192500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Những người bạn đặc biệt - Tập 8</title></programme>
-<programme start="20261214192500 +0000" stop="20261214193000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phóng sự: Kiến tạo chính quyền số tại Lâm Đồng</title></programme>
-<programme start="20261214193000 +0000" stop="20261214200000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim tài liệu: Những ghi chép của thời cuộc - Tập 1</title></programme>
-<programme start="20261214200000 +0000" stop="20261214210000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chat với Bác sĩ</title></programme>
-<programme start="20261214210000 +0000" stop="20261214213000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những mảnh ghép của cuộc sống: Cuộc đua vô hình - Tập 4</title></programme>
-<programme start="20261214213000 +0000" stop="20261214220000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
-<programme start="20261214220000 +0000" stop="20261214223000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Cảnh giác 247: Thủ đoạn giả mạo người thân</title></programme>
-<programme start="20261214223000 +0000" stop="20261214224300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Điểm hẹn bản sắc: Giữ lửa nghề gốm MNông</title></programme>
-<programme start="20261214224300 +0000" stop="20261214224500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Thông báo - Ghi ơn</title></programme>
-<programme start="20261214224500 +0000" stop="20261214232500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông: Số 52B2026</title></programme>
-<programme start="20261214232500 +0000" stop="20261214233000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Nhịp đập Việt Nam: Hương vị gỏi cá mè</title></programme>
-<programme start="20261214233000 +0000" stop="20261215000000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Giao lưu - Tọa đàm: APEC 2027 - Cơ hội nâng tầm vị thế và thúc đẩy hội nhập kinh tế</title></programme>
-<programme start="20261215000000 +0000" stop="20261215001500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Kiến thức cộng đồng: Hiểu luật mỗi ngày</title></programme>
-<programme start="20261215001500 +0000" stop="20261215003000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những bông hoa nhỏ</title></programme>
-<programme start="20261215003000 +0000" stop="20261215010000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Lan tỏa tinh hoa nghề mộc quê hương ra thế giới</title></programme>
-<programme start="20261215010000 +0000" stop="20261215014500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Tình yêu trong ngõ nhỏ - Tập 27</title></programme>
-<programme start="20261215014500 +0000" stop="20261215021500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Để học sinh làm chủ AI</title></programme>
-<programme start="20261215021500 +0000" stop="20261215024500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
-<programme start="20261215024500 +0000" stop="20261215030000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khát vọng xanh: Bảo tồn hệ sinh thái tự nhiên</title></programme>
-<programme start="20261215030000 +0000" stop="20261215033000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim tài liệu: Chuyển mình - Phần 1</title></programme>
-<programme start="20261215033000 +0000" stop="20261215033500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phóng sự: Mở thêm cánh cửa học tập</title></programme>
-<programme start="20261215033500 +0000" stop="20261215040000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Ánh sáng 3D thắp lên nhịp đập mới</title></programme>
-<programme start="20261215040000 +0000" stop="20261215043000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Lan tỏa tinh hoa nghề mộc quê hương ra thế giới</title></programme>
-<programme start="20261215043000 +0000" stop="20261215044500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Check in Việt Nam: Cao Bằng – Muôn sắc hòa nhịp</title></programme>
-<programme start="20261215044500 +0000" stop="20261215051500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Những người bạn đặc biệt - Tập 8</title></programme>
-<programme start="20261215051500 +0000" stop="20261215054000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
-<programme start="20261214000000 +0000" stop="20261214004000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Bầu trời rực nắng - Tập 37</title></programme>
-<programme start="20261214004000 +0000" stop="20261214005000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Một vòng Việt Nam: Ninh Bình - Vũ điệu ánh sáng</title></programme>
-<programme start="20261214005000 +0000" stop="20261214010000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Những bông hoa nhỏ - Vườn Tween: Những gam màu của em</title></programme>
-<programme start="20261214010000 +0000" stop="20261214015500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thời sự</title></programme>
-<programme start="20261214015500 +0000" stop="20261214020000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thật - Giả kiểm chứng</title></programme>
-<programme start="20261214020000 +0000" stop="20261214031000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Cine 7: Phim tài liệu Việt Nam</title></programme>
-<programme start="20261214031000 +0000" stop="20261214053000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Giai điệu tự hào: Sáng mãi niềm tin</title></programme>
-<programme start="20261214053000 +0000" stop="20261214060000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Nghiện săn Sale</title></programme>
-<programme start="20261214060000 +0000" stop="20261214061000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Hiểu sâu - Sống chất</title></programme>
-<programme start="20261214061000 +0000" stop="20261214065000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Hoa nở về đêm - Tập 6</title></programme>
-<programme start="20261214065000 +0000" stop="20261214073000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Đường lên đỉnh Olympia</title></programme>
-<programme start="20261214073000 +0000" stop="20261214082000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Giai điệu kết nối</title></programme>
-<programme start="20261214082000 +0000" stop="20261214090000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Talk VietNam: Khoa học vì sự sống</title></programme>
-<programme start="20261214090000 +0000" stop="20261214094500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chiến sĩ - Đường tới vinh quang</title></programme>
-<programme start="20261214094500 +0000" stop="20261214103500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Úm ba la ra chữ gì?</title></programme>
-<programme start="20261214103500 +0000" stop="20261214110000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao check: Ca sĩ Hoàng Thuỳ Linh</title></programme>
-<programme start="20261214110000 +0000" stop="20261214120000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Vua tiếng Việt</title></programme>
-<programme start="20261214120000 +0000" stop="20261214124500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Cà phê sáng</title></programme>
-<programme start="20261214124500 +0000" stop="20261214130000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao check: Ca sĩ Wean Le</title></programme>
-<programme start="20261214130000 +0000" stop="20261214130500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việc tử tế</title></programme>
-<programme start="20261214130500 +0000" stop="20261214131500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">VTV kết nối</title></programme>
-<programme start="20261214131500 +0000" stop="20261214132000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Nét ẩm thực Việt: Vị quê trên đất Thái Ninh</title></programme>
-<programme start="20261214132000 +0000" stop="20261214133500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Alo! Đây là</title></programme>
-<programme start="20261214133500 +0000" stop="20261214134000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việt Nam đa sắc</title></programme>
-<programme start="20261214134000 +0000" stop="20261214135400 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
-<programme start="20261214135400 +0000" stop="20261214135500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thời tiết</title></programme>
-<programme start="20261214135500 +0000" stop="20261214140000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">S- Việt Nam</title></programme>
-<programme start="20261214140000 +0000" stop="20261214141000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Con đến đây</title></programme>
-<programme start="20261214141000 +0000" stop="20261214142000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Về quê</title></programme>
-<programme start="20261214142000 +0000" stop="20261214151000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Thầy cãi thời Joseon - Tập 15</title></programme>
-<programme start="20261214151000 +0000" stop="20261214160000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Giai điệu kết nối</title></programme>
-<programme start="20261214160000 +0000" stop="20261214163500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay</title></programme>
-<programme start="20261214163500 +0000" stop="20261214164000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việc tử tế</title></programme>
-<programme start="20261214164000 +0000" stop="20261214171000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao check: Ca sĩ Hồ Đông Quan</title></programme>
-<programme start="20261214171000 +0000" stop="20261214171500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Tiêu điểm doanh nghiệp</title></programme>
-<programme start="20261214171500 +0000" stop="20261214173000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
-<programme start="20261214173000 +0000" stop="20261214174500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
-<programme start="20261214174500 +0000" stop="20261214180000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phụ nữ là số 1: Cau điếc - Tập 58</title></programme>
-<programme start="20261214180000 +0000" stop="20261214185000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Sóng gió bên nhau - Tập 15</title></programme>
-<programme start="20261214185000 +0000" stop="20261214190000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việt Nam đa sắc</title></programme>
-<programme start="20261214190000 +0000" stop="20261214195000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Thầy cãi thời Joseon - Tập 16</title></programme>
-<programme start="20261214195000 +0000" stop="20261214203000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">AI thực chiến</title></programme>
-<programme start="20261214203000 +0000" stop="20261214212000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Úm ba la ra chữ gì?</title></programme>
-<programme start="20261214212000 +0000" stop="20261214215000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay</title></programme>
-<programme start="20261214215000 +0000" stop="20261214221000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
-<programme start="20261214221000 +0000" stop="20261214230000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Không thời gian - Tập 17</title></programme>
-<programme start="20261214230000 +0000" stop="20261214231500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
-<programme start="20261214231500 +0000" stop="20261214232000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việc tử tế</title></programme>
-<programme start="20261214232000 +0000" stop="20261214232900 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Tiêu điểm doanh nghiệp</title></programme>
-<programme start="20261214232900 +0000" stop="20261214233000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thời tiết</title></programme>
-<programme start="20261214233000 +0000" stop="20261215000000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao check: Ca sĩ Hồ Đông Quan</title></programme>
-<programme start="20261215000000 +0000" stop="20261215003500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Bầu trời rực nắng - Tập 38</title></programme>
-<programme start="20261215003500 +0000" stop="20261215005000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Trạm đa sắc</title></programme>
-<programme start="20261215005000 +0000" stop="20261215010000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Những bông hoa nhỏ - Vườn Tween</title></programme>
-<programme start="20261215010000 +0000" stop="20261215015500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thời sự</title></programme>
-<programme start="20261215015500 +0000" stop="20261215020000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thật - Giả kiểm chứng</title></programme>
-<programme start="20261215020000 +0000" stop="20261215025000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện 20h00: Căn nhà không mái che - Tập 28</title></programme>
-<programme start="20261215025000 +0000" stop="20261215030000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
-<programme start="20261215030000 +0000" stop="20261215035500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Vì bạn xứng đáng: Diễn viên Hoàng Yến Chibi</title></programme>
-<programme start="20261215035500 +0000" stop="20261215040000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Quà tặng cuộc sống</title></programme>
-<programme start="20261215040000 +0000" stop="20261215040500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao 24h</title></programme>
-<programme start="20261215040500 +0000" stop="20261215043500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
-<programme start="20261215043500 +0000" stop="20261215053000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Bộ ba lão làng - Tập 8</title></programme>
-<programme start="20261214000000 +0000" stop="20261214004500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Toàn cảnh 24h</title></programme>
-<programme start="20261214004500 +0000" stop="20261214005000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thành phố ấm áp tình người</title></programme>
-<programme start="20261214005000 +0000" stop="20261214011500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện Việt Nam: 7 năm chưa cưới sẽ chia tay - Tập 42</title></programme>
-<programme start="20261214011500 +0000" stop="20261214013500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kỷ niệm thanh xuân</title></programme>
-<programme start="20261214013500 +0000" stop="20261214020000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chị em gỡ rối</title></programme>
-<programme start="20261214020000 +0000" stop="20261214041000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truyền hình trực tiếp: Cuộc thi tìm kiếm tài năng Giọng ca vàng Bolero Việt Nam năm 2026</title></programme>
-<programme start="20261214041000 +0000" stop="20261214042500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Check in Việt Nam: Đi tìm bí kíp trường thọ</title></programme>
-<programme start="20261214042500 +0000" stop="20261214051000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Sàn đấu ngôi sao</title></programme>
-<programme start="20261214051000 +0000" stop="20261214053000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Bước chân khám phá</title></programme>
-<programme start="20261214053000 +0000" stop="20261214060000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Alo Doctor cuối tuần</title></programme>
-<programme start="20261214060000 +0000" stop="20261214064500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Cảm ơn bác sỹ - Tập 35</title></programme>
-<programme start="20261214064500 +0000" stop="20261214073000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện cuối tuần: Một cuộc tấn công - Tập 54</title></programme>
-<programme start="20261214073000 +0000" stop="20261214074500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Nẻo về nguồn cội: Văn hóa Sa huỳnh vùng hải đảo</title></programme>
-<programme start="20261214074500 +0000" stop="20261214080000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: Viết về Người từ Thành phố mang tên Người</title></programme>
-<programme start="20261214080000 +0000" stop="20261214081500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Vì Nhân dân quên mình</title></programme>
-<programme start="20261214081500 +0000" stop="20261214084500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim tài liệu: Văn nghệ miền Nam với Bác Hồ</title></programme>
-<programme start="20261214084500 +0000" stop="20261214090000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Việt Nam - 365 ngày thú vị</title></programme>
-<programme start="20261214090000 +0000" stop="20261214091500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đời rất đẹp</title></programme>
-<programme start="20261214091500 +0000" stop="20261214094500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đời nghệ sĩ</title></programme>
-<programme start="20261214094500 +0000" stop="20261214100000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khám phá cuộc sống</title></programme>
-<programme start="20261214100000 +0000" stop="20261214101500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tiếu Lâm du ký</title></programme>
-<programme start="20261214101500 +0000" stop="20261214110000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Cuối tuần kể chuyện</title></programme>
-<programme start="20261214110000 +0000" stop="20261214112500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Nữ chủ - Tập 31</title></programme>
-<programme start="20261214112500 +0000" stop="20261214113500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tám công sở: Trạm cứu hộ tình yêu - Tập 152</title></programme>
-<programme start="20261214113500 +0000" stop="20261214114000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chuyện phố phường</title></programme>
-<programme start="20261214114000 +0000" stop="20261214114500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
-<programme start="20261214114500 +0000" stop="20261214121500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truy vết</title></programme>
-<programme start="20261214121500 +0000" stop="20261214123000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">24 giờ nói thật</title></programme>
-<programme start="20261214123000 +0000" stop="20261214130000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Sáng Phương Nam</title></programme>
-<programme start="20261214130000 +0000" stop="20261214131500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Hiểu luật mỗi ngày: Cơ chế giữ chân nhân tài công nghệ</title></programme>
-<programme start="20261214131500 +0000" stop="20261214133000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Nội thất không giới hạn: Nơi bản sắc giao thoa - Phần 1</title></programme>
-<programme start="20261214133000 +0000" stop="20261214135000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khi mẹ ra tay</title></programme>
-<programme start="20261214135000 +0000" stop="20261214140000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kính đa chiều</title></programme>
-<programme start="20261214140000 +0000" stop="20261214141500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Ký sự: Nguồn lực bứt phá - Tập 11</title></programme>
-<programme start="20261214141500 +0000" stop="20261214144500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Câu chuyện nhân vật</title></programme>
-<programme start="20261214144500 +0000" stop="20261214150000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">360 độ Khỏe - Đẹp: Bí kíp nuôi dạy con</title></programme>
-<programme start="20261214150000 +0000" stop="20261214151500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự</title></programme>
-<programme start="20261214151500 +0000" stop="20261214153000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">24 giờ nói thật</title></programme>
-<programme start="20261214153000 +0000" stop="20261214160000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Alo Doctor cuối tuần</title></programme>
-<programme start="20261214160000 +0000" stop="20261214163000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truy vết</title></programme>
-<programme start="20261214163000 +0000" stop="20261214164500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: Trợ giúp pháp lý cho đồng bào dân tộc Thái</title></programme>
-<programme start="20261214164500 +0000" stop="20261214165000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
-<programme start="20261214165000 +0000" stop="20261214165500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thành phố ấm áp tình người</title></programme>
-<programme start="20261214165500 +0000" stop="20261214170000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chuyện phố phường</title></programme>
-<programme start="20261214170000 +0000" stop="20261214173000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Định mệnh gọi tên nhau - Tập 16</title></programme>
-<programme start="20261214173000 +0000" stop="20261214175000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Quả cầu thông thái</title></programme>
-<programme start="20261214175000 +0000" stop="20261214180000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Alo Doctor</title></programme>
-<programme start="20261214180000 +0000" stop="20261214183000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Toàn cảnh 24h</title></programme>
-<programme start="20261214183000 +0000" stop="20261214191500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Cảm ơn bác sỹ - Tập 36</title></programme>
-<programme start="20261214191500 +0000" stop="20261214200000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Mật mã nụ cười - Tập 19</title></programme>
-<programme start="20261214200000 +0000" stop="20261214202000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kỷ niệm thanh xuân</title></programme>
-<programme start="20261214202000 +0000" stop="20261214204000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chị em gỡ rối</title></programme>
-<programme start="20261214204000 +0000" stop="20261214210000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khi mẹ ra tay</title></programme>
-<programme start="20261214210000 +0000" stop="20261214211500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự</title></programme>
-<programme start="20261214211500 +0000" stop="20261214214500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim tài liệu: Hầm chỉ huy tác chiến T1</title></programme>
-<programme start="20261214214500 +0000" stop="20261214220000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Năng động phương Nam</title></programme>
-<programme start="20261214220000 +0000" stop="20261214223000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Nữ chủ - Tập 32</title></programme>
-<programme start="20261214223000 +0000" stop="20261214224500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Việt Nam - 365 ngày thú vị</title></programme>
-<programme start="20261214224500 +0000" stop="20261214230000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Hiểu luật mỗi ngày: Cơ chế giữ chân nhân tài công nghệ</title></programme>
-<programme start="20261214230000 +0000" stop="20261214231500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự</title></programme>
-<programme start="20261214231500 +0000" stop="20261214232000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
-<programme start="20261214232000 +0000" stop="20261214235000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Trai đẹp vào bếp</title></programme>
-<programme start="20261214235000 +0000" stop="20261215000000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tám công sở: Trạm cứu hộ tình yêu - Tập 153</title></programme>
-<programme start="20261215000000 +0000" stop="20261215004500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Toàn cảnh 24h</title></programme>
-<programme start="20261215004500 +0000" stop="20261215010000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tầm nhìn bất động sản</title></programme>
-<programme start="20261215010000 +0000" stop="20261215013000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Định mệnh gọi tên nhau - Tập 17</title></programme>
-<programme start="20261215013000 +0000" stop="20261215020000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Vòng xoay lốc xoáy</title></programme>
-<programme start="20261215020000 +0000" stop="20261215021000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kính đa chiều</title></programme>
-<programme start="20261215021000 +0000" stop="20261215030000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Một thời rực rỡ - Tập 10</title></programme>
-<programme start="20261215030000 +0000" stop="20261215031500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đường dây nóng VTV9</title></programme>
-<programme start="20261215031500 +0000" stop="20261215040000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Trả giá - Tập 5</title></programme>
-<programme start="20261215040000 +0000" stop="20261215041500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Việt Nam ơi - Mình cùng đi: Những điểm đến ấn tượng tại Vĩnh Long</title></programme>
-<programme start="20261215041500 +0000" stop="20261215043500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đấu trường ẩm thực</title></programme>
-<programme start="20261215043500 +0000" stop="20261215050000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thuận vợ thuận chồng</title></programme>
-<programme start="20261215050000 +0000" stop="20261215051500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tiếu Lâm du ký</title></programme>
-<programme start="20261215051500 +0000" stop="20261215053000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Giải mã cuộc sống: Bí mật thời gian của cây di sản</title></programme>
+<programme start="20261215060000 +0000" stop="20261215060500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tiếp tục chương trình</title></programme>
+<programme start="20261215060500 +0000" stop="20261215073000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tranh tài đọ sức</title></programme>
+<programme start="20261215073000 +0000" stop="20261215081500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Mày râu làm vợ - Tập 5</title></programme>
+<programme start="20261215081500 +0000" stop="20261215083000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Kiến thức cuộc sống: Dinh dưỡng cho phụ nữ tiền mãn kinh</title></programme>
+<programme start="20261215083000 +0000" stop="20261215091500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Vó ngựa trời Nam - Tập 31</title></programme>
+<programme start="20261215091500 +0000" stop="20261215110200 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Hai mùa mưa nắng: Tiểu thư hết thời</title></programme>
+<programme start="20261215110200 +0000" stop="20261215112500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thể dục Aerobic</title></programme>
+<programme start="20261215112500 +0000" stop="20261215115500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261215115500 +0000" stop="20261215123000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sitcom: Gia đình là số 1 - Tập 197</title></programme>
+<programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261215130000 +0000" stop="20261215131500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Bác sĩ của bạn</title></programme>
+<programme start="20261215131500 +0000" stop="20261215133000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Cuộc sống quanh ta: Khi cái đẹp phục vụ cho phát triển</title></programme>
+<programme start="20261215133000 +0000" stop="20261215134500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Cà phê TEK</title></programme>
+<programme start="20261215134500 +0000" stop="20261215141500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Alo, phim nghe</title></programme>
+<programme start="20261215141500 +0000" stop="20261215144500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tường thuật One Championship</title></programme>
+<programme start="20261215144500 +0000" stop="20261215160000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
+<programme start="20261215160000 +0000" stop="20261215161500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sức khỏe cho mọi người: Dinh dưỡng hợp lý - Chìa khóa sức khỏe tuổi vàng</title></programme>
+<programme start="20261215161500 +0000" stop="20261215163000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sitcom: Học viện Lala School - Phần 1 - Tập 18</title></programme>
+<programme start="20261215163000 +0000" stop="20261215170000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Quán ăn hạnh phúc</title></programme>
+<programme start="20261215170000 +0000" stop="20261215175000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Hàn Quốc: Lời hứa của tình yêu - Tập 17</title></programme>
+<programme start="20261215175000 +0000" stop="20261215180000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Món ngon mỗi ngày</title></programme>
+<programme start="20261215180000 +0000" stop="20261215183000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261215183000 +0000" stop="20261215190000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Thần Chết biết yêu - Tập 36</title></programme>
+<programme start="20261215190000 +0000" stop="20261215194500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Mật mã nụ cười - Tập 30</title></programme>
+<programme start="20261215194500 +0000" stop="20261215195000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thị trường 365</title></programme>
+<programme start="20261215195000 +0000" stop="20261215210000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Hai mùa mưa nắng: Bánh mì tình yêu</title></programme>
+<programme start="20261215210000 +0000" stop="20261215211500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Góc nhỏ kỳ diệu: Các hoạt động Giáng sinh</title></programme>
+<programme start="20261215211500 +0000" stop="20261215223000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
+<programme start="20261215223000 +0000" stop="20261215224500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phóng sự: Hội tụ phương Nam</title></programme>
+<programme start="20261215224500 +0000" stop="20261215233000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Đài Loan: Bà trùm - Tập 3</title></programme>
+<programme start="20261215233000 +0000" stop="20261215234500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sức khỏe 24 giờ</title></programme>
+<programme start="20261215234500 +0000" stop="20261216003000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Trinh thám nghiệp dư - Tập 24</title></programme>
+<programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261216010000 +0000" stop="20261216013000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim hoạt hình: Heo cao bồi</title></programme>
+<programme start="20261216013000 +0000" stop="20261216020000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim Việt đặc sắc 19g30: Nhà bạc tỷ - Tập 20</title></programme>
+<programme start="20261216020000 +0000" stop="20261216030000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Song tài thách đấu</title></programme>
+<programme start="20261216030000 +0000" stop="20261216035000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Hồng Kông: Nữ hoàng tin tức - Tập 4</title></programme>
+<programme start="20261216035000 +0000" stop="20261216042000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Chuỗi vòng ám ảnh - Tập 4</title></programme>
+<programme start="20261216042000 +0000" stop="20261216052000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Hai mùa mưa nắng: Bánh mì tình yêu</title></programme>
+<programme start="20261216052000 +0000" stop="20261216054500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tường thuật One Championship</title></programme>
+<programme start="20261216054500 +0000" stop="20261216060000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261216060000 +0000" stop="20261216061000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tiếp tục chương trình</title></programme>
+<programme start="20261216061000 +0000" stop="20261216070500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Mái ấm gia đình Việt</title></programme>
+<programme start="20261216070500 +0000" stop="20261216073000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Quán ăn hạnh phúc</title></programme>
+<programme start="20261216073000 +0000" stop="20261216081500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Mày râu làm vợ - Tập 6</title></programme>
+<programme start="20261216081500 +0000" stop="20261216083000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sức khỏe cho mọi người: Dinh dưỡng hợp lý - Chìa khóa sức khỏe tuổi vàng</title></programme>
+<programme start="20261216083000 +0000" stop="20261216091500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Vó ngựa trời Nam - Tập 32</title></programme>
+<programme start="20261216091500 +0000" stop="20261216093000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Cuộc sống quanh ta: Khi cái đẹp phục vụ cho phát triển</title></programme>
+<programme start="20261216093000 +0000" stop="20261216094500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Cà phê TEK</title></programme>
+<programme start="20261216094500 +0000" stop="20261216110200 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Dây tơ hồng</title></programme>
+<programme start="20261216110200 +0000" stop="20261216112500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thể dục Aerobic</title></programme>
+<programme start="20261216112500 +0000" stop="20261216115500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tường thuật One Championship</title></programme>
+<programme start="20261216115500 +0000" stop="20261216123000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sitcom: Gia đình là số 1 - Tập 198</title></programme>
+<programme start="20261216123000 +0000" stop="20261216130000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261216130000 +0000" stop="20261216133000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Bác sĩ của bạn</title></programme>
+<programme start="20261216133000 +0000" stop="20261216140000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Nghệ sĩ và sàn diễn: Âm hưởng chèo trong cuộc sống hiện đại</title></programme>
+<programme start="20261216140000 +0000" stop="20261216143000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thể thao là cuộc sống</title></programme>
+<programme start="20261216143000 +0000" stop="20261216154500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
+<programme start="20261216154500 +0000" stop="20261216160000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Tạp chí giáo dục: Để mỗi kết nối đều an toàn</title></programme>
+<programme start="20261216160000 +0000" stop="20261216161500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sức khỏe cho mọi người: Ung thư và vắc-xin</title></programme>
+<programme start="20261216161500 +0000" stop="20261216163000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sitcom: Học viện Lala School - Phần 1 - Tập 19</title></programme>
+<programme start="20261216163000 +0000" stop="20261216170000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Ống nhòm nhí: Tuổi nổi loạn</title></programme>
+<programme start="20261216170000 +0000" stop="20261216175000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Hàn Quốc: Lời hứa của tình yêu - Tập 18</title></programme>
+<programme start="20261216175000 +0000" stop="20261216180000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Việt Nam - Đi là ghiền</title></programme>
+<programme start="20261216180000 +0000" stop="20261216183000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261216183000 +0000" stop="20261216190000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Thần Chết biết yêu - Tập 37</title></programme>
+<programme start="20261216190000 +0000" stop="20261216194500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Mật mã nụ cười - Tập 31</title></programme>
+<programme start="20261216194500 +0000" stop="20261216200000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Thị trường 365</title></programme>
+<programme start="20261216200000 +0000" stop="20261216210000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Chuyện bốn mùa: Bà ngoại là mẹ</title></programme>
+<programme start="20261216210000 +0000" stop="20261216211500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Vườn sao mai: Khi người trẻ mất phương hướng</title></programme>
+<programme start="20261216211500 +0000" stop="20261216223000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Bạn hỏi - Thầy thuốc trả lời</title></programme>
+<programme start="20261216223000 +0000" stop="20261216224500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phóng sự: Hội tụ phương Nam</title></programme>
+<programme start="20261216224500 +0000" stop="20261216233000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện Đài Loan: Bà trùm - Tập 4</title></programme>
+<programme start="20261216233000 +0000" stop="20261216234500 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Sức khỏe 24 giờ</title></programme>
+<programme start="20261216234500 +0000" stop="20261217003000 +0000" channel="VN1#HTV7.HD.vn"><title lang="vi">Phim truyện: Thiên địa kiếm tâm - Tập 37</title></programme>
+<programme start="20261215060000 +0000" stop="20261215061000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
+<programme start="20261215061000 +0000" stop="20261215064000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261215064000 +0000" stop="20261215082000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Cải lương: Thành phố bình minh</title></programme>
+<programme start="20261215082000 +0000" stop="20261215084000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Những milimet im lặng - Tập 1</title></programme>
+<programme start="20261215084000 +0000" stop="20261215091000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chính sách với đời sống: Phát triển kinh tế nông thôn, không chỉ là thu nhập - Phần 2</title></programme>
+<programme start="20261215091000 +0000" stop="20261215092500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Nghệ thuật và cuộc sống: Vẻ đẹp của sen đá</title></programme>
+<programme start="20261215092500 +0000" stop="20261215110200 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Đối mặt - Tập 23</title></programme>
+<programme start="20261215110200 +0000" stop="20261215111200 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể dục cơ bản</title></programme>
+<programme start="20261215111200 +0000" stop="20261215112000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">YOGA</title></programme>
+<programme start="20261215112000 +0000" stop="20261215113000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể dục dưỡng sinh</title></programme>
+<programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261215120000 +0000" stop="20261215123000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tin buổi sáng</title></programme>
+<programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261215130000 +0000" stop="20261215131500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Hội tụ phương Nam</title></programme>
+<programme start="20261215131500 +0000" stop="20261215133000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vườn sao mai: Miệt vườn du hí</title></programme>
+<programme start="20261215133000 +0000" stop="20261215134500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Nhìn ra thế giới</title></programme>
+<programme start="20261215134500 +0000" stop="20261215140000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Học Bác hôm nay: Một không gian - Muôn kết nối</title></programme>
+<programme start="20261215140000 +0000" stop="20261215142000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Chung một ngọn cờ - Tập 9</title></programme>
+<programme start="20261215142000 +0000" stop="20261215155000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Dân hỏi - Chính quyền trả lời</title></programme>
+<programme start="20261215155000 +0000" stop="20261215170500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bạn hỏi - Thầy thuốc trả lời</title></programme>
+<programme start="20261215170500 +0000" stop="20261215173000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình thể thao</title></programme>
+<programme start="20261215173000 +0000" stop="20261215180000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bản tin trưa</title></programme>
+<programme start="20261215180000 +0000" stop="20261215183000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261215183000 +0000" stop="20261215183500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Nét xanh đô thị</title></programme>
+<programme start="20261215183500 +0000" stop="20261215190000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tản mạn Mê Kông, đến và ở lại</title></programme>
+<programme start="20261215190000 +0000" stop="20261215193000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Phía bên kia bức tường - Tập 24</title></programme>
+<programme start="20261215193000 +0000" stop="20261215194500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Nhịp sống đương đại</title></programme>
+<programme start="20261215194500 +0000" stop="20261215210000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bạn hỏi - Thầy thuốc trả lời</title></programme>
+<programme start="20261215210000 +0000" stop="20261215212500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Những milimet im lặng - Tập 2</title></programme>
+<programme start="20261215212500 +0000" stop="20261215215500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vươn khơi</title></programme>
+<programme start="20261215215500 +0000" stop="20261215221000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phụ nữ hiện đại</title></programme>
+<programme start="20261215221000 +0000" stop="20261215224000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vầng trăng cổ nhạc: Mãi một vầng trăng (tuyển chọn)</title></programme>
+<programme start="20261215224000 +0000" stop="20261215232000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261215232000 +0000" stop="20261215233000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Hành trình xanh</title></programme>
+<programme start="20261215233000 +0000" stop="20261216001000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Trò chuyện cùng thời gian</title></programme>
+<programme start="20261216001000 +0000" stop="20261216003000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Trên ghế</title></programme>
+<programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261216010000 +0000" stop="20261216014500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tiếp sóng VTV</title></programme>
+<programme start="20261216014500 +0000" stop="20261216015000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bản tin Đại hội Thể thao toàn quốc</title></programme>
+<programme start="20261216015000 +0000" stop="20261216020000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể thao 365</title></programme>
+<programme start="20261216020000 +0000" stop="20261216022800 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình thời sự HTV</title></programme>
+<programme start="20261216022800 +0000" stop="20261216023100 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thời tiết du ký</title></programme>
+<programme start="20261216023100 +0000" stop="20261216023800 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Ăn sạch sống khỏe</title></programme>
+<programme start="20261216023800 +0000" stop="20261216025000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thế giới 24 giờ</title></programme>
+<programme start="20261216025000 +0000" stop="20261216031500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vì bình yên cuộc sống: Truyền hình Quân khu 7</title></programme>
+<programme start="20261216031500 +0000" stop="20261216033500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Cùng HTV hành động xanh</title></programme>
+<programme start="20261216033500 +0000" stop="20261216040000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tọa đàm</title></programme>
+<programme start="20261216040000 +0000" stop="20261216044500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Đảo ngọc tình yêu - Tập 31</title></programme>
+<programme start="20261216044500 +0000" stop="20261216050000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chính sách với đời sống: Phát triển kinh tế nông thôn, không chỉ là thu nhập - Phần 2</title></programme>
+<programme start="20261216050000 +0000" stop="20261216053500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Hòa nhạc thính phòng: Đêm nhạc From the West to East - Phần 1</title></programme>
+<programme start="20261216053500 +0000" stop="20261216055500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Chung một ngọn cờ - Tập 9</title></programme>
+<programme start="20261216055500 +0000" stop="20261216060000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Câu lạc bộ thể thao</title></programme>
+<programme start="20261216060000 +0000" stop="20261216073500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Câu lạc bộ thể thao</title></programme>
+<programme start="20261216073500 +0000" stop="20261216075000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Nghệ thuật và cuộc sống: Vẻ đẹp gốm Thổ Nhĩ Kỳ</title></programme>
+<programme start="20261216075000 +0000" stop="20261216080500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Học Bác hôm nay: Một không gian - Muôn kết nối</title></programme>
+<programme start="20261216080500 +0000" stop="20261216083500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261216083500 +0000" stop="20261216085500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Những milimet im lặng - Tập 2</title></programme>
+<programme start="20261216085500 +0000" stop="20261216092500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vầng trăng cổ nhạc: Mãi một vầng trăng (tuyển chọn)</title></programme>
+<programme start="20261216092500 +0000" stop="20261216110200 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Đối mặt - Tập 24</title></programme>
+<programme start="20261216110200 +0000" stop="20261216111200 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể dục cơ bản</title></programme>
+<programme start="20261216111200 +0000" stop="20261216112000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">YOGA</title></programme>
+<programme start="20261216112000 +0000" stop="20261216114000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Thể dục dưỡng sinh</title></programme>
+<programme start="20261216114000 +0000" stop="20261216120000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Chung một ngọn cờ - Tập 10</title></programme>
+<programme start="20261216120000 +0000" stop="20261216123000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tin buổi sáng</title></programme>
+<programme start="20261216123000 +0000" stop="20261216130000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261216130000 +0000" stop="20261216132000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Truyền hình thanh niên</title></programme>
+<programme start="20261216132000 +0000" stop="20261216133000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Nhìn ra thế giới</title></programme>
+<programme start="20261216133000 +0000" stop="20261216154500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Truyền hình trực tiếp: Lễ phát động phong trào toàn dân xây dựng nền quốc phòng vững mạnh, hiện đại trên địa bàn Thành phố Hồ Chí Minh</title></programme>
+<programme start="20261216154500 +0000" stop="20261216170000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bạn hỏi - Thầy thuốc trả lời</title></programme>
+<programme start="20261216170000 +0000" stop="20261216171000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Tọa độ văn hóa</title></programme>
+<programme start="20261216171000 +0000" stop="20261216173000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Cuộc sống quanh ta: Miệt vườn giữa phố</title></programme>
+<programme start="20261216173000 +0000" stop="20261216180000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Bản tin trưa</title></programme>
+<programme start="20261216180000 +0000" stop="20261216183000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chương trình 60 giây</title></programme>
+<programme start="20261216183000 +0000" stop="20261216183500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Bộ sưu tập máy bay trăm tuổi</title></programme>
+<programme start="20261216183500 +0000" stop="20261216184500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Đôi mắt Mê Kông</title></programme>
+<programme start="20261216184500 +0000" stop="20261216190000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">A, bạn đây rồi: Outfit lễ hội cho teen</title></programme>
+<programme start="20261216190000 +0000" stop="20261216193000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim truyện: Phía bên kia bức tường - Tập 25</title></programme>
+<programme start="20261216193000 +0000" stop="20261216194500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: AI là tương lai hay vấn đề của tương lai?</title></programme>
+<programme start="20261216194500 +0000" stop="20261216210000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
+<programme start="20261216210000 +0000" stop="20261216212500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phim tài liệu: Khát vọng dựng xây</title></programme>
+<programme start="20261216212500 +0000" stop="20261216215500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Vươn khơi</title></programme>
+<programme start="20261216215500 +0000" stop="20261216221000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Sức khỏe cho mọi người: Sức khỏe tiết niệu</title></programme>
+<programme start="20261216221000 +0000" stop="20261216223000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Cùng HTV hành động xanh</title></programme>
+<programme start="20261216223000 +0000" stop="20261216224000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Doanh nhân - Thương hiệu</title></programme>
+<programme start="20261216224000 +0000" stop="20261216224500 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Phóng sự: Kiến tạo xanh - Dòng chảy tương lai</title></programme>
+<programme start="20261216224500 +0000" stop="20261216233000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">La cà phố: Điểm tựa bình yên giữa trùng khơi</title></programme>
+<programme start="20261216233000 +0000" stop="20261217001000 +0000" channel="VN1#HTV9.HD.vn"><title lang="vi">Trò chuyện cùng thời gian</title></programme>
+<programme start="20261215060000 +0000" stop="20261215062000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Karate</title></programme>
+<programme start="20261215062000 +0000" stop="20261215063000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
+<programme start="20261215063000 +0000" stop="20261215063500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
+<programme start="20261215063500 +0000" stop="20261215064000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Xe đạp</title></programme>
+<programme start="20261215064000 +0000" stop="20261215070500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261215070500 +0000" stop="20261215071000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
+<programme start="20261215071000 +0000" stop="20261215071500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: MMA</title></programme>
+<programme start="20261215071500 +0000" stop="20261215080000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Kéo co</title></programme>
+<programme start="20261215080000 +0000" stop="20261215083000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: ONE Championship - ONE 177</title></programme>
+<programme start="20261215083000 +0000" stop="20261215090000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: ONE Championship - ONE Fight Night 49</title></programme>
+<programme start="20261215090000 +0000" stop="20261215090500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống Thể thao Thành phố Hồ Chí Minh</title></programme>
+<programme start="20261215090500 +0000" stop="20261215091000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự ĐHTTTQ: Cầu mây</title></programme>
+<programme start="20261215091000 +0000" stop="20261215095500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Cầu lông</title></programme>
+<programme start="20261215095500 +0000" stop="20261215100000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Những khoảnh khắc đẹp ĐHTTTQ 2026</title></programme>
+<programme start="20261215100000 +0000" stop="20261215100500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Đi để khỏe: Đại hội Thể thao toàn quốc 2026</title></programme>
+<programme start="20261215100500 +0000" stop="20261215110000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261215110000 +0000" stop="20261215113000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Yoga chào buổi sáng</title></programme>
+<programme start="20261215113000 +0000" stop="20261215120000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể dục buổi sáng</title></programme>
+<programme start="20261215120000 +0000" stop="20261215124500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể thao 365</title></programme>
+<programme start="20261215124500 +0000" stop="20261215143000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Môn Lân Sư Rồng Đại hội thể thao 2026</title></programme>
+<programme start="20261215143000 +0000" stop="20261215151500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Dấu ấn môn Pickleball tại Đại hội thể thao 2026</title></programme>
+<programme start="20261215151500 +0000" stop="20261215160000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí Golf</title></programme>
+<programme start="20261215160000 +0000" stop="20261215163500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Dấu ấn đội tuyển quần vợt TPHCM tại Đại hội thể thao 2026</title></programme>
+<programme start="20261215163500 +0000" stop="20261215170000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tạp chí thể thao</title></programme>
+<programme start="20261215170000 +0000" stop="20261215184500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: V-League 2026/27 Công an TP.HCM - Thanh Hóa</title></programme>
+<programme start="20261215184500 +0000" stop="20261215193000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Tọa đàm: Dấu ấn môn Pickleball tại Đại hội thể thao 2026</title></programme>
+<programme start="20261215193000 +0000" stop="20261215210000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Môn bóng chuyền bãi biển Đại hội thể thao 2026</title></programme>
+<programme start="20261215210000 +0000" stop="20261215213000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Muôn màu thể thao</title></programme>
+<programme start="20261215213000 +0000" stop="20261215221000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống thể thao thành phố</title></programme>
+<programme start="20261215221000 +0000" stop="20261216000000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Môn Vovinam Đại hội thể thao 2026</title></programme>
+<programme start="20261216000000 +0000" stop="20261216010000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Thể thao không giới hạn</title></programme>
+<programme start="20261216010000 +0000" stop="20261216023000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">CLBTT: Môn Lân Sư Rồng Đại hội thể thao 2026</title></programme>
+<programme start="20261216023000 +0000" stop="20261216023500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Đại hội thể thao toàn quốc 2026</title></programme>
+<programme start="20261216023500 +0000" stop="20261216033000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể thao 365</title></programme>
+<programme start="20261216033000 +0000" stop="20261216033500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Phóng sự: Đại hội thể thao 2026</title></programme>
+<programme start="20261216033500 +0000" stop="20261216041500 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Nhịp sống thể thao thành phố</title></programme>
+<programme start="20261216041500 +0000" stop="20261216042000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Đại hội thể thao toàn quốc 2026</title></programme>
+<programme start="20261216042000 +0000" stop="20261216043000 +0000" channel="VN1#HTV.Thể.thao.vn"><title lang="vi">Bản tin Thể thao 365</title></programme>
+<programme start="20261215060000 +0000" stop="20261215060300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Tiếp tục chương trình</title></programme>
+<programme start="20261215060300 +0000" stop="20261215065400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 49</title></programme>
+<programme start="20261215065400 +0000" stop="20261215070600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Đọt choại đồng bưng</title></programme>
+<programme start="20261215070600 +0000" stop="20261215074900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông</title></programme>
+<programme start="20261215074900 +0000" stop="20261215080000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Vũ khúc hồn Việt</title></programme>
+<programme start="20261215080000 +0000" stop="20261215082400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Sự sống trong đại dương - Tập 1</title></programme>
+<programme start="20261215082400 +0000" stop="20261215085200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: CV của bạn, AI đọc hay người đọc?</title></programme>
+<programme start="20261215085200 +0000" stop="20261215092100 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261215092100 +0000" stop="20261215095100 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 2</title></programme>
+<programme start="20261215095100 +0000" stop="20261215104900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 50</title></programme>
+<programme start="20261215104900 +0000" stop="20261215110200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Bước ra từ bóng tối</title></programme>
+<programme start="20261215110200 +0000" stop="20261215113000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Ô tô mua dễ - Nuôi khó</title></programme>
+<programme start="20261215113000 +0000" stop="20261215121400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông</title></programme>
+<programme start="20261215121400 +0000" stop="20261215124400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Vì sao người cao tuổi hay bị nghẹn khi ăn?</title></programme>
+<programme start="20261215124400 +0000" stop="20261215125800 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Theo dấu cá Linh - Tập 1</title></programme>
+<programme start="20261215125800 +0000" stop="20261215133200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Nông nghiệp thông minh: Nâng cao giá trị chuỗi dược liệu</title></programme>
+<programme start="20261215133200 +0000" stop="20261215135500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những mảnh ghép của cuộc sống: Giải mã gene người Việt - Tập 1</title></programme>
+<programme start="20261215135500 +0000" stop="20261215143800 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Ngừa phế cầu từ sớm, bảo vệ con trước áp lực kháng thuốc</title></programme>
+<programme start="20261215143800 +0000" stop="20261215150000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Sức sống từ trà</title></programme>
+<programme start="20261215150000 +0000" stop="20261215152500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: CV của bạn, AI đọc hay người đọc?</title></programme>
+<programme start="20261215152500 +0000" stop="20261215153000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Về quê: Cà phê thông minh thoát nghèo</title></programme>
+<programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261215160000 +0000" stop="20261215161500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Theo dấu cá Linh - Tập 1</title></programme>
+<programme start="20261215161500 +0000" stop="20261215164500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Công nghệ nội soi ruột non</title></programme>
+<programme start="20261215164500 +0000" stop="20261215170000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Vì một Việt Nam bền vững: Khi hạt cà phê khai báo nơi mình sinh ra</title></programme>
+<programme start="20261215170000 +0000" stop="20261215172000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Sự sống trong đại dương - Tập 2</title></programme>
+<programme start="20261215172000 +0000" stop="20261215173000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Nhà nông chuyên nghiệp</title></programme>
+<programme start="20261215173000 +0000" stop="20261215181500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Yêu trước ngày cưới - Tập 1</title></programme>
+<programme start="20261215181500 +0000" stop="20261215183000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Từ những miền quê: Xuân về trên bản Thái</title></programme>
+<programme start="20261215183000 +0000" stop="20261215185500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: CV của bạn, AI đọc hay người đọc?</title></programme>
+<programme start="20261215185500 +0000" stop="20261215190000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Trái tim cho em: Mẹ Hạnh đừng khóc - Khang sẽ ổn thôi</title></programme>
+<programme start="20261215190000 +0000" stop="20261215193000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Sự sống trong đại dương - Tập 3</title></programme>
+<programme start="20261215193000 +0000" stop="20261215200000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những mảnh ghép của cuộc sống: Giải mã gene người Việt - Tập 2</title></programme>
+<programme start="20261215200000 +0000" stop="20261215204500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Được mùa - Chốt giá</title></programme>
+<programme start="20261215204500 +0000" stop="20261215210000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Kiến thức cộng đồng: Điểm tựa pháp lý</title></programme>
+<programme start="20261215210000 +0000" stop="20261215213000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim tài liệu: Giấc mơ của voi nhà - Phần 1</title></programme>
+<programme start="20261215213000 +0000" stop="20261215220000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261215220000 +0000" stop="20261215221500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Tiềm lực Quốc phòng Việt Nam</title></programme>
+<programme start="20261215221500 +0000" stop="20261215223000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV kết nối</title></programme>
+<programme start="20261215223000 +0000" stop="20261215224300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Điểm hẹn bản sắc</title></programme>
+<programme start="20261215224300 +0000" stop="20261215224500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Thông báo - Ghi ơn</title></programme>
+<programme start="20261215224500 +0000" stop="20261215232500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông</title></programme>
+<programme start="20261215232500 +0000" stop="20261215233000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Nhịp đập Việt Nam: Hương vị xôi Phú Thượng</title></programme>
+<programme start="20261215233000 +0000" stop="20261216000000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Giao lưu - Tọa đàm: Cái lý bản mình - Số 7</title></programme>
+<programme start="20261216000000 +0000" stop="20261216001500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Kiến thức cộng đồng: Luật Bảo hiểm tiền gửi 2025</title></programme>
+<programme start="20261216001500 +0000" stop="20261216003000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những bông hoa nhỏ</title></programme>
+<programme start="20261216003000 +0000" stop="20261216010000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Hiểu con tuổi tween</title></programme>
+<programme start="20261216010000 +0000" stop="20261216014500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Tình yêu trong ngõ nhỏ - Tập 35</title></programme>
+<programme start="20261216014500 +0000" stop="20261216021500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: CV của bạn, AI đọc hay người đọc?</title></programme>
+<programme start="20261216021500 +0000" stop="20261216024500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261216024500 +0000" stop="20261216030000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khát vọng xanh: Hành động vì môi trường</title></programme>
+<programme start="20261216030000 +0000" stop="20261216033000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim tài liệu: Giấc mơ cửa voi nhà - Phần 2</title></programme>
+<programme start="20261216033000 +0000" stop="20261216033500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phóng sự: Nâng chất đội ngũ - Nâng chất giáo dục</title></programme>
+<programme start="20261216033500 +0000" stop="20261216040000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Ngừa phế cầu từ sớm, bảo vệ con trước áp lực kháng thuốc</title></programme>
+<programme start="20261216040000 +0000" stop="20261216041500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Sách hay thay đổi cuộc đời</title></programme>
+<programme start="20261216041500 +0000" stop="20261216044500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Hiểu con tuổi tween</title></programme>
+<programme start="20261216044500 +0000" stop="20261216050000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Theo dấu cá Linh - Tập 2</title></programme>
+<programme start="20261216050000 +0000" stop="20261216053000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Sự sống trong đại dương - Tập 3</title></programme>
+<programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261216060000 +0000" stop="20261216065300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 43</title></programme>
+<programme start="20261216065300 +0000" stop="20261216070800 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Đất lành - Tập 1</title></programme>
+<programme start="20261216070800 +0000" stop="20261216075200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông</title></programme>
+<programme start="20261216075200 +0000" stop="20261216080300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Sức sống từ trà</title></programme>
+<programme start="20261216080300 +0000" stop="20261216083000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Những người bạn đặc biệt - Tập 8</title></programme>
+<programme start="20261216083000 +0000" stop="20261216085900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Để học sinh làm chủ AI</title></programme>
+<programme start="20261216085900 +0000" stop="20261216093000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261216093000 +0000" stop="20261216100000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 4</title></programme>
+<programme start="20261216100000 +0000" stop="20261216104600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 44</title></programme>
+<programme start="20261216104600 +0000" stop="20261216105900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Trở về để giữ bản sắc quê hương</title></programme>
+<programme start="20261216105900 +0000" stop="20261216112900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Tự do chi tiêu - Đâu là giới hạn ?</title></programme>
+<programme start="20261216112900 +0000" stop="20261216121400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Bạn của nhà nông</title></programme>
+<programme start="20261216121400 +0000" stop="20261216124500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Từ hơi ấm tự nhiên đến kỹ thuật đột phá</title></programme>
+<programme start="20261216124500 +0000" stop="20261216130000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Đất lành - Tập 2</title></programme>
+<programme start="20261216130000 +0000" stop="20261216133300 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Chuyện nhà thời nay: Lan tỏa tinh hoa nghề mộc quê hương ra thế giới</title></programme>
+<programme start="20261216133300 +0000" stop="20261216140000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Những mảnh ghép của cuộc sống: Cuộc đua vô hình - Tập 4</title></programme>
+<programme start="20261216140000 +0000" stop="20261216144500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe</title></programme>
+<programme start="20261216144500 +0000" stop="20261216145800 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Dám sống: Sức sống từ trà</title></programme>
+<programme start="20261216145800 +0000" stop="20261216152600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Tại sao giới trẻ học nghề ngày càng nhiều ?</title></programme>
+<programme start="20261216152600 +0000" stop="20261216155200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261216155200 +0000" stop="20261216160700 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Ký sự: Đất lành - Tập 2</title></programme>
+<programme start="20261216160700 +0000" stop="20261216163600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">VTV Sống khỏe: Ánh sáng 3D thắp lên nhịp đập mới</title></programme>
+<programme start="20261216163600 +0000" stop="20261216165000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Vì một Việt Nam bền vững: Đảm bảo an toàn cho công trình trước thiên tai</title></programme>
+<programme start="20261216165000 +0000" stop="20261216172000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Bảo tồn các loài vật - Tập 1</title></programme>
+<programme start="20261216172000 +0000" stop="20261216173000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Nhà nông chuyên nghiệp</title></programme>
+<programme start="20261216173000 +0000" stop="20261216181500 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim truyện: Bí thư Tỉnh ủy - Tập 45</title></programme>
+<programme start="20261216181500 +0000" stop="20261216181900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Từ những miền quê: Múa tứ linh ở Vĩnh Bảo</title></programme>
+<programme start="20261216181900 +0000" stop="20261216184600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Tự do chi tiêu - Đâu là giới hạn ?</title></programme>
+<programme start="20261216184600 +0000" stop="20261216185200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Về quê: Mô hình vú sữa bơ hồng</title></programme>
+<programme start="20261216185200 +0000" stop="20261216192200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Khám phá thế giới: Bảo tồn các loài vật - Tập 2</title></programme>
+<programme start="20261216192200 +0000" stop="20261216192900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phóng sự: Đổi mới sáng tạo và tự chủ AI trong cải cách hành chính công</title></programme>
+<programme start="20261216192900 +0000" stop="20261216195800 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim tài liệu: Chuyển mình - Phần 1</title></programme>
+<programme start="20261216195800 +0000" stop="20261216205800 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Tọa độ việc làm</title></programme>
+<programme start="20261216205800 +0000" stop="20261216213200 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Phim tài liệu: Chuyển mình - Phần 2</title></programme>
+<programme start="20261216213200 +0000" stop="20261216215700 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">S - Tech</title></programme>
+<programme start="20261216215700 +0000" stop="20261216222400 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Đi tìm đồng đội</title></programme>
+<programme start="20261216222400 +0000" stop="20261216223900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Điểm hẹn bản sắc: Tết Xíp Xí - Hẹn ngày vui bản Thái</title></programme>
+<programme start="20261216223900 +0000" stop="20261216232600 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Thông báo - Ghi ơn</title></programme>
+<programme start="20261216232600 +0000" stop="20261216232900 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Nhịp đập Việt Nam: Nghề nung cà ràng ở Phú An</title></programme>
+<programme start="20261216232900 +0000" stop="20261217000000 +0000" channel="VN1#VTV2.HD.vn"><title lang="vi">Giao lưu - Tọa đàm: Cái lý bản mình - Số 6</title></programme>
+<programme start="20261215060000 +0000" stop="20261215060300 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Tiếp tục chương trình</title></programme>
+<programme start="20261215060300 +0000" stop="20261215065400 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Hoa nở về đêm - Tập 7</title></programme>
+<programme start="20261215065400 +0000" stop="20261215073000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261215073000 +0000" stop="20261215081400 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chiến sĩ - Đường tới vinh quang</title></programme>
+<programme start="20261215081400 +0000" stop="20261215090000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay: Yến và 7 trường top đầu thế giới - Phần 4</title></programme>
+<programme start="20261215090000 +0000" stop="20261215094700 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Không thời gian - Tập 17</title></programme>
+<programme start="20261215094700 +0000" stop="20261215103800 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Bộ ba lão làng - Tập 8</title></programme>
+<programme start="20261215103800 +0000" stop="20261215111200 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao check: Ca sĩ Hồ Đông Quan</title></programme>
+<programme start="20261215111200 +0000" stop="20261215120000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Sóng gió bên nhau - Tập 15</title></programme>
+<programme start="20261215120000 +0000" stop="20261215124500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Cà phê sáng</title></programme>
+<programme start="20261215124500 +0000" stop="20261215130100 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
+<programme start="20261215130100 +0000" stop="20261215130500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việc tử tế</title></programme>
+<programme start="20261215130500 +0000" stop="20261215131200 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">VTV kết nối</title></programme>
+<programme start="20261215131200 +0000" stop="20261215132500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Nét ẩm thực Việt: Vị bánh nẳng ở miền Bình Yên</title></programme>
+<programme start="20261215132500 +0000" stop="20261215133100 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao 24h</title></programme>
+<programme start="20261215133100 +0000" stop="20261215133700 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Quà tặng cuộc sống: Làm ơn mắc oán</title></programme>
+<programme start="20261215133700 +0000" stop="20261215134200 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việt Nam đa sắc</title></programme>
+<programme start="20261215134200 +0000" stop="20261215135000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Mỗi ngày một niềm vui</title></programme>
+<programme start="20261215135000 +0000" stop="20261215135700 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
+<programme start="20261215135700 +0000" stop="20261215140100 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">S- Việt Nam: Mênh mông mùa nước nổi</title></programme>
+<programme start="20261215140100 +0000" stop="20261215141500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Con đến đây</title></programme>
+<programme start="20261215141500 +0000" stop="20261215142000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Trái tim cho em: Mẹ Hạnh đừng khóc - Khang sẽ ổn thôi</title></programme>
+<programme start="20261215142000 +0000" stop="20261215151000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Thầy cãi thời Joseon - Tập 16</title></programme>
+<programme start="20261215151000 +0000" stop="20261215160000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chiến sĩ - Đường tới vinh quang</title></programme>
+<programme start="20261215160000 +0000" stop="20261215163500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay: Ngôi nhà trong mơ - Phần 1</title></programme>
+<programme start="20261215163500 +0000" stop="20261215164000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việc tử tế</title></programme>
+<programme start="20261215164000 +0000" stop="20261215171000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261215171000 +0000" stop="20261215171500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Tiêu điểm doanh nghiệp</title></programme>
+<programme start="20261215171500 +0000" stop="20261215173000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
+<programme start="20261215173000 +0000" stop="20261215174500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
+<programme start="20261215174500 +0000" stop="20261215180000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phụ nữ là số 1: Cau điếc - Tập 58</title></programme>
+<programme start="20261215180000 +0000" stop="20261215185000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Sóng gió bên nhau - Tập 16</title></programme>
+<programme start="20261215185000 +0000" stop="20261215190000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việt Nam đa sắc</title></programme>
+<programme start="20261215190000 +0000" stop="20261215195000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Thầy cãi thời Joseon - Tập 17</title></programme>
+<programme start="20261215195000 +0000" stop="20261215203000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Vũ trụ Fandom</title></programme>
+<programme start="20261215203000 +0000" stop="20261215212000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Vua tiếng Việt</title></programme>
+<programme start="20261215212000 +0000" stop="20261215215000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay: Ngôi nhà trong mơ - Phần 1</title></programme>
+<programme start="20261215215000 +0000" stop="20261215221000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
+<programme start="20261215221000 +0000" stop="20261215230000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Không thời gian - Tập 18</title></programme>
+<programme start="20261215230000 +0000" stop="20261215231000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
+<programme start="20261215231000 +0000" stop="20261215231500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Mỗi ngày một niềm vui</title></programme>
+<programme start="20261215231500 +0000" stop="20261215232000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việc tử tế</title></programme>
+<programme start="20261215232000 +0000" stop="20261215232900 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Tiêu điểm doanh nghiệp</title></programme>
+<programme start="20261215232900 +0000" stop="20261215233000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thời tiết</title></programme>
+<programme start="20261215233000 +0000" stop="20261216000000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261216000000 +0000" stop="20261216003500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Bầu trời rực nắng - Tập 39</title></programme>
+<programme start="20261216003500 +0000" stop="20261216005000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Trạm đa sắc</title></programme>
+<programme start="20261216005000 +0000" stop="20261216010000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Những bông hoa nhỏ - Vườn Tween: Khám phá nhà bếp TH School - Phần 2</title></programme>
+<programme start="20261216010000 +0000" stop="20261216015500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thời sự</title></programme>
+<programme start="20261216015500 +0000" stop="20261216020000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Thật - Giả kiểm chứng</title></programme>
+<programme start="20261216020000 +0000" stop="20261216025000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện 20h00: Căn nhà không mái che - Tập 29</title></programme>
+<programme start="20261216025000 +0000" stop="20261216030000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
+<programme start="20261216030000 +0000" stop="20261216035500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Ai là triệu phú</title></programme>
+<programme start="20261216035500 +0000" stop="20261216040000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Quà tặng cuộc sống: Phú ông sính ngoại</title></programme>
+<programme start="20261216040000 +0000" stop="20261216040500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Sao 24h</title></programme>
+<programme start="20261216040500 +0000" stop="20261216043500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261216043500 +0000" stop="20261216053000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Bộ ba lão làng - Tập 9</title></programme>
+<programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Hiểu sâu - Sống chất: Trả tiền cho AI - Nhận lại được gì?</title></programme>
+<programme start="20261216060000 +0000" stop="20261216061000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Hiểu sâu - sống chất</title></programme>
+<programme start="20261216061000 +0000" stop="20261216070000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Hoa nở về đêm - Tập 8</title></programme>
+<programme start="20261216070000 +0000" stop="20261216073000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261216073000 +0000" stop="20261216082000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Vui - khỏe - có ích</title></programme>
+<programme start="20261216082000 +0000" stop="20261216085000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay: Ngôi nhà trong mơ - Phần 1</title></programme>
+<programme start="20261216085000 +0000" stop="20261216094500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Không thời gian - Tập 18</title></programme>
+<programme start="20261216094500 +0000" stop="20261216103500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Bộ ba lão làng - Tập 9</title></programme>
+<programme start="20261216103500 +0000" stop="20261216110000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261216110000 +0000" stop="20261216120000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Sóng gió bên nhau - Tập 16</title></programme>
+<programme start="20261216120000 +0000" stop="20261216124500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Cà phê sáng</title></programme>
+<programme start="20261216124500 +0000" stop="20261216130500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
+<programme start="20261216130500 +0000" stop="20261216134000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">VTV kết nối</title></programme>
+<programme start="20261216134000 +0000" stop="20261216140000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
+<programme start="20261216140000 +0000" stop="20261216141000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Con đến đây</title></programme>
+<programme start="20261216141000 +0000" stop="20261216142000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Cùng em đến trường</title></programme>
+<programme start="20261216142000 +0000" stop="20261216151000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Thầy cãi thời Joseon - Tập 17</title></programme>
+<programme start="20261216151000 +0000" stop="20261216160000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Ai là triệu phú</title></programme>
+<programme start="20261216160000 +0000" stop="20261216164000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay: Ngôi nhà trong mơ - Phần 2</title></programme>
+<programme start="20261216164000 +0000" stop="20261216171500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261216171500 +0000" stop="20261216173000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
+<programme start="20261216173000 +0000" stop="20261216174500 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
+<programme start="20261216174500 +0000" stop="20261216180000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phụ nữ là số 1: Cau điếc - Tập 59</title></programme>
+<programme start="20261216180000 +0000" stop="20261216185000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Sóng gió bên nhau - Tập 17</title></programme>
+<programme start="20261216185000 +0000" stop="20261216190000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Việt Nam đa sắc</title></programme>
+<programme start="20261216190000 +0000" stop="20261216195000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Thầy cãi thời Joseon - Tập 18</title></programme>
+<programme start="20261216195000 +0000" stop="20261216203000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chiến sĩ - Đường tới vinh quang</title></programme>
+<programme start="20261216203000 +0000" stop="20261216212000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Khoa học vì sự sống</title></programme>
+<programme start="20261216212000 +0000" stop="20261216215000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Chuyện nhà thời nay: Ngôi nhà trong mơ - Phần 2</title></programme>
+<programme start="20261216215000 +0000" stop="20261216221000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Gì thế nhỉ</title></programme>
+<programme start="20261216221000 +0000" stop="20261216230000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Phim truyện: Không thời gian - Tập 19</title></programme>
+<programme start="20261216230000 +0000" stop="20261216232000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Điều nhỏ bé kỳ diệu</title></programme>
+<programme start="20261216232000 +0000" stop="20261216233000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Tiêu điểm doanh nghiệp</title></programme>
+<programme start="20261216233000 +0000" stop="20261217000000 +0000" channel="VN1#VTV3.HD.vn"><title lang="vi">Bạn kể tôi nghe</title></programme>
+<programme start="20261215060000 +0000" stop="20261215064500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Cảm ơn bác sỹ - Tập 36</title></programme>
+<programme start="20261215064500 +0000" stop="20261215073000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện cuối tuần: Một cuộc tấn công - Tập 55</title></programme>
+<programme start="20261215073000 +0000" stop="20261215074500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Nẻo về nguồn cội: Những làng gốm cổ ven sông</title></programme>
+<programme start="20261215074500 +0000" stop="20261215080000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tiêu điểm chính sách: Pháp luật trong kỷ nguyên số</title></programme>
+<programme start="20261215080000 +0000" stop="20261215081500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Hiểu luật mỗi ngày: Cơ chế giữ chân nhân tài công nghệ</title></programme>
+<programme start="20261215081500 +0000" stop="20261215084500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim tài liệu: Hầm chỉ huy tác chiến T1</title></programme>
+<programme start="20261215084500 +0000" stop="20261215090000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Check in Việt Nam: Đi tìm bí kíp trường thọ</title></programme>
+<programme start="20261215090000 +0000" stop="20261215092000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kỷ niệm thanh xuân</title></programme>
+<programme start="20261215092000 +0000" stop="20261215094500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chị em gỡ rối</title></programme>
+<programme start="20261215094500 +0000" stop="20261215100000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Giải mã cuộc sống: Bí mật thời gian của cây di sản</title></programme>
+<programme start="20261215100000 +0000" stop="20261215101500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tiếu Lâm du ký</title></programme>
+<programme start="20261215101500 +0000" stop="20261215110000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Gameshow Người đứng thẳng</title></programme>
+<programme start="20261215110000 +0000" stop="20261215112500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Nữ chủ - Tập 32</title></programme>
+<programme start="20261215112500 +0000" stop="20261215113500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tám công sở: Trạm cứu hộ tình yêu - Tập 153</title></programme>
+<programme start="20261215113500 +0000" stop="20261215114000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chuyện phố phường</title></programme>
+<programme start="20261215114000 +0000" stop="20261215114500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
+<programme start="20261215114500 +0000" stop="20261215121500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truy vết</title></programme>
+<programme start="20261215121500 +0000" stop="20261215123000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">24 giờ nói thật</title></programme>
+<programme start="20261215123000 +0000" stop="20261215130000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Sáng Phương Nam</title></programme>
+<programme start="20261215130000 +0000" stop="20261215131500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Công nghệ xanh</title></programme>
+<programme start="20261215131500 +0000" stop="20261215133000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khám phá cuộc sống</title></programme>
+<programme start="20261215133000 +0000" stop="20261215135000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khi mẹ ra tay</title></programme>
+<programme start="20261215135000 +0000" stop="20261215140000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kính đa chiều</title></programme>
+<programme start="20261215140000 +0000" stop="20261215141500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Ký sự: Nguồn lực bứt phá - Tập 12</title></programme>
+<programme start="20261215141500 +0000" stop="20261215150000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
+<programme start="20261215150000 +0000" stop="20261215151500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: Thành phố Hồ Chí Minh khơi thông vốn hỗ trợ doanh nghiệp</title></programme>
+<programme start="20261215151500 +0000" stop="20261215153000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">24 giờ nói thật</title></programme>
+<programme start="20261215153000 +0000" stop="20261215160000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Bí mật thế kỷ: Sự thật về những bộ phim chiến tranh - Tập 1</title></programme>
+<programme start="20261215160000 +0000" stop="20261215163000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truy vết</title></programme>
+<programme start="20261215163000 +0000" stop="20261215164500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự</title></programme>
+<programme start="20261215164500 +0000" stop="20261215165000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
+<programme start="20261215165000 +0000" stop="20261215165500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thành phố ấm áp tình người</title></programme>
+<programme start="20261215165500 +0000" stop="20261215170000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: Pin cát - Giải pháp công nghệ xanh của TPHCM</title></programme>
+<programme start="20261215170000 +0000" stop="20261215173000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Định mệnh gọi tên nhau - Tập 17</title></programme>
+<programme start="20261215173000 +0000" stop="20261215175000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Quả cầu thông thái</title></programme>
+<programme start="20261215175000 +0000" stop="20261215180000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Alo Doctor</title></programme>
+<programme start="20261215180000 +0000" stop="20261215183000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Toàn cảnh 24h</title></programme>
+<programme start="20261215183000 +0000" stop="20261215191500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Cảm ơn bác sỹ - Tập 37</title></programme>
+<programme start="20261215191500 +0000" stop="20261215200000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Mật mã nụ cười - Tập 20</title></programme>
+<programme start="20261215200000 +0000" stop="20261215202000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đấu trường ẩm thực</title></programme>
+<programme start="20261215202000 +0000" stop="20261215204000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thuận vợ thuận chồng</title></programme>
+<programme start="20261215204000 +0000" stop="20261215210000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khi mẹ ra tay</title></programme>
+<programme start="20261215210000 +0000" stop="20261215211500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: Thành phố Hồ Chí Minh lan tỏa văn hóa đọc</title></programme>
+<programme start="20261215211500 +0000" stop="20261215220000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
+<programme start="20261215220000 +0000" stop="20261215222500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Nữ chủ - Tập 33</title></programme>
+<programme start="20261215222500 +0000" stop="20261215223000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: TPHCM giải bài toán nhân lực làm việc số - Động lực từ chính sách</title></programme>
+<programme start="20261215223000 +0000" stop="20261215224500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Việt Nam ơi - Mình cùng đi: Những điểm đến ấn tượng tại Vĩnh Long</title></programme>
+<programme start="20261215224500 +0000" stop="20261215230000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">360 độ Khỏe - Đẹp: Giảm cân bằng chế độ dinh dưỡng sao cho hợp lý</title></programme>
+<programme start="20261215230000 +0000" stop="20261215231500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: TPHCM - Vận dụng luật phát triển đô thị gỡ vướng dự án treo</title></programme>
+<programme start="20261215231500 +0000" stop="20261215232000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
+<programme start="20261215232000 +0000" stop="20261215233000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Con yêu ơi đừng sợ</title></programme>
+<programme start="20261215233000 +0000" stop="20261215235000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đấu trường ẩm thực nhí</title></programme>
+<programme start="20261215235000 +0000" stop="20261216000000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tám công sở: Trạm cứu hộ tình yêu - Tập 154</title></programme>
+<programme start="20261216000000 +0000" stop="20261216004500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Toàn cảnh 24h</title></programme>
+<programme start="20261216004500 +0000" stop="20261216010000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Làng cười, cười cả làng</title></programme>
+<programme start="20261216010000 +0000" stop="20261216013000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Định mệnh gọi tên nhau - Tập 18</title></programme>
+<programme start="20261216013000 +0000" stop="20261216020000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Trai đẹp vào bếp</title></programme>
+<programme start="20261216020000 +0000" stop="20261216021000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kính đa chiều</title></programme>
+<programme start="20261216021000 +0000" stop="20261216030000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Một thời rực rỡ - Tập 11</title></programme>
+<programme start="20261216030000 +0000" stop="20261216031500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Hiểu luật mỗi ngày: Một lần khai báo - Nhiều lần sử dụng</title></programme>
+<programme start="20261216031500 +0000" stop="20261216040000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Trả giá - Tập 6</title></programme>
+<programme start="20261216040000 +0000" stop="20261216041500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Việt Nam ơi - Mình cùng đi: Cồn Thới Sơn - Tìm về bình yên nơi miền sông nước</title></programme>
+<programme start="20261216041500 +0000" stop="20261216043000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đời rất đẹp</title></programme>
+<programme start="20261216043000 +0000" stop="20261216050000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đời nghệ sĩ</title></programme>
+<programme start="20261216050000 +0000" stop="20261216051000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thức tỉnh tâm hồn: Tham bát bỏ mâm</title></programme>
+<programme start="20261216051000 +0000" stop="20261216053000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Bước chân khám phá</title></programme>
+<programme start="20261216053000 +0000" stop="20261216060000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truy vết</title></programme>
+<programme start="20261216060000 +0000" stop="20261216064500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Cảm ơn bác sỹ - Tập 37</title></programme>
+<programme start="20261216064500 +0000" stop="20261216073000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Cuối tuần kể chuyện</title></programme>
+<programme start="20261216073000 +0000" stop="20261216074500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Nẻo về nguồn cội: Biểu tượng trâu trong văn hoá tín ngưỡng của người La Chỉ</title></programme>
+<programme start="20261216074500 +0000" stop="20261216080000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đường dây nóng VTV9</title></programme>
+<programme start="20261216080000 +0000" stop="20261216081500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">360 độ Khỏe - Đẹp: Bí kíp nuôi dạy con</title></programme>
+<programme start="20261216081500 +0000" stop="20261216083500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tầm nhìn bất động sản</title></programme>
+<programme start="20261216083500 +0000" stop="20261216084500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kính đa chiều</title></programme>
+<programme start="20261216084500 +0000" stop="20261216090000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Việt Nam ơi - Mình cùng đi: Những điểm đến ấn tượng tại Vĩnh Long</title></programme>
+<programme start="20261216090000 +0000" stop="20261216094500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Sàn đấu ngôi sao</title></programme>
+<programme start="20261216094500 +0000" stop="20261216100000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Nội thất không giới hạn: Nơi bản sắc giao thoa - Phần 2</title></programme>
+<programme start="20261216100000 +0000" stop="20261216101500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thức tỉnh tâm hồn: Tham bát bỏ mâm</title></programme>
+<programme start="20261216101500 +0000" stop="20261216103500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đấu trường ẩm thực</title></programme>
+<programme start="20261216103500 +0000" stop="20261216110000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thuận vợ thuận chồng</title></programme>
+<programme start="20261216110000 +0000" stop="20261216112500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Nữ chủ - Tập 33</title></programme>
+<programme start="20261216112500 +0000" stop="20261216113500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tám công sở: Trạm cứu hộ tình yêu - Tập 154</title></programme>
+<programme start="20261216113500 +0000" stop="20261216114000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chuyện phố phường</title></programme>
+<programme start="20261216114000 +0000" stop="20261216114500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
+<programme start="20261216114500 +0000" stop="20261216121500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truy vết</title></programme>
+<programme start="20261216121500 +0000" stop="20261216123000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">24 giờ nói thật</title></programme>
+<programme start="20261216123000 +0000" stop="20261216130000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Sáng Phương Nam</title></programme>
+<programme start="20261216130000 +0000" stop="20261216131500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Hiểu luật mỗi ngày: Một lần khai báo - Nhiều lần sử dụng</title></programme>
+<programme start="20261216131500 +0000" stop="20261216133000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Giải mã cuộc sống: Bí mật thời gian của cây di sản</title></programme>
+<programme start="20261216133000 +0000" stop="20261216135000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khi mẹ ra tay</title></programme>
+<programme start="20261216135000 +0000" stop="20261216140000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Kính đa chiều</title></programme>
+<programme start="20261216140000 +0000" stop="20261216141500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Ký sự: Nguồn lực bứt phá - Tập 13</title></programme>
+<programme start="20261216141500 +0000" stop="20261216150000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Chữa bệnh cùng chuyên gia</title></programme>
+<programme start="20261216150000 +0000" stop="20261216151500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: TPHCM đổi mới PCCC ở khu dân cư, trường học</title></programme>
+<programme start="20261216151500 +0000" stop="20261216153000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">24 giờ nói thật</title></programme>
+<programme start="20261216153000 +0000" stop="20261216160000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Bí mật thế kỷ: Sự thật về những bộ phim chiến tranh - Tập 2</title></programme>
+<programme start="20261216160000 +0000" stop="20261216163000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Truy vết</title></programme>
+<programme start="20261216163000 +0000" stop="20261216164500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: Trợ giúp pháp lý cho đồng bào miền núi</title></programme>
+<programme start="20261216164500 +0000" stop="20261216165000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
+<programme start="20261216165000 +0000" stop="20261216165500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thành phố ấm áp tình người</title></programme>
+<programme start="20261216165500 +0000" stop="20261216170000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: TPHCM bài toán giữ chân nhân tài công nghệ số</title></programme>
+<programme start="20261216170000 +0000" stop="20261216173000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Định mệnh gọi tên nhau - Tập 18</title></programme>
+<programme start="20261216173000 +0000" stop="20261216175000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Quả cầu thông thái</title></programme>
+<programme start="20261216175000 +0000" stop="20261216180000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Alo Doctor</title></programme>
+<programme start="20261216180000 +0000" stop="20261216183000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Toàn cảnh 24h</title></programme>
+<programme start="20261216183000 +0000" stop="20261216191500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Cảm ơn bác sỹ - Tập 38</title></programme>
+<programme start="20261216191500 +0000" stop="20261216200000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Mật mã nụ cười - Tập 21</title></programme>
+<programme start="20261216200000 +0000" stop="20261216201500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đời rất đẹp</title></programme>
+<programme start="20261216201500 +0000" stop="20261216204000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Đời nghệ sĩ</title></programme>
+<programme start="20261216204000 +0000" stop="20261216210000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Khi mẹ ra tay</title></programme>
+<programme start="20261216210000 +0000" stop="20261216211500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: Đường về</title></programme>
+<programme start="20261216211500 +0000" stop="20261216214500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Bí mật thế kỷ: Sự thật về những bộ phim chiến tranh - Tập 1</title></programme>
+<programme start="20261216214500 +0000" stop="20261216220000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">360 độ Khỏe - Đẹp: Bí kíp nuôi dạy con</title></programme>
+<programme start="20261216220000 +0000" stop="20261216222500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phim truyện: Nữ chủ - Tập 34</title></programme>
+<programme start="20261216222500 +0000" stop="20261216223000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: TPHCM tìm cơ chế để nhà khoa học được ghi nhận xứng đáng</title></programme>
+<programme start="20261216223000 +0000" stop="20261216224500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Việt Nam ơi - Mình cùng đi: Cồn Thới Sơn - Tìm về bình yên nơi miền sông nước</title></programme>
+<programme start="20261216224500 +0000" stop="20261216230000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Vì Nhân dân quên mình</title></programme>
+<programme start="20261216230000 +0000" stop="20261216231500 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Phóng sự: TPHồ Chí Minh dẫn đầu thu hút FDI chất lượng cao</title></programme>
+<programme start="20261216231500 +0000" stop="20261216232000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Thị trường 360 độ</title></programme>
+<programme start="20261216232000 +0000" stop="20261216235000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Vòng xoay lốc xoáy</title></programme>
+<programme start="20261216235000 +0000" stop="20261217000000 +0000" channel="VN1#VTV9.HD.vn"><title lang="vi">Tám công sở: Trạm cứu hộ tình yêu - Tập 155</title></programme>
 </tv>
