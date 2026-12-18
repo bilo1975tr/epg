@@ -1,35 +1,8 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261217">
-<channel id="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><display-name>Apart TV</display-name></channel>
-<channel id="RTLZwee.lu@SD"><display-name>RTL Zwee</display-name><icon src="https://i.imgur.com/7SmCtyy.png"/></channel>
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261218">
 <channel id="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><display-name>ESCH.TV</display-name></channel>
+<channel id="RTLZwee.lu@SD"><display-name>RTL Zwee</display-name><icon src="https://i.imgur.com/7SmCtyy.png"/></channel>
 <channel id="ChamberTV.lu@SD"><display-name>Chamber TV</display-name><icon src="https://i.imgur.com/0QHb3bc.png"/></channel>
-<programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217030000 +0000" stop="20261217040000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217070000 +0000" stop="20261217080000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217080000 +0000" stop="20261217090000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217090000 +0000" stop="20261217100000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217100000 +0000" stop="20261217110000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217110000 +0000" stop="20261217120000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217140000 +0000" stop="20261217150000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217150000 +0000" stop="20261217160000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
-<programme start="20261217170000 +0000" stop="20261217174500 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Grüezi miteinand</title><category lang="lb">Musik</category></programme>
-<programme start="20261217174500 +0000" stop="20261217180000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">automotoshow by carlo miller</title><category lang="lb">Info</category></programme>
-<programme start="20261217180000 +0000" stop="20261217181500 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Senioren-Oktoberfest 2026 zu Déifferdeng</title><category lang="lb">Info</category></programme>
-<programme start="20261217181500 +0000" stop="20261217183000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Sport Studio TV</title><desc lang="lb">De Carlo Miller mat enger neier Edtioun Sport Studio TV.</desc><category lang="lb">Magazin</category></programme>
-<programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Riicht eraus mam Astrid Lulling a Simone Beissel</title><category lang="lb">Gespräch</category></programme>
-<programme start="20261217190000 +0000" stop="20261217200500 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart Musek</title><category lang="lb">Musik</category></programme>
-<programme start="20261217200500 +0000" stop="20261217203500 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Adventmärkte am Wolfgangsee 2025</title><desc lang="lb">E Film vum Raymond Faber.</desc><category lang="lb">Info</category></programme>
-<programme start="20261217203500 +0000" stop="20261217225000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">De Pätter kënnt bei eis Heem</title><desc lang="lb">E lëschtegen 3-Akter vum Rich Ruppel gespillt vun &quot;Spaas an Eescht Weimerskirch&quot;.</desc><category lang="lb">Sonstige</category></programme>
-<programme start="20261217225000 +0000" stop="20261217230000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart Musek</title><category lang="lb">Musik</category></programme>
+<channel id="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><display-name>Apart TV</display-name></channel>
 <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
 <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
 <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
@@ -61,30 +34,28 @@
 <programme start="20261218214500 +0000" stop="20261218220000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Senioren-Oktoberfest 2026 zu Déifferdeng</title><category lang="lb">Info</category></programme>
 <programme start="20261218220000 +0000" stop="20261218223000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Adventmärkte am Wolfgangsee 2025</title><desc lang="lb">E Film vum Raymond Faber.</desc><category lang="lb">Info</category></programme>
 <programme start="20261218223000 +0000" stop="20261218230000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart Musek</title><category lang="lb">Musik</category></programme>
-<programme start="20261216230000 +0000" stop="20261217000000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217000000 +0000" stop="20261217010000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217010000 +0000" stop="20261217020000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217020000 +0000" stop="20261217030000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217030000 +0000" stop="20261217040000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217040000 +0000" stop="20261217050000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217070000 +0000" stop="20261217080000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217080000 +0000" stop="20261217090000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">E-reider</title><category lang="lb">Info</category></programme>
-<programme start="20261217090000 +0000" stop="20261217100000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217100000 +0000" stop="20261217110000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217110000 +0000" stop="20261217120000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217120000 +0000" stop="20261217130000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217130000 +0000" stop="20261217140000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217140000 +0000" stop="20261217150000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217150000 +0000" stop="20261217160000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217160000 +0000" stop="20261217170000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217170000 +0000" stop="20261217180000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217180000 +0000" stop="20261217190000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217200000 +0000" stop="20261217210000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217210000 +0000" stop="20261217220000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217220000 +0000" stop="20261217220000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219160000 +0000" stop="20261219164500 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">apart TV – Varia</title><category lang="lb">Info</category></programme>
+<programme start="20261219164500 +0000" stop="20261219190000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Handball by apart TV</title><desc lang="lb">Den Handball-Match HC Bierchem géint den Handball Esch live op apart TV.</desc><category lang="lb">Info</category></programme>
+<programme start="20261219190000 +0000" stop="20261219204500 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Das Wunder einer Grauzelweihnacht</title><desc lang="lb">Cottbuser Kindermusical presentéiert dëse Chrëschtdagsmusical.</desc><category lang="lb">Kultur</category></programme>
+<programme start="20261219204500 +0000" stop="20261219212500 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Adventsconcert Nouspelt 2016</title><category lang="lb">Musik</category></programme>
+<programme start="20261219212500 +0000" stop="20261219220000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Riicht eraus mam Astrid Lulling a Simone Beissel</title><category lang="lb">Gespräch</category></programme>
+<programme start="20261219220000 +0000" stop="20261219230000 +0000" channel="69c13430-8096-11e9-b5ca-f345a2ed0fbe"><title lang="lb">Le Jukebox de Baldo</title><desc lang="lb">Eng Museks-Jukebox presentéiert vum Baldo. Produktioun: Corine Houdart.</desc><category lang="lb">Info</category></programme>
 <programme start="20261217230000 +0000" stop="20261218000000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
 <programme start="20261218000000 +0000" stop="20261218010000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
 <programme start="20261218010000 +0000" stop="20261218020000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
@@ -105,22 +76,33 @@
 <programme start="20261218200000 +0000" stop="20261218210000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
 <programme start="20261218210000 +0000" stop="20261218220000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
 <programme start="20261218220000 +0000" stop="20261218220000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
-<programme start="20261217090000 +0000" stop="20261217130000 +0000" channel="ChamberTV.lu@SD"><title lang="lb">Retransmission en intégralité et en direct des séances de la Chambre</title><category lang="lb">Magazine</category></programme>
-<programme start="20261217130000 +0000" stop="20261218090000 +0000" channel="ChamberTV.lu@SD"><title lang="lb">Retransmission en intégralité et en direct des séances de la Chambre</title><category lang="lb">Magazine</category></programme>
+<programme start="20261218230000 +0000" stop="20261219000000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219000000 +0000" stop="20261219010000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219010000 +0000" stop="20261219020000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219020000 +0000" stop="20261219030000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219030000 +0000" stop="20261219040000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219040000 +0000" stop="20261219050000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219070000 +0000" stop="20261219080000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219080000 +0000" stop="20261219090000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">E-reider</title><category lang="lb">Info</category></programme>
+<programme start="20261219090000 +0000" stop="20261219100000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219100000 +0000" stop="20261219110000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219110000 +0000" stop="20261219120000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219120000 +0000" stop="20261219130000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219130000 +0000" stop="20261219140000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219140000 +0000" stop="20261219150000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219150000 +0000" stop="20261219160000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219160000 +0000" stop="20261219170000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219180000 +0000" stop="20261219190000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219200000 +0000" stop="20261219210000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219210000 +0000" stop="20261219220000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
+<programme start="20261219220000 +0000" stop="20261219220000 +0000" channel="5e3b4ff0-83b7-11e9-a0f7-b16899773165"><title lang="lb">esch.tv Info</title><category lang="lb">Info</category></programme>
 <programme start="20261218090000 +0000" stop="20261218130000 +0000" channel="ChamberTV.lu@SD"><title lang="lb">Retransmission en intégralité et en direct des séances de la Chambre</title><category lang="lb">Magazine</category></programme>
 <programme start="20261218130000 +0000" stop="20261219090000 +0000" channel="ChamberTV.lu@SD"><title lang="lb">Retransmission en intégralité et en direct des séances de la Chambre</title><category lang="lb">Magazine</category></programme>
-<programme start="20261217000000 +0000" stop="20261217050000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category></programme>
-<programme start="20261217050000 +0000" stop="20261217060000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category></programme>
-<programme start="20261217060000 +0000" stop="20261217070000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioune vu Journal</title><category lang="lb">Info</category></programme>
-<programme start="20261217070000 +0000" stop="20261217173000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category></programme>
-<programme start="20261217173000 +0000" stop="20261217175000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Musekbox</title><category lang="lb">Unterhaltung</category></programme>
-<programme start="20261217175000 +0000" stop="20261217180000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Invité vun der Redaktioun</title><category lang="lb">Gespräch</category></programme>
-<programme start="20261217180000 +0000" stop="20261217180100 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Meteoflash</title><category lang="lb">Nachrichten</category></programme>
-<programme start="20261217180100 +0000" stop="20261217181500 +0000" channel="RTLZwee.lu@SD"><title lang="lb">De Magazin</title><category lang="lb">Info</category></programme>
-<programme start="20261217181500 +0000" stop="20261217183000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">De Magazin – De Lëtzebuerger vum Joer</title><desc lang="lb">Wéi all Joer konnt Dir Är Kandidate fir den Titel Lëtzebuerger vum Joer proposéieren an duerno ofstëmmen.</desc><category lang="lb">Info</category></programme>
-<programme start="20261217183000 +0000" stop="20261217190000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">De Journal</title><category lang="lb">Info</category></programme>
-<programme start="20261217190000 +0000" stop="20261217200000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioun vum Magazin a Journal</title><category lang="lb">Info</category></programme>
-<programme start="20261217200000 +0000" stop="20261218000000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioune vu Journal</title><category lang="lb">Info</category></programme>
+<programme start="20261219090000 +0000" stop="20261220090000 +0000" channel="ChamberTV.lu@SD"><title lang="lb">Pause dans le programme de Chamber TV</title><category lang="lb">Informations</category></programme>
 <programme start="20261218000000 +0000" stop="20261218050000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category></programme>
 <programme start="20261218050000 +0000" stop="20261218060000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category></programme>
 <programme start="20261218060000 +0000" stop="20261218070000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioune vu Journal</title><category lang="lb">Info</category></programme>
@@ -133,4 +115,14 @@
 <programme start="20261218183000 +0000" stop="20261218190000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">De Journal</title><category lang="lb">Info</category></programme>
 <programme start="20261218190000 +0000" stop="20261218200000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioun vum Magazin a Journal</title><category lang="lb">Info</category></programme>
 <programme start="20261218200000 +0000" stop="20261218200000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioune vu Journal</title><category lang="lb">Info</category></programme>
+<programme start="20261219000000 +0000" stop="20261219050000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category><image>http://images.media-press.cloud/76e2e6a407ef4ac49fd70b2f0e0f4693</image></programme>
+<programme start="20261219050000 +0000" stop="20261219060000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category><image>http://images.media-press.cloud/76e2e6a407ef4ac49fd70b2f0e0f4693</image></programme>
+<programme start="20261219060000 +0000" stop="20261219070000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioune vu Journal</title><category lang="lb">Info</category></programme>
+<programme start="20261219070000 +0000" stop="20261219170000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">RTL Radio Web TV</title><category lang="lb">Info</category><image>http://images.media-press.cloud/76e2e6a407ef4ac49fd70b2f0e0f4693</image></programme>
+<programme start="20261219170000 +0000" stop="20261219180000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Musekbox</title><category lang="lb">Unterhaltung</category></programme>
+<programme start="20261219180000 +0000" stop="20261219180100 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Meteoflash</title><category lang="lb">Nachrichten</category><image>http://images.media-press.cloud/e3a9402f2ebd4a1abead9ab5dbe3ca43</image></programme>
+<programme start="20261219180100 +0000" stop="20261219183000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Passepartout</title><category lang="lb">Kultur</category><image>http://images.media-press.cloud/a9a119e062a445a38a5f2b8008b78983</image></programme>
+<programme start="20261219183000 +0000" stop="20261219190000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">De Journal</title><category lang="lb">Info</category></programme>
+<programme start="20261219190000 +0000" stop="20261219200000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioune vu Passepartout a Journal</title><category lang="lb">Info</category></programme>
+<programme start="20261219200000 +0000" stop="20261220000000 +0000" channel="RTLZwee.lu@SD"><title lang="lb">Rediffusioune vu Journal</title><category lang="lb">Info</category></programme>
 </tv>
