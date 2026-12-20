@@ -1,75 +1,75 @@
 {
-  "updatedAt": "2026-12-19T10:28:06.094Z",
+  "updatedAt": "2026-12-20T10:18:24.132Z",
   "languages": [
     {
       "code": "en",
       "name": "İngilizce",
-      "channels": 18348,
-      "programs": 1002843,
+      "channels": 18520,
+      "programs": 1020341,
       "xmlFile": null,
       "gzFile": "guides/en.xml.gz"
     },
     {
       "code": "fr",
       "name": "Fransızca",
-      "channels": 1007,
-      "programs": 45122,
+      "channels": 1010,
+      "programs": 45618,
       "xmlFile": "guides/fr.xml",
       "gzFile": "guides/fr.xml.gz"
     },
     {
       "code": "ar",
       "name": "Arapça",
-      "channels": 200,
-      "programs": 11658,
+      "channels": 197,
+      "programs": 11614,
       "xmlFile": "guides/ar.xml",
       "gzFile": "guides/ar.xml.gz"
     },
     {
       "code": "es",
       "name": "İspanyolca",
-      "channels": 3148,
-      "programs": 139498,
+      "channels": 3049,
+      "programs": 137224,
       "xmlFile": "guides/es.xml",
       "gzFile": "guides/es.xml.gz"
     },
     {
       "code": "de",
       "name": "Almanca",
-      "channels": 939,
-      "programs": 39561,
+      "channels": 905,
+      "programs": 38214,
       "xmlFile": "guides/de.xml",
       "gzFile": "guides/de.xml.gz"
     },
     {
       "code": "ru",
       "name": "Rusça",
-      "channels": 53,
-      "programs": 3268,
+      "channels": 58,
+      "programs": 3483,
       "xmlFile": "guides/ru.xml",
       "gzFile": "guides/ru.xml.gz"
     },
     {
       "code": "pt",
       "name": "Portekizce",
-      "channels": 923,
-      "programs": 47026,
+      "channels": 933,
+      "programs": 48423,
       "xmlFile": "guides/pt.xml",
       "gzFile": "guides/pt.xml.gz"
     },
     {
       "code": "it",
       "name": "İtalyanca",
-      "channels": 517,
-      "programs": 18356,
+      "channels": 509,
+      "programs": 17635,
       "xmlFile": "guides/it.xml",
       "gzFile": "guides/it.xml.gz"
     },
     {
       "code": "hr",
       "name": "Hırvatça",
-      "channels": 480,
-      "programs": 30143,
+      "channels": 487,
+      "programs": 32836,
       "xmlFile": "guides/hr.xml",
       "gzFile": "guides/hr.xml.gz"
     },
@@ -77,7 +77,7 @@
       "code": "bs",
       "name": "Boşnakça",
       "channels": 118,
-      "programs": 8758,
+      "programs": 8848,
       "xmlFile": "guides/bs.xml",
       "gzFile": "guides/bs.xml.gz"
     },
@@ -85,47 +85,47 @@
       "code": "pl",
       "name": "Lehçe",
       "channels": 18,
-      "programs": 1835,
+      "programs": 1860,
       "xmlFile": "guides/pl.xml",
       "gzFile": "guides/pl.xml.gz"
     },
     {
       "code": "zh",
       "name": "Çince",
-      "channels": 673,
-      "programs": 25747,
+      "channels": 670,
+      "programs": 25376,
       "xmlFile": "guides/zh.xml",
       "gzFile": "guides/zh.xml.gz"
     },
     {
       "code": "cs",
       "name": "Çekçe",
-      "channels": 491,
-      "programs": 32407,
+      "channels": 489,
+      "programs": 32200,
       "xmlFile": "guides/cs.xml",
       "gzFile": "guides/cs.xml.gz"
     },
     {
       "code": "sl",
       "name": "Slovence",
-      "channels": 269,
-      "programs": 17473,
+      "channels": 389,
+      "programs": 23995,
       "xmlFile": "guides/sl.xml",
       "gzFile": "guides/sl.xml.gz"
     },
     {
       "code": "hu",
       "name": "Macarca",
-      "channels": 207,
-      "programs": 14659,
+      "channels": 211,
+      "programs": 16279,
       "xmlFile": "guides/hu.xml",
       "gzFile": "guides/hu.xml.gz"
     },
     {
       "code": "ro",
       "name": "Rumence",
-      "channels": 276,
-      "programs": 18262,
+      "channels": 275,
+      "programs": 18148,
       "xmlFile": "guides/ro.xml",
       "gzFile": "guides/ro.xml.gz"
     },
@@ -133,31 +133,31 @@
       "code": "sv",
       "name": "İsveççe",
       "channels": 7,
-      "programs": 456,
+      "programs": 457,
       "xmlFile": "guides/sv.xml",
       "gzFile": "guides/sv.xml.gz"
     },
     {
       "code": "nl",
       "name": "Felemenkçe",
-      "channels": 257,
-      "programs": 16565,
+      "channels": 259,
+      "programs": 16780,
       "xmlFile": "guides/nl.xml",
       "gzFile": "guides/nl.xml.gz"
     },
     {
       "code": "fi",
       "name": "Fince",
-      "channels": 259,
-      "programs": 14790,
+      "channels": 318,
+      "programs": 18926,
       "xmlFile": "guides/fi.xml",
       "gzFile": "guides/fi.xml.gz"
     },
     {
       "code": "sq",
       "name": "Arnavutça",
-      "channels": 164,
-      "programs": 7216,
+      "channels": 167,
+      "programs": 7284,
       "xmlFile": "guides/sq.xml",
       "gzFile": "guides/sq.xml.gz"
     },
@@ -165,7 +165,7 @@
       "code": "da",
       "name": "Danca",
       "channels": 118,
-      "programs": 6516,
+      "programs": 6553,
       "xmlFile": "guides/da.xml",
       "gzFile": "guides/da.xml.gz"
     },
@@ -173,15 +173,15 @@
       "code": "ko",
       "name": "Korece",
       "channels": 234,
-      "programs": 9156,
+      "programs": 9324,
       "xmlFile": "guides/ko.xml",
       "gzFile": "guides/ko.xml.gz"
     },
     {
       "code": "tr",
       "name": "Türkçe",
-      "channels": 23,
-      "programs": 881,
+      "channels": 21,
+      "programs": 802,
       "xmlFile": "guides/tr.xml",
       "gzFile": "guides/tr.xml.gz"
     },
@@ -189,39 +189,39 @@
       "code": "el",
       "name": "Yunanca",
       "channels": 353,
-      "programs": 16591,
+      "programs": 16381,
       "xmlFile": "guides/el.xml",
       "gzFile": "guides/el.xml.gz"
     },
     {
       "code": "id",
       "name": "Endonezce",
-      "channels": 137,
-      "programs": 6556,
+      "channels": 153,
+      "programs": 7157,
       "xmlFile": "guides/id.xml",
       "gzFile": "guides/id.xml.gz"
     },
     {
       "code": "ja",
       "name": "Japonca",
-      "channels": 365,
-      "programs": 54352,
+      "channels": 362,
+      "programs": 54278,
       "xmlFile": "guides/ja.xml",
       "gzFile": "guides/ja.xml.gz"
     },
     {
       "code": "sr",
       "name": "Sırpça",
-      "channels": 9,
-      "programs": 497,
+      "channels": 49,
+      "programs": 2926,
       "xmlFile": "guides/sr.xml",
       "gzFile": "guides/sr.xml.gz"
     },
     {
       "code": "bg",
       "name": "Bulgarca",
-      "channels": 83,
-      "programs": 5200,
+      "channels": 90,
+      "programs": 5997,
       "xmlFile": "guides/bg.xml",
       "gzFile": "guides/bg.xml.gz"
     },
@@ -229,15 +229,15 @@
       "code": "no",
       "name": "Norveççe",
       "channels": 335,
-      "programs": 13895,
+      "programs": 13956,
       "xmlFile": "guides/no.xml",
       "gzFile": "guides/no.xml.gz"
     },
     {
       "code": "mk",
       "name": "Makedonca",
-      "channels": 2,
-      "programs": 81,
+      "channels": 6,
+      "programs": 368,
       "xmlFile": "guides/mk.xml",
       "gzFile": "guides/mk.xml.gz"
     },
@@ -245,15 +245,15 @@
       "code": "sk",
       "name": "Slovakça",
       "channels": 197,
-      "programs": 11790,
+      "programs": 11762,
       "xmlFile": "guides/sk.xml",
       "gzFile": "guides/sk.xml.gz"
     },
     {
       "code": "he",
       "name": "İbranice",
-      "channels": 25,
-      "programs": 1137,
+      "channels": 22,
+      "programs": 1346,
       "xmlFile": "guides/he.xml",
       "gzFile": "guides/he.xml.gz"
     },
@@ -261,7 +261,7 @@
       "code": "et",
       "name": "Estonca",
       "channels": 122,
-      "programs": 8005,
+      "programs": 7978,
       "xmlFile": "guides/et.xml",
       "gzFile": "guides/et.xml.gz"
     },
@@ -269,7 +269,7 @@
       "code": "th",
       "name": "Tayca",
       "channels": 70,
-      "programs": 1650,
+      "programs": 1706,
       "xmlFile": "guides/th.xml",
       "gzFile": "guides/th.xml.gz"
     },
@@ -277,15 +277,15 @@
       "code": "mt",
       "name": "Maltaca",
       "channels": 120,
-      "programs": 8825,
+      "programs": 8816,
       "xmlFile": "guides/mt.xml",
       "gzFile": "guides/mt.xml.gz"
     },
     {
       "code": "vi",
       "name": "Vietnamca",
-      "channels": 6,
-      "programs": 261,
+      "channels": 5,
+      "programs": 292,
       "xmlFile": "guides/vi.xml",
       "gzFile": "guides/vi.xml.gz"
     },
@@ -293,7 +293,7 @@
       "code": "nb",
       "name": "Norveççe (Bokmål)",
       "channels": 30,
-      "programs": 1371,
+      "programs": 1341,
       "xmlFile": "guides/nb.xml",
       "gzFile": "guides/nb.xml.gz"
     },
@@ -301,7 +301,7 @@
       "code": "se",
       "name": "Northern Sami",
       "channels": 145,
-      "programs": 8073,
+      "programs": 8255,
       "xmlFile": "guides/se.xml",
       "gzFile": "guides/se.xml.gz"
     },
@@ -309,7 +309,7 @@
       "code": "ms",
       "name": "Malayca",
       "channels": 70,
-      "programs": 3427,
+      "programs": 3394,
       "xmlFile": "guides/ms.xml",
       "gzFile": "guides/ms.xml.gz"
     },
@@ -317,23 +317,39 @@
       "code": "lt",
       "name": "Litvanca",
       "channels": 35,
-      "programs": 1855,
+      "programs": 1861,
       "xmlFile": "guides/lt.xml",
       "gzFile": "guides/lt.xml.gz"
     },
     {
+      "code": "mn",
+      "name": "Moğolca",
+      "channels": 24,
+      "programs": 527,
+      "xmlFile": "guides/mn.xml",
+      "gzFile": "guides/mn.xml.gz"
+    },
+    {
       "code": "is",
       "name": "İzlandaca",
-      "channels": 13,
-      "programs": 244,
+      "channels": 15,
+      "programs": 237,
       "xmlFile": "guides/is.xml",
       "gzFile": "guides/is.xml.gz"
     },
     {
+      "code": "ba",
+      "name": "Bashkir",
+      "channels": 14,
+      "programs": 847,
+      "xmlFile": "guides/ba.xml",
+      "gzFile": "guides/ba.xml.gz"
+    },
+    {
       "code": "uk",
       "name": "Ukraynaca",
-      "channels": 11,
-      "programs": 460,
+      "channels": 9,
+      "programs": 327,
       "xmlFile": "guides/uk.xml",
       "gzFile": "guides/uk.xml.gz"
     },
@@ -341,7 +357,7 @@
       "code": "lb",
       "name": "Lüksemburgca",
       "channels": 4,
-      "programs": 122,
+      "programs": 132,
       "xmlFile": "guides/lb.xml",
       "gzFile": "guides/lb.xml.gz"
     },
@@ -349,23 +365,15 @@
       "code": "ku",
       "name": "Kürtçe",
       "channels": 2,
-      "programs": 57,
+      "programs": 59,
       "xmlFile": "guides/ku.xml",
       "gzFile": "guides/ku.xml.gz"
-    },
-    {
-      "code": "kr",
-      "name": "Kanuri",
-      "channels": 2,
-      "programs": 140,
-      "xmlFile": "guides/kr.xml",
-      "gzFile": "guides/kr.xml.gz"
     },
     {
       "code": "sn",
       "name": "Shona",
       "channels": 1,
-      "programs": 39,
+      "programs": 47,
       "xmlFile": "guides/sn.xml",
       "gzFile": "guides/sn.xml.gz"
     },
@@ -373,7 +381,7 @@
       "code": "af",
       "name": "Afrikaanca",
       "channels": 1,
-      "programs": 68,
+      "programs": 66,
       "xmlFile": "guides/af.xml",
       "gzFile": "guides/af.xml.gz"
     },
@@ -381,15 +389,23 @@
       "code": "kl",
       "name": "Kalaallisut",
       "channels": 1,
-      "programs": 34,
+      "programs": 36,
       "xmlFile": "guides/kl.xml",
       "gzFile": "guides/kl.xml.gz"
+    },
+    {
+      "code": "ml",
+      "name": "Malayalam",
+      "channels": 1,
+      "programs": 57,
+      "xmlFile": "guides/ml.xml",
+      "gzFile": "guides/ml.xml.gz"
     },
     {
       "code": "gl",
       "name": "Galiçyaca",
       "channels": 1,
-      "programs": 54,
+      "programs": 53,
       "xmlFile": "guides/gl.xml",
       "gzFile": "guides/gl.xml.gz"
     },
@@ -397,7 +413,7 @@
       "code": "fy",
       "name": "Western Frisian",
       "channels": 1,
-      "programs": 63,
+      "programs": 70,
       "xmlFile": "guides/fy.xml",
       "gzFile": "guides/fy.xml.gz"
     }
