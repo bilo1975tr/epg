@@ -1,39 +1,27 @@
-<?xml version="1.0" encoding="UTF-8" ?><tv date="20261226">
+<?xml version="1.0" encoding="UTF-8" ?><tv date="20261227">
+<channel id="AsianBox.mn@SD"><display-name>AsianBox</display-name><icon src="https://i.imgur.com/WAYZSgx.png"/></channel>
 <channel id="EdutainmentTV.mn@SD"><display-name>Боловсрол ТВ</display-name><icon src="https://i.imgur.com/0m8t3vh.png"/></channel>
 <channel id="CentralTV.mn@SD"><display-name>Central TV</display-name><icon src="https://i.imgur.com/E9wAUrT.png"/></channel>
-<channel id="AsianBox.mn@SD"><display-name>AsianBox</display-name><icon src="https://i.imgur.com/WAYZSgx.png"/></channel>
 <channel id="C1.mn@SD"><display-name>C1</display-name><icon src="https://i.imgur.com/v1mHG5x.png"/></channel>
 <channel id="EcoTV.mn@SD"><display-name>Eco Channel</display-name><icon src="https://i.imgur.com/8LpDHYT.png"/></channel>
-<channel id="ETV.mn@SD"><display-name>ETV HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/ETV_Mongolia_logo.png/960px-ETV_Mongolia_logo.png"/></channel>
-<channel id="TV25.mn@SD"><display-name>MN25</display-name><icon src="https://i.imgur.com/F3MMJMd.png"/></channel>
-<channel id="MNB.mn@SD"><display-name>МҮОНТ</display-name><icon src="https://www.mongolsat.mn/assets/img/channel/2.png"/></channel>
 <channel id="MNBSport.mn@SD"><display-name>MNB Sport</display-name><icon src="https://i.imgur.com/z854PC3.png"/></channel>
+<channel id="ETV.mn@SD"><display-name>ETV HD</display-name><icon src="https://upload.wikimedia.org/wikipedia/en/thumb/4/4a/ETV_Mongolia_logo.png/960px-ETV_Mongolia_logo.png"/></channel>
+<channel id="MNB.mn@SD"><display-name>МҮОНТ</display-name><icon src="https://www.mongolsat.mn/assets/img/channel/2.png"/></channel>
+<channel id="TV25.mn@SD"><display-name>MN25</display-name><icon src="https://i.imgur.com/F3MMJMd.png"/></channel>
 <channel id="MongolTV.mn@SD"><display-name>Монгол ТВ</display-name><icon src="https://i.imgur.com/RBEnEvX.png"/></channel>
-<channel id="MNBMongoliinMedee.mn@SD"><display-name>Mонголын Мэдээ</display-name><icon src="https://i.imgur.com/KUvJzUD.png"/></channel>
 <channel id="MovieBox.mn@SD"><display-name>MovieBox</display-name><icon src="https://i.imgur.com/xeO1Zb4.png"/></channel>
-<channel id="NTV.mn@SD"><display-name>NTV</display-name><icon src="https://i.imgur.com/2JbqbPY.png"/></channel>
-<channel id="NTN.mn@SD"><display-name>NTN</display-name><icon src="https://i.imgur.com/56YJg8G.png"/></channel>
 <channel id="ParliamentTV.mn@SD"><display-name>Парламент телевиз</display-name><icon src="https://i.imgur.com/OD7YKuz.jpeg"/></channel>
+<channel id="MNBMongoliinMedee.mn@SD"><display-name>Mонголын Мэдээ</display-name><icon src="https://i.imgur.com/KUvJzUD.png"/></channel>
+<channel id="NTN.mn@SD"><display-name>NTN</display-name><icon src="https://i.imgur.com/56YJg8G.png"/></channel>
+<channel id="NTV.mn@SD"><display-name>NTV</display-name><icon src="https://i.imgur.com/2JbqbPY.png"/></channel>
 <channel id="SBN.mn@SD"><display-name>SBN</display-name><icon src="https://i.imgur.com/E3fvpwn.png"/></channel>
 <channel id="StarTV.mn@SD"><display-name>Star TV</display-name><icon src="https://i.imgur.com/R6hxJgl.png"/></channel>
 <channel id="TV5.mn@SD"><display-name>TV5</display-name><icon src="https://i.imgur.com/asGQfGN.png"/></channel>
 <channel id="SuldTV.mn@SD"><display-name>Сүлд ТВ</display-name><icon src="https://i.imgur.com/CnLxehv.png"/></channel>
 <channel id="UBS.mn@SD"><display-name>UBS-1</display-name><icon src="https://i.imgur.com/dIRMYYd.png"/></channel>
-<channel id="tv7"><display-name>TV7</display-name></channel>
-<channel id="TV9.mn@SD"><display-name>TV9</display-name><icon src="https://i.imgur.com/QFteAgd.png"/></channel>
 <channel id="TV8.mn@SD"><display-name>TV8</display-name><icon src="https://i.imgur.com/EguOdxW.png"/></channel>
-<programme start="20261225220000 +0000" stop="20261225220500 +0000" channel="AsianBox.mn@SD"><title lang="mn">Ирэх долоо хоногт манай дэлгэцнээ</title></programme>
-<programme start="20261225220500 +0000" stop="20261226001000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Хавтаст хэрэг&quot; МОАК 1.10, 11-р анги</title></programme>
-<programme start="20261226001000 +0000" stop="20261226013500 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Санаандгүй учирсан чи&quot; ОАК 10-р анги</title></programme>
-<programme start="20261226013500 +0000" stop="20261226024500 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Сүүлчийн хатан хаан&quot; ОАК 15-р анги</title></programme>
-<programme start="20261226024500 +0000" stop="20261226071500 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Ми Юэ бүсгүйн хувь заяа&quot; ОАК 45-50-р анги</title></programme>
-<programme start="20261226071500 +0000" stop="20261226093000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Нэр төр&quot; ОАК 1, 2-р анги</title></programme>
-<programme start="20261226093000 +0000" stop="20261226110000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Санаандгүй учирсан чи&quot; ОАК 11-р анги</title></programme>
-<programme start="20261226110000 +0000" stop="20261226122000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Сүүлчийн хатан хаан&quot; ОАК 16-р анги</title></programme>
-<programme start="20261226122000 +0000" stop="20261226140000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Ми Юэ бүсгүйн хувь заяа&quot; ОАК 55, 56-р анги</title></programme>
-<programme start="20261226140000 +0000" stop="20261226155000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Дэлхийгээр аялсан адал явдалт тоглоом 1&quot; нэвтрүүлэг №5</title></programme>
-<programme start="20261226155000 +0000" stop="20261226180000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Хавтаст хэрэг&quot; МОАК 1.10, 11-р анги</title></programme>
-<programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Сүүлчийн хатан хаан&quot; ОАК 16-р анги</title></programme>
+<channel id="TV9.mn@SD"><display-name>TV9</display-name><icon src="https://i.imgur.com/QFteAgd.png"/></channel>
+<channel id="tv7"><display-name>TV7</display-name></channel>
 <programme start="20261226220000 +0000" stop="20261226220500 +0000" channel="AsianBox.mn@SD"><title lang="mn">Ирэх долоо хоногт манай дэлгэцнээ</title></programme>
 <programme start="20261226220500 +0000" stop="20261227001000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Хавтаст хэрэг&quot; МОАК 1.12, 13-р анги</title></programme>
 <programme start="20261227001000 +0000" stop="20261227013500 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Санаандгүй учирсан чи&quot; ОАК 11-р анги</title></programme>
@@ -46,24 +34,6 @@
 <programme start="20261227140000 +0000" stop="20261227155000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Раннин Мэн (Running Man)&quot; шоу нэвтрүүлэг №733</title></programme>
 <programme start="20261227155000 +0000" stop="20261227180000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Хавтаст хэрэг&quot; МОАК 1.12, 13-р анги</title></programme>
 <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="AsianBox.mn@SD"><title lang="mn">&quot;Сүүлчийн хатан хаан&quot; ОАК 17-р анги</title></programme>
-<programme start="20261226000000 +0000" stop="20261226015000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Single Ladies-3&quot; МУСК</title></programme>
-<programme start="20261226015000 +0000" stop="20261226020000 +0000" channel="C1.mn@SD"><title lang="mn">C1 Зураглал</title></programme>
-<programme start="20261226020000 +0000" stop="20261226025000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Хамгаалагч арслан&quot; S2 20,21-р анги Хүүхэлдэйн кино</title></programme>
-<programme start="20261226025000 +0000" stop="20261226033000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Моралаш&quot; Хүүхдийн цуврал</title></programme>
-<programme start="20261226033000 +0000" stop="20261226040000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Бизнесийн амжилт&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226040000 +0000" stop="20261226052000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Миний найз охин 9 сүүлт үнэг&quot; СОАК 2-р анги</title></programme>
-<programme start="20261226052000 +0000" stop="20261226064000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Миний найз охин 9 сүүлт үнэг&quot; СОАК 3-р анги</title></programme>
-<programme start="20261226064000 +0000" stop="20261226080000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Миний найз охин 9 сүүлт үнэг&quot; СОАК 4-р анги</title></programme>
-<programme start="20261226080000 +0000" stop="20261226095000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Аллага-1932&quot; УСК /давталт/</title></programme>
-<programme start="20261226095000 +0000" stop="20261226100000 +0000" channel="C1.mn@SD"><title lang="mn">C1 Зураглал</title></programme>
-<programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Бизнесийн амжилт&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226103000 +0000" stop="20261226105000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Trade time&quot; Бизнес нэвтрүүлэг</title></programme>
-<programme start="20261226105000 +0000" stop="20261226110000 +0000" channel="C1.mn@SD"><title lang="mn">C1 Зураглал</title></programme>
-<programme start="20261226110000 +0000" stop="20261226123000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Шинэ жил&quot; МУСК</title></programme>
-<programme start="20261226123000 +0000" stop="20261226133000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;MOM PLUS&quot; Реалити шоу S3 №3</title></programme>
-<programme start="20261226133000 +0000" stop="20261226143000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Аялал бол амьдрал&quot; аялалын нэвтрүүлэг №20</title></programme>
-<programme start="20261226143000 +0000" stop="20261226164000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Гөлөгхөн&quot; УСК</title></programme>
-<programme start="20261226164000 +0000" stop="20261226171000 +0000" channel="C1.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
 <programme start="20261227000000 +0000" stop="20261227015000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;In da house come back&quot; МУСК</title></programme>
 <programme start="20261227015000 +0000" stop="20261227020000 +0000" channel="C1.mn@SD"><title lang="mn">C1 Зураглал</title></programme>
 <programme start="20261227020000 +0000" stop="20261227025000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Хамгаалагч арслан&quot; S2 21,22-р анги Хүүхэлдэйн кино</title></programme>
@@ -80,28 +50,6 @@
 <programme start="20261227122000 +0000" stop="20261227142000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Гөлөгхөн&quot; УСК /давталт/</title></programme>
 <programme start="20261227142000 +0000" stop="20261227162000 +0000" channel="C1.mn@SD"><title lang="mn">&quot;Сүүдрийн ертөнц: Эргэн ирсэн нь&quot; УСК</title></programme>
 <programme start="20261227162000 +0000" stop="20261227165000 +0000" channel="C1.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
-<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Save The Planet&quot; хөгжмийн нэвтрүүлэг 1-15</title></programme>
-<programme start="20261226010000 +0000" stop="20261226015000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Монголын амт&quot; баримтат цуврал 1-7</title></programme>
-<programme start="20261226015000 +0000" stop="20261226020500 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;12 жил&quot; үлгэр 10-12-р анги</title></programme>
-<programme start="20261226020500 +0000" stop="20261226022000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Сайн уу, Даггий?&quot; хүүхэлдэйн кино 1-17,18-р анги</title></programme>
-<programme start="20261226022000 +0000" stop="20261226023500 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Лу болон түүний найзууд&quot; хүүхэлдэйн кино 1,2-р анги</title></programme>
-<programme start="20261226023500 +0000" stop="20261226025000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Пиноккиогийн ид шидийн тосгон&quot; хүүхэлдэйн кино 6-р анги</title></programme>
-<programme start="20261226025000 +0000" stop="20261226032000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Never Too Small&quot; архитектурын нэвтрүүлэг - 9</title></programme>
-<programme start="20261226032000 +0000" stop="20261226033000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Япон амьдралын хэв маяг&quot; баримтат цуврал</title></programme>
-<programme start="20261226033000 +0000" stop="20261226050000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Миний алт шиг хүүхэд&quot; сэтгэл зүйн нэвтрүүлэг - 45</title></programme>
-<programme start="20261226050000 +0000" stop="20261226073000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;The Three Musketeers: D&apos;artagnan&quot; УСК</title></programme>
-<programme start="20261226073000 +0000" stop="20261226080000 +0000" channel="CentralTV.mn@SD"><title lang="mn">ДВ-&quot;Урлаг 21&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226080000 +0000" stop="20261226093000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Сайн уу, Зөвлөх өө?&quot; сэтгэл зүйн нэвтрүүлэг 1-11</title></programme>
-<programme start="20261226093000 +0000" stop="20261226094500 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Бяцхан томчууд&quot; хүүхдийн нэвтрүүлэг 2-7</title></programme>
-<programme start="20261226094500 +0000" stop="20261226100000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Сайн уу, Даггий?&quot; хүүхэлдэйн кино 1-19,20-р анги</title></programme>
-<programme start="20261226100000 +0000" stop="20261226101500 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Лу болон түүний найзууд&quot; хүүхэлдэйн кино 3,4-р анги</title></programme>
-<programme start="20261226101500 +0000" stop="20261226103000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Пиноккиогийн ид шидийн тосгон&quot; хүүхэлдэйн кино 7-р анги</title></programme>
-<programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Nara Bara&quot; тоглолт</title></programme>
-<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Pigland&quot; анимейшн 2-5,6</title></programme>
-<programme start="20261226120000 +0000" stop="20261226133000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;That&apos;s My Jam&quot; нэвтрүүлэг - 2</title></programme>
-<programme start="20261226133000 +0000" stop="20261226150000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Миний хөвгүүд ч жаргах эрхтэй&quot; МОАК 3-р анги</title></programme>
-<programme start="20261226150000 +0000" stop="20261226180000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;ТЭД 24/7: New Year&apos;s Special&quot; нэвтрүүлэг - 1 /18+/</title></programme>
-<programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="CentralTV.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
 <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Save The Planet&quot; хөгжмийн нэвтрүүлэг 2-1</title></programme>
 <programme start="20261227010000 +0000" stop="20261227015000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Монголын амт&quot; баримтат цуврал 1-8</title></programme>
 <programme start="20261227015000 +0000" stop="20261227020500 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;12 жил&quot; үлгэр 1-3-р анги</title></programme>
@@ -124,33 +72,6 @@
 <programme start="20261227133000 +0000" stop="20261227150000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;Миний хөвгүүд ч жаргах эрхтэй&quot; МОАК 4-р анги</title></programme>
 <programme start="20261227150000 +0000" stop="20261227170000 +0000" channel="CentralTV.mn@SD"><title lang="mn">&quot;ТЭД 24/7: New Year&apos;s Special&quot; нэвтрүүлэг - 2 /18+/</title></programme>
 <programme start="20261227170000 +0000" stop="20261227173000 +0000" channel="CentralTV.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
-<programme start="20261226000000 +0000" stop="20261226001000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко зөвлөгөө</title></programme>
-<programme start="20261226001000 +0000" stop="20261226015000 +0000" channel="EcoTV.mn@SD"><title lang="mn">МУСК</title></programme>
-<programme start="20261226015000 +0000" stop="20261226020000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Дэлхийн хотууд</title></programme>
-<programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Хүүхдийн цаг</title></programme>
-<programme start="20261226030000 +0000" stop="20261226033000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко ТВ цоморлог</title></programme>
-<programme start="20261226033000 +0000" stop="20261226044500 +0000" channel="EcoTV.mn@SD"><title lang="mn">МУСК</title></programme>
-<programme start="20261226044500 +0000" stop="20261226050000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко зөвлөгөө</title></programme>
-<programme start="20261226050000 +0000" stop="20261226054000 +0000" channel="EcoTV.mn@SD"><title lang="mn">&quot;Хобби&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226054000 +0000" stop="20261226060000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Хүнсний аюулгүй байдлын цаг</title></programme>
-<programme start="20261226060000 +0000" stop="20261226065000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Баримтат кино</title></programme>
-<programme start="20261226065000 +0000" stop="20261226070000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Нийгмийн эрүүл мэнд</title></programme>
-<programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="EcoTV.mn@SD"><title lang="mn">&quot;Сайн байна уу, Захирал аа&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Баримтат кино</title></programme>
-<programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Хүнсний аюулгүй байдлын цаг</title></programme>
-<programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко цоморлог</title></programme>
-<programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Теле концерт</title></programme>
-<programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Хүүхдийн цаг</title></programme>
-<programme start="20261226110000 +0000" stop="20261226113500 +0000" channel="EcoTV.mn@SD"><title lang="mn">Теле концерт</title></programme>
-<programme start="20261226113500 +0000" stop="20261226120000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Монгол өв соёл нэвтрүүлэг</title></programme>
-<programme start="20261226120000 +0000" stop="20261226124500 +0000" channel="EcoTV.mn@SD"><title lang="mn">Теле концерт</title></programme>
-<programme start="20261226124500 +0000" stop="20261226130000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко зөвлөгөө</title></programme>
-<programme start="20261226130000 +0000" stop="20261226134500 +0000" channel="EcoTV.mn@SD"><title lang="mn">&quot;Сайн байна уу Захирал аа&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226134500 +0000" stop="20261226140500 +0000" channel="EcoTV.mn@SD"><title lang="mn">Монгол өв соёл нэвтрүүлэг</title></programme>
-<programme start="20261226140500 +0000" stop="20261226142000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко зөвлөгөө</title></programme>
-<programme start="20261226142000 +0000" stop="20261226155000 +0000" channel="EcoTV.mn@SD"><title lang="mn">&quot;Гоёлын даашинз&quot; МУСК</title></programme>
-<programme start="20261226155000 +0000" stop="20261226160000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко зөвлөгөө</title></programme>
-<programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Сайхан амраарай</title></programme>
 <programme start="20261227000000 +0000" stop="20261227001000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко зөвлөгөө</title></programme>
 <programme start="20261227001000 +0000" stop="20261227010000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко ТВ цоморлог</title></programme>
 <programme start="20261227010000 +0000" stop="20261227020000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Теле концерт</title></programme>
@@ -176,34 +97,6 @@
 <programme start="20261227140000 +0000" stop="20261227155000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Теле концерт</title></programme>
 <programme start="20261227155000 +0000" stop="20261227160000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Эко зөвлөгөө</title></programme>
 <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="EcoTV.mn@SD"><title lang="mn">Сайхан амраарай</title></programme>
-<programme start="20261225220000 +0000" stop="20261225221000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">Зураглал</title></programme>
-<programme start="20261225221000 +0000" stop="20261225223000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Монголчууд ХХ зууны эхэнд&quot; нэвтрүүлэг</title></programme>
-<programme start="20261225223000 +0000" stop="20261226000000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Playing love&quot; тоглолт</title></programme>
-<programme start="20261226000000 +0000" stop="20261226000500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;4 өнгө&quot; цаг агаарын хөтөлбөр</title></programme>
-<programme start="20261226000500 +0000" stop="20261226003000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Зуузуугийн найзууд&quot; хүүхэлдэйн кино I.1,2-р анги</title></programme>
-<programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Мөнх тунх&quot; хүүхэлдэйн кино VII.5,6-р анги</title></programme>
-<programme start="20261226010000 +0000" stop="20261226020000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Эгэл эрхэм&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226020000 +0000" stop="20261226020500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;4 өнгө&quot; цаг агаарын хөтөлбөр</title></programme>
-<programme start="20261226020500 +0000" stop="20261226032000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Дун И&quot; ОАК 1-р анги</title></programme>
-<programme start="20261226032000 +0000" stop="20261226040000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Монголчууд нийгэм журамд давшин орсон нь&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226040000 +0000" stop="20261226040500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;4 өнгө&quot; цаг агаарын хөтөлбөр</title></programme>
-<programme start="20261226040500 +0000" stop="20261226051000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Надад ирээгүй хайр&quot; ОАК 3-р анги</title></programme>
-<programme start="20261226051000 +0000" stop="20261226053000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Чингис хаан музей&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226053000 +0000" stop="20261226060000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Цагаан алт үндэсний хөдөлгөөн&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226060000 +0000" stop="20261226060500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;4 өнгө&quot; цаг агаарын хөтөлбөр</title></programme>
-<programme start="20261226060500 +0000" stop="20261226073500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;The Race Mongolia&quot; шоу нэвтрүүлэг</title></programme>
-<programme start="20261226073500 +0000" stop="20261226080000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Art ger boodog boys&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226080000 +0000" stop="20261226080500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;4 өнгө&quot; цаг агаарын хөтөлбөр</title></programme>
-<programme start="20261226080500 +0000" stop="20261226090500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Гэтлэл&quot; ОАК 5-р анги</title></programme>
-<programme start="20261226090500 +0000" stop="20261226101000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Найзуудын аялал-World tour&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226101000 +0000" stop="20261226101500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;4 өнгө&quot; цаг агаарын хөтөлбөр</title></programme>
-<programme start="20261226101500 +0000" stop="20261226103500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Зуузуугийн найзууд&quot; хүүхэлдэйн кино I.3,4-р анги</title></programme>
-<programme start="20261226103500 +0000" stop="20261226110000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Мөнх тунх&quot; хүүхэлдэйн кино VII.7,8-р анги</title></programme>
-<programme start="20261226110000 +0000" stop="20261226123000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Дун И&quot; ОАК 2-р анги</title></programme>
-<programme start="20261226123000 +0000" stop="20261226143000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Наадгай&quot; шоу нэвтрүүлэг</title></programme>
-<programme start="20261226143000 +0000" stop="20261226161000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Этгээд&quot; МУСК</title></programme>
-<programme start="20261226161000 +0000" stop="20261226164000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Бага тойрог&quot; тоглолт</title></programme>
-<programme start="20261226164000 +0000" stop="20261226171000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
 <programme start="20261226220000 +0000" stop="20261226221500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">Зураглал</title></programme>
 <programme start="20261226221500 +0000" stop="20261227000000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Playing love&quot; тоглолт</title></programme>
 <programme start="20261227000000 +0000" stop="20261227000500 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;4 өнгө&quot; цаг агаарын хөтөлбөр</title></programme>
@@ -230,39 +123,6 @@
 <programme start="20261227151000 +0000" stop="20261227165000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Гажуудал&quot; МУСК</title></programme>
 <programme start="20261227165000 +0000" stop="20261227172000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">&quot;Бага тойрог&quot; тоглолт</title></programme>
 <programme start="20261227172000 +0000" stop="20261227175000 +0000" channel="EdutainmentTV.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
-<programme start="20261225220000 +0000" stop="20261225220500 +0000" channel="ETV.mn@SD"><title lang="mn">Үндэсний үйлдвэрлэлээ дэмжицгээе</title></programme>
-<programme start="20261225220500 +0000" stop="20261225230000 +0000" channel="ETV.mn@SD"><title lang="mn">Хошин шог</title></programme>
-<programme start="20261225230000 +0000" stop="20261225235000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Миний ээж миний бэр&quot; СОАК 46-р анги давталт</title></programme>
-<programme start="20261225235000 +0000" stop="20261226001000 +0000" channel="ETV.mn@SD"><title lang="mn">ХҮНСНИЙ ХУВЬСГАЛ – Хүнсний хангамж, үйлдвэрлэлийн шинэ шат</title></programme>
-<programme start="20261226001000 +0000" stop="20261226003500 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Баялаг бүтээгч&quot; нэвтрүүлэг Зочин Б.Барамсай</title></programme>
-<programme start="20261226003500 +0000" stop="20261226004500 +0000" channel="ETV.mn@SD"><title lang="mn">Монголд өндгийг хэрхэн үйлдвэрлэдэг вэ?</title></programme>
-<programme start="20261226004500 +0000" stop="20261226010000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Баялаг бүтээгч&quot; нэвтрүүлэг Зочин С.Ганхуяг</title></programme>
-<programme start="20261226010000 +0000" stop="20261226011000 +0000" channel="ETV.mn@SD"><title lang="mn">Зураглал</title></programme>
-<programme start="20261226011000 +0000" stop="20261226011500 +0000" channel="ETV.mn@SD"><title lang="mn">Хөгжмийн цаг</title></programme>
-<programme start="20261226011500 +0000" stop="20261226015500 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Эрвээхий нас&quot; хүүхдийн нэвтрүүлэг</title></programme>
-<programme start="20261226015500 +0000" stop="20261226020000 +0000" channel="ETV.mn@SD"><title lang="mn">1950 - Зарын цаг</title></programme>
-<programme start="20261226020000 +0000" stop="20261226023000 +0000" channel="ETV.mn@SD"><title lang="mn">Хүүхэд нэгдүгээрт хүүхдэд зориулсан нэвтрүүлэг</title></programme>
-<programme start="20261226023000 +0000" stop="20261226025500 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Пат мат хоёр&quot; Хүүхэлдэйн кино</title></programme>
-<programme start="20261226025500 +0000" stop="20261226030000 +0000" channel="ETV.mn@SD"><title lang="mn">1950 - Зарын цаг</title></programme>
-<programme start="20261226030000 +0000" stop="20261226040000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Хүнсний хувьсгал&quot;-ын үр дүн, өнөөгийн нөхцөл байдал</title></programme>
-<programme start="20261226040000 +0000" stop="20261226042000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Баялаг бүтээгч&quot; нэвтрүүлэг Зочин Б.Ариунжаргал</title></programme>
-<programme start="20261226042000 +0000" stop="20261226043500 +0000" channel="ETV.mn@SD"><title lang="mn">Зураглал</title></programme>
-<programme start="20261226043500 +0000" stop="20261226045500 +0000" channel="ETV.mn@SD"><title lang="mn">Монгол Улсын Ерөнхийлөгч У.Хүрэлсүх ХБНГУ-д Төрийн айлчлал хийлээ</title></programme>
-<programme start="20261226045500 +0000" stop="20261226050000 +0000" channel="ETV.mn@SD"><title lang="mn">1950 - Зарын цаг</title></programme>
-<programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Миний ээж миний бэр&quot; СОАК 47-р анги</title></programme>
-<programme start="20261226060000 +0000" stop="20261226070000 +0000" channel="ETV.mn@SD"><title lang="mn">Insights Podcast: Өгөгдөл хэрхэн бидний ирээдүйг таамагладаг вэ?</title></programme>
-<programme start="20261226070000 +0000" stop="20261226084500 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Хайрлаж болох уу?&quot; МУСК</title></programme>
-<programme start="20261226084500 +0000" stop="20261226090500 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Баялаг бүтээгч&quot; нэвтрүүлэг Зочин Б.Ариунболд</title></programme>
-<programme start="20261226090500 +0000" stop="20261226091000 +0000" channel="ETV.mn@SD"><title lang="mn">Бона бордоо үзүүлж байна</title></programme>
-<programme start="20261226091000 +0000" stop="20261226092500 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Баялаг бүтээгч&quot; нэвтрүүлэг Зочин С.Ганхуяг</title></programme>
-<programme start="20261226092500 +0000" stop="20261226100000 +0000" channel="ETV.mn@SD"><title lang="mn">Хошин шог</title></programme>
-<programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Хөх дөл&quot; төсөл нэвтрүүлэг</title></programme>
-<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Хотын бүсгүй хөдөө нутагт&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226120000 +0000" stop="20261226125500 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Манай СӨХ-г Авраач&quot; зорилтот цуврал нэвтрүүлэг</title></programme>
-<programme start="20261226125500 +0000" stop="20261226130000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Баялаг бүтээгч&quot; нэвтрүүлэг Зочин Э.Сүхбаатар</title></programme>
-<programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Хайрын шинэ жил&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226140000 +0000" stop="20261226160000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Зүрхэнд дуссан нулимс&quot; МУСК</title></programme>
-<programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="ETV.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
 <programme start="20261226220000 +0000" stop="20261226220500 +0000" channel="ETV.mn@SD"><title lang="mn">Үндэсний үйлдвэрлэлээ дэмжицгээе</title></programme>
 <programme start="20261226220500 +0000" stop="20261226230000 +0000" channel="ETV.mn@SD"><title lang="mn">Хошин шог</title></programme>
 <programme start="20261226230000 +0000" stop="20261226235000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Миний ээж миний бэр&quot; СОАК 47-р анги давталт</title></programme>
@@ -298,28 +158,6 @@
 <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Хайрын шинэ жил&quot; нэвтрүүлэг</title></programme>
 <programme start="20261227140000 +0000" stop="20261227160000 +0000" channel="ETV.mn@SD"><title lang="mn">&quot;Гоёлын даашинз&quot; МУСК</title></programme>
 <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="ETV.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
-<programme start="20261225233000 +0000" stop="20261226003000 +0000" channel="MNB.mn@SD"><title lang="mn">“Цагийн хүрд” мэдээллийн хөтөлбөр /давталт/</title></programme>
-<programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="MNB.mn@SD"><title lang="mn">Хүүхэлдэйн кино</title></programme>
-<programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="MNB.mn@SD"><title lang="mn">“Өглөө” хөтөлбөр</title></programme>
-<programme start="20261226030000 +0000" stop="20261226032000 +0000" channel="MNB.mn@SD"><title lang="mn">Мэдээ /шууд/</title></programme>
-<programme start="20261226032000 +0000" stop="20261226035000 +0000" channel="MNB.mn@SD"><title lang="mn">“Дархан цаазат Орос улс” баримтат кино</title></programme>
-<programme start="20261226035000 +0000" stop="20261226044000 +0000" channel="MNB.mn@SD"><title lang="mn">“Ахмад Максимовыг аварсан нь” ОАК 4-р анги</title></programme>
-<programme start="20261226044000 +0000" stop="20261226050000 +0000" channel="MNB.mn@SD"><title lang="mn">Шинжлэх ухаан, технологийн хүүхдийн ордны нээлтээс хийсэн /сурвалжлага/</title></programme>
-<programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="MNB.mn@SD"><title lang="mn">“Өнөөдрийн вайб” подкаст</title></programme>
-<programme start="20261226060000 +0000" stop="20261226065000 +0000" channel="MNB.mn@SD"><title lang="mn">“Шинэ амьдрал” ОАК 1-р анги</title></programme>
-<programme start="20261226065000 +0000" stop="20261226072500 +0000" channel="MNB.mn@SD"><title lang="mn">Эргэх дөрвөн цаг /Сүхбатар аймгийн Баруун-Урт хот/</title></programme>
-<programme start="20261226072500 +0000" stop="20261226102500 +0000" channel="MNB.mn@SD"><title lang="mn">Баярын мишээл-2025</title></programme>
-<programme start="20261226102500 +0000" stop="20261226103500 +0000" channel="MNB.mn@SD"><title lang="mn">Монголчууд-Лондонд: #13 Ө.Зандан</title></programme>
-<programme start="20261226103500 +0000" stop="20261226105500 +0000" channel="MNB.mn@SD"><title lang="mn">Томилолтоос ирлээ /Орхон аймгаас бэлтгэв/</title></programme>
-<programme start="20261226105500 +0000" stop="20261226112500 +0000" channel="MNB.mn@SD"><title lang="mn">“Боловсрол-төлөвшлийн зэрэгцлэл” #3 /Япон улсаас бэлтгэв/</title></programme>
-<programme start="20261226112500 +0000" stop="20261226115500 +0000" channel="MNB.mn@SD"><title lang="mn">Мянга нэгэн түүх: #4 VIII Богдыг хаан ширээнд залсны учир...</title></programme>
-<programme start="20261226115500 +0000" stop="20261226120000 +0000" channel="MNB.mn@SD"><title lang="mn">MNB энэ 7 хоногт</title></programme>
-<programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="MNB.mn@SD"><title lang="mn">Цагийн хүрд мэдээллийн хөтөлбөр /шууд/</title></programme>
-<programme start="20261226130000 +0000" stop="20261226130500 +0000" channel="MNB.mn@SD"><title lang="mn">MNB энэ 7 хоногт</title></programme>
-<programme start="20261226130500 +0000" stop="20261226141500 +0000" channel="MNB.mn@SD"><title lang="mn">“Мисс өвөө” шинэ жилд зориулсан теле кино</title></programme>
-<programme start="20261226141500 +0000" stop="20261226152000 +0000" channel="MNB.mn@SD"><title lang="mn">“Өнөөдрийн вайб” подкаст</title></programme>
-<programme start="20261226152000 +0000" stop="20261226160500 +0000" channel="MNB.mn@SD"><title lang="mn">“Гэрэлтэй цонх” үдшийн хөтөлбөр /давталт/</title></programme>
-<programme start="20261226160500 +0000" stop="20261226163500 +0000" channel="MNB.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
 <programme start="20261226233000 +0000" stop="20261227003000 +0000" channel="MNB.mn@SD"><title lang="mn">“Цагийн хүрд” мэдээллийн хөтөлбөр /давталт/</title></programme>
 <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="MNB.mn@SD"><title lang="mn">Хүүхэлдэйн кино</title></programme>
 <programme start="20261227010000 +0000" stop="20261227030000 +0000" channel="MNB.mn@SD"><title lang="mn">“Өглөө” хөтөлбөр</title></programme>
@@ -341,31 +179,6 @@
 <programme start="20261227140500 +0000" stop="20261227141500 +0000" channel="MNB.mn@SD"><title lang="mn">Кино эхлэхийн өмнө</title></programme>
 <programme start="20261227141500 +0000" stop="20261227160500 +0000" channel="MNB.mn@SD"><title lang="mn">“Шинэ эхлэл” УСК</title></programme>
 <programme start="20261227160500 +0000" stop="20261227163500 +0000" channel="MNB.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
-<programme start="20261225233000 +0000" stop="20261226003000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Цагийн хүрд” мэдээллийн хөтөлбөр /давталт/</title></programme>
-<programme start="20261226003000 +0000" stop="20261226005000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Монголын мэдээ тойм тайлбар” /давталт/</title></programme>
-<programme start="20261226005000 +0000" stop="20261226010000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226010000 +0000" stop="20261226030000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Өглөө хөтөлбөр” /шууд/</title></programme>
-<programme start="20261226030000 +0000" stop="20261226032000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Мэдээ /шууд/</title></programme>
-<programme start="20261226032000 +0000" stop="20261226034000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Томилолтоос ирлээ” Эрдэнэт хотоос бэлтгэв</title></programme>
-<programme start="20261226034000 +0000" stop="20261226044000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">100 хувь танин мэдэхүйн нэвтрүүлэг #7</title></programme>
-<programme start="20261226044000 +0000" stop="20261226050000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Прокурорын мэдээлэл: УПЕГ – ХМА-наас бэлтгэв.</title></programme>
-<programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Олон нийтийн цаг /давталт/</title></programme>
-<programme start="20261226060000 +0000" stop="20261226063000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Сүлдэт баганын дэргэдээс</title></programme>
-<programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Асуудлын мөрөөр</title></programme>
-<programme start="20261226070000 +0000" stop="20261226072000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Мэдээ /давталт/</title></programme>
-<programme start="20261226072000 +0000" stop="20261226075000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Сүлдэт баганын дэргэдээс</title></programme>
-<programme start="20261226075000 +0000" stop="20261226092000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Эх дэлхий” Баримтат кино</title></programme>
-<programme start="20261226092000 +0000" stop="20261226095000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Асуудлын мөрөөр</title></programme>
-<programme start="20261226095000 +0000" stop="20261226105000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">100 хувь танин мэдэхүйн нэвтрүүлэг #7</title></programme>
-<programme start="20261226105000 +0000" stop="20261226110000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226110000 +0000" stop="20261226112000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Сайн байна уу дундад орон</title></programme>
-<programme start="20261226112000 +0000" stop="20261226114000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Прокурорын мэдээлэл: УПЕГ – ХМА-наас бэлтгэв.</title></programme>
-<programme start="20261226114000 +0000" stop="20261226120000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Томилолтоос ирлээ” Эрдэнэт хотоос бэлтгэв.</title></programme>
-<programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Цагийн хүрд” мэдээллийн хөтөлбөр /шууд/</title></programme>
-<programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Асуудлын мөрөөр</title></programme>
-<programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Сүлдэт баганын дэргэдээс</title></programme>
-<programme start="20261226140000 +0000" stop="20261226150000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Цагийн хүрд” мэдээллийн хөтөлбөр /давталт/</title></programme>
-<programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
 <programme start="20261226233000 +0000" stop="20261227003000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Цагийн хүрд” мэдээллийн хөтөлбөр /давталт/</title></programme>
 <programme start="20261227003000 +0000" stop="20261227005000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Онцлох зочин</title></programme>
 <programme start="20261227005000 +0000" stop="20261227010000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Цаг агаар</title></programme>
@@ -392,23 +205,6 @@
 <programme start="20261227133000 +0000" stop="20261227140000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Цаг үе үзэл бодол</title></programme>
 <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">“Долоо хоногийн тойм” мэдээллийн хөтөлбөр /давталт/</title></programme>
 <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="MNBMongoliinMedee.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
-<programme start="20261225233000 +0000" stop="20261225234500 +0000" channel="MNBSport.mn@SD"><title lang="mn">MNB SPORT мэдээ</title></programme>
-<programme start="20261225234500 +0000" stop="20261226002500 +0000" channel="MNBSport.mn@SD"><title lang="mn">MNB Спортын нэвтрүүлгийн сан хөмрөгөөс: “Идэр уяач”</title></programme>
-<programme start="20261226002500 +0000" stop="20261226020000 +0000" channel="MNBSport.mn@SD"><title lang="mn">“Сэлэм загас-2026” усанд сэлэлтийн нээлттэй тэмцээн 3-р хэсэг</title></programme>
-<programme start="20261226020000 +0000" stop="20261226025000 +0000" channel="MNBSport.mn@SD"><title lang="mn">“Спортын ертөнцөд” анализ тойм нэвтрүүлэг</title></programme>
-<programme start="20261226025000 +0000" stop="20261226061000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Боксын 2026 оны насанд хүрэгчдийн улсын аварга шалгаруулах тэмцээн</title></programme>
-<programme start="20261226061000 +0000" stop="20261226065000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Дасгалжуулагч</title></programme>
-<programme start="20261226065000 +0000" stop="20261226075500 +0000" channel="MNBSport.mn@SD"><title lang="mn">Монголын спортын түүх</title></programme>
-<programme start="20261226075500 +0000" stop="20261226084000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Бахархал: Тэргэнцэртэй сэлэмний АТАШТ-ий хүрэл медальт Д.Цолмон</title></programme>
-<programme start="20261226084000 +0000" stop="20261226101500 +0000" channel="MNBSport.mn@SD"><title lang="mn">Спорт таны амралтанд: &quot;Аваргууд мастер кросс 2024&quot; уралдаан</title></programme>
-<programme start="20261226101500 +0000" stop="20261226105500 +0000" channel="MNBSport.mn@SD"><title lang="mn">Олимпын дурсамж</title></programme>
-<programme start="20261226105500 +0000" stop="20261226113500 +0000" channel="MNBSport.mn@SD"><title lang="mn">MNB Спортын нэвтрүүлгийн сан хөмрөгөөс: “Эрийн хийморь” Монгол улсын алдарт уяач Б. Батхүү</title></programme>
-<programme start="20261226113500 +0000" stop="20261226122000 +0000" channel="MNBSport.mn@SD"><title lang="mn">“Дасгалжуулагч”</title></programme>
-<programme start="20261226122000 +0000" stop="20261226130000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Спорт- цаг үе</title></programme>
-<programme start="20261226130000 +0000" stop="20261226131500 +0000" channel="MNBSport.mn@SD"><title lang="mn">MNB SPORT мэдээ</title></programme>
-<programme start="20261226131500 +0000" stop="20261226135500 +0000" channel="MNBSport.mn@SD"><title lang="mn">Идэр хүчтэн: Аймгийн арслан Г. Мөнх-Эрдэнэ</title></programme>
-<programme start="20261226135500 +0000" stop="20261226150000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Монголын спортын түүх</title></programme>
-<programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
 <programme start="20261226233000 +0000" stop="20261226234500 +0000" channel="MNBSport.mn@SD"><title lang="mn">MNB SPORT мэдээ</title></programme>
 <programme start="20261226234500 +0000" stop="20261227003500 +0000" channel="MNBSport.mn@SD"><title lang="mn">Адуучин</title></programme>
 <programme start="20261227003500 +0000" stop="20261227014000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Олон улсын таеквон-догийн “Ах дүүс” Клубийн нэрэмжит цомын аварга шалгаруулах тэмцээний тойм /Спорт таны амралтанд/</title></programme>
@@ -424,20 +220,6 @@
 <programme start="20261227132500 +0000" stop="20261227135500 +0000" channel="MNBSport.mn@SD"><title lang="mn">Оддын Замнал: Аргентины хөлбөмбөгчин Лионель Месси</title></programme>
 <programme start="20261227135500 +0000" stop="20261227150000 +0000" channel="MNBSport.mn@SD"><title lang="mn">MNB Спортын нэвтрүүлгийн сан хөмрөгөөс: “Эрийн хийморь”</title></programme>
 <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="MNBSport.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
-<programme start="20261225220000 +0000" stop="20261225233000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Нарны сүүдэр&quot; МУСК</title></programme>
-<programme start="20261225233000 +0000" stop="20261226003000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Австралийн онгон байгаль&quot; баримтат кино 1-р анги</title></programme>
-<programme start="20261226003000 +0000" stop="20261226010000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Брико&quot; хүүхэлдэйн кино 17-20-р анги</title></programme>
-<programme start="20261226010000 +0000" stop="20261226040000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Өнөө өглөө&quot; хөтөлбөр</title></programme>
-<programme start="20261226040000 +0000" stop="20261226060000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Гэртээ ганцаараа-1&quot; УСК</title></programme>
-<programme start="20261226060000 +0000" stop="20261226081500 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Гэртээ ганцаараа-2&quot; УСК</title></programme>
-<programme start="20261226081500 +0000" stop="20261226101500 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Гэртээ ганцаараа-3&quot; УСК</title></programme>
-<programme start="20261226101500 +0000" stop="20261226110000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Бяцхан лусын дагина&quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261226110000 +0000" stop="20261226113000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Vision Business Tower- Indoor Garden&quot; нэвтрүүлэг дугаар-2</title></programme>
-<programme start="20261226113000 +0000" stop="20261226130000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Тэддигийн зул сар&quot; УСК</title></programme>
-<programme start="20261226130000 +0000" stop="20261226143000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Содон аялгуу&quot; реалити шоу нэвтрүүлэг дугаар-8</title></programme>
-<programme start="20261226143000 +0000" stop="20261226163000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Мэхлэлт&quot; УСК</title></programme>
-<programme start="20261226163000 +0000" stop="20261226180000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Такси 2&quot; МУСК</title></programme>
-<programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="MongolTV.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
 <programme start="20261226220000 +0000" stop="20261226233000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Луйвар&quot; МУСК</title></programme>
 <programme start="20261226233000 +0000" stop="20261227003000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Австралийн онгон байгаль&quot; баримтат кино 2-р анги</title></programme>
 <programme start="20261227003000 +0000" stop="20261227010000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Брико&quot; хүүхэлдэйн кино 21-24-р анги</title></programme>
@@ -455,18 +237,6 @@
 <programme start="20261227152500 +0000" stop="20261227172500 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Амь өрссөн авиралт&quot; баримтат кино</title></programme>
 <programme start="20261227172500 +0000" stop="20261227180000 +0000" channel="MongolTV.mn@SD"><title lang="mn">&quot;Галилео&quot; баримтат кино</title></programme>
 <programme start="20261227180000 +0000" stop="20261227183000 +0000" channel="MongolTV.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
-<programme start="20261225195000 +0000" stop="20261225214000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Хятадад нэг удаа 3 (Once Upon a Time in a China III)&quot; УСК</title></programme>
-<programme start="20261225214000 +0000" stop="20261225231500 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Хайрын рекорд&quot; МУСК</title></programme>
-<programme start="20261225231500 +0000" stop="20261226005000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Амьдралын урт замд&quot; МУСК</title></programme>
-<programme start="20261226005000 +0000" stop="20261226022500 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Алдагдсан өдрүүд&quot; МУСК</title></programme>
-<programme start="20261226022500 +0000" stop="20261226042000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;1990&quot; МУСК</title></programme>
-<programme start="20261226042000 +0000" stop="20261226061000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Цөөвөр чоно (The Fearless Hyena)&quot; УСК</title></programme>
-<programme start="20261226061000 +0000" stop="20261226083500 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Өнөр бүл&quot; ОАК (I.5-9-р анги)</title></programme>
-<programme start="20261226083500 +0000" stop="20261226111500 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Крийд (Creed)&quot; УСК</title></programme>
-<programme start="20261226111500 +0000" stop="20261226135500 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Крийд 2 (Creed II)&quot; УСК</title></programme>
-<programme start="20261226135500 +0000" stop="20261226161500 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Крийд 3 (Creed III)&quot; УСК</title></programme>
-<programme start="20261226161500 +0000" stop="20261226180000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Цөөвөр чоно 2 (Fearless Hyena II)&quot; УСК</title></programme>
-<programme start="20261226180000 +0000" stop="20261226183000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Дараагийн өдөр&quot; ОАК (I.1-3-р анги)</title></programme>
 <programme start="20261226203000 +0000" stop="20261226220000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Цагаач гэр бүл&quot; ОАК (VI.12-15-р анги)</title></programme>
 <programme start="20261226220000 +0000" stop="20261226233000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Зорчигч&quot; МУСК</title></programme>
 <programme start="20261226233000 +0000" stop="20261227005000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Бүүвэй&quot; МУСК</title></programme>
@@ -479,30 +249,6 @@
 <programme start="20261227142500 +0000" stop="20261227164000 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;22-р жамп гудамж (22 Jump Street)&quot; УСК</title></programme>
 <programme start="20261227164000 +0000" stop="20261227190500 +0000" channel="MovieBox.mn@SD"><title lang="mn">&quot;Тархинд туссан сум (Bullet in the Head)&quot; УСК</title></programme>
 <programme start="20261227190500 +0000" stop="20261227193500 +0000" channel="MovieBox.mn@SD"><title lang="mn">Эфир дуусна.</title></programme>
-<programme start="20261225233000 +0000" stop="20261225233200 +0000" channel="NTN.mn@SD"><title lang="mn">Төрийн дуулал</title></programme>
-<programme start="20261225233200 +0000" stop="20261225233500 +0000" channel="NTN.mn@SD"><title lang="mn">Өглөөний мэнд</title></programme>
-<programme start="20261225233500 +0000" stop="20261226000000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Бүтээлч хүүхдүүд&quot; уран зургийн цуврал хичээл -1</title></programme>
-<programme start="20261226000000 +0000" stop="20261226003000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;National times news&quot; мэдээллийн хөтөлбөр /давталт/</title></programme>
-<programme start="20261226003000 +0000" stop="20261226013500 +0000" channel="NTN.mn@SD"><title lang="mn">&apos;&quot;Чихэрхэн охин, Үүл ээж хоёр&quot; хүүхэлдэйн кино /11-15-р анги/</title></programme>
-<programme start="20261226013500 +0000" stop="20261226020500 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Behind the book&quot; танин мэдэхүйн нэвтрүүлэг /Зам/</title></programme>
-<programme start="20261226020500 +0000" stop="20261226042000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Мэс заслын тасгийхан&quot; ХОАУСК /26-28-р анги/</title></programme>
-<programme start="20261226042000 +0000" stop="20261226045000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;National times news&quot; мэдээллийн хөтөлбөр /давталт/</title></programme>
-<programme start="20261226045000 +0000" stop="20261226050000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Давирхайтай бяцхан тугал&quot; орос ардын үлгэр</title></programme>
-<programme start="20261226050000 +0000" stop="20261226060000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Төрсөн нутаг&quot; нэвтрүүлэг /Дугаар -2/</title></programme>
-<programme start="20261226060000 +0000" stop="20261226065000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Бүтээлч хүүхдүүд&quot; уран зургийн цуврал хичээл -2</title></programme>
-<programme start="20261226065000 +0000" stop="20261226075500 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Чихэрхэн охин, Үүл ээж хоёр&quot; хүүхэлдэйн кино /11-15-р анги/</title></programme>
-<programme start="20261226075500 +0000" stop="20261226081500 +0000" channel="NTN.mn@SD"><title lang="mn">&apos;&quot;Behind the book&quot; танин мэдэхүйн нэвтрүүлэг /Дэлхийд унасан эр/</title></programme>
-<programme start="20261226081500 +0000" stop="20261226102500 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Мэс заслын тасгийхан&quot; ХОАУСК /26-28-р анги/</title></programme>
-<programme start="20261226102500 +0000" stop="20261226110000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Подкаст&quot; урлагийн нэвтрүүлэг -5</title></programme>
-<programme start="20261226110000 +0000" stop="20261226120500 +0000" channel="NTN.mn@SD"><title lang="mn">&apos;&quot;Чихэрхэн охин, Үүл ээж хоёр&quot; хүүхэлдэйн кино /11-15-р анги/</title></programme>
-<programme start="20261226120500 +0000" stop="20261226124500 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Сайн байна уу, Дундад орон&quot; танин мэдэхүйн баримтат нэвтрүүлэг /Алхиагийн аялал, Алшаа фестиваль/</title></programme>
-<programme start="20261226124500 +0000" stop="20261226130000 +0000" channel="NTN.mn@SD"><title lang="mn">Урлагаар эмчлэхүй</title></programme>
-<programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Төрсөн нутаг&quot; нэвтрүүлэг /Дугаар -2/</title></programme>
-<programme start="20261226140000 +0000" stop="20261226150000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Дэлхий ертөнц&quot; танин мэдэхүйн баримтат кино-5</title></programme>
-<programme start="20261226150000 +0000" stop="20261226171000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Мэс заслын тасгийхан&quot; ХОАУСК /26-28-р анги/</title></programme>
-<programme start="20261226171000 +0000" stop="20261226191500 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Midnight texas&quot; Америкийн олон ангит кино төгсгөлийн 17-19-р анги</title></programme>
-<programme start="20261226191500 +0000" stop="20261226191700 +0000" channel="NTN.mn@SD"><title lang="mn">Төрийн дуулал</title></programme>
-<programme start="20261226191700 +0000" stop="20261226194700 +0000" channel="NTN.mn@SD"><title lang="mn">Эфир завсарлана</title></programme>
 <programme start="20261226232500 +0000" stop="20261226232700 +0000" channel="NTN.mn@SD"><title lang="mn">Төрийн дуулал</title></programme>
 <programme start="20261226232700 +0000" stop="20261226233000 +0000" channel="NTN.mn@SD"><title lang="mn">Өглөөний мэнд</title></programme>
 <programme start="20261226233000 +0000" stop="20261227003500 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Чихэрхэн охин, Үүл ээж хоёр&quot; хүүхэлдэйн кино /16-20-р анги/</title></programme>
@@ -524,38 +270,6 @@
 <programme start="20261227155500 +0000" stop="20261227173000 +0000" channel="NTN.mn@SD"><title lang="mn">&quot;Хайрлаж болох уу&quot; МУСК</title></programme>
 <programme start="20261227173000 +0000" stop="20261227173200 +0000" channel="NTN.mn@SD"><title lang="mn">Төрийн дуулал</title></programme>
 <programme start="20261227173200 +0000" stop="20261227180200 +0000" channel="NTN.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
-<programme start="20261225220000 +0000" stop="20261225231000 +0000" channel="NTV.mn@SD"><title lang="mn">Мэдээ</title></programme>
-<programme start="20261225231000 +0000" stop="20261225232500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Хүүхдүүдээ наашаа&quot; хүүхдийн нэвтрүүлэг 3.20</title></programme>
-<programme start="20261225232500 +0000" stop="20261225235000 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Бяцхан бор туулайн адал явдал&quot; 25-26</title></programme>
-<programme start="20261225235000 +0000" stop="20261226001500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Вүүхүүнүүд&quot; хүүхэлдэйн кино 13-14</title></programme>
-<programme start="20261226001500 +0000" stop="20261226003000 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Пег Кат 2&quot; хүүхэлдэйн кино 1.6</title></programme>
-<programme start="20261226003000 +0000" stop="20261226003500 +0000" channel="NTV.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226003500 +0000" stop="20261226013500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Хошууд нүүдэл&quot; баримтат кино</title></programme>
-<programme start="20261226013500 +0000" stop="20261226014000 +0000" channel="NTV.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226014000 +0000" stop="20261226014500 +0000" channel="NTV.mn@SD"><title lang="mn">Япон амьдралын хэв маяг</title></programme>
-<programme start="20261226014500 +0000" stop="20261226024500 +0000" channel="NTV.mn@SD"><title lang="mn">Бидний мэдэхгүй дэлхий: Холливууд,Болливуудын хэн нь баян бэ?</title></programme>
-<programme start="20261226024500 +0000" stop="20261226025000 +0000" channel="NTV.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226025000 +0000" stop="20261226033500 +0000" channel="NTV.mn@SD"><title lang="mn">Торгоны зам: Хүн орхоодой</title></programme>
-<programme start="20261226033500 +0000" stop="20261226034000 +0000" channel="NTV.mn@SD"><title lang="mn">Гэр бүл хамгаас эрхэм</title></programme>
-<programme start="20261226034000 +0000" stop="20261226042500 +0000" channel="NTV.mn@SD"><title lang="mn">Кино тойм</title></programme>
-<programme start="20261226042500 +0000" stop="20261226043000 +0000" channel="NTV.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226043000 +0000" stop="20261226054500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Болороо асууж байна&quot; - Хүний эрхийн ток шоу</title></programme>
-<programme start="20261226054500 +0000" stop="20261226055000 +0000" channel="NTV.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226055000 +0000" stop="20261226071500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Зууны хүлгүүд&quot; нэвтрүүлэг 92</title></programme>
-<programme start="20261226071500 +0000" stop="20261226072000 +0000" channel="NTV.mn@SD"><title lang="mn">Айл хүний амь нэг</title></programme>
-<programme start="20261226072000 +0000" stop="20261226090000 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Учралын баяр&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226090000 +0000" stop="20261226110000 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;For you&quot; МУСК</title></programme>
-<programme start="20261226110000 +0000" stop="20261226122500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Хатангоо&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226122500 +0000" stop="20261226123000 +0000" channel="NTV.mn@SD"><title lang="mn">Цаг агаар</title></programme>
-<programme start="20261226123000 +0000" stop="20261226130500 +0000" channel="NTV.mn@SD"><title lang="mn">Хүнсний хувьсгал:“Цагаан алт” үндэсний хөдөлгөөн</title></programme>
-<programme start="20261226130500 +0000" stop="20261226133000 +0000" channel="NTV.mn@SD"><title lang="mn">“Art: Нэг бүтээл” цуврал нэвтрүүлэг дугаар 2</title></programme>
-<programme start="20261226133000 +0000" stop="20261226152500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Top Chef Mongolia&quot; шоу нэвтрүүлэг 10</title></programme>
-<programme start="20261226152500 +0000" stop="20261226173000 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Ноён солиот&quot; МУСК</title></programme>
-<programme start="20261226173000 +0000" stop="20261226182500 +0000" channel="NTV.mn@SD"><title lang="mn">БААБАР МОНГОЛЧУУДЫН ТҮҮХ:Ардчилсан хувьсгал</title></programme>
-<programme start="20261226182500 +0000" stop="20261226192500 +0000" channel="NTV.mn@SD"><title lang="mn">Кино түүх: Роуз Жекийг аварч болох байсан уу? Кейт Уинслет</title></programme>
-<programme start="20261226192500 +0000" stop="20261226195500 +0000" channel="NTV.mn@SD"><title lang="mn">DW &quot;Эрүүл бие&quot; нэвтрүүлэг 169</title></programme>
-<programme start="20261226195500 +0000" stop="20261226200000 +0000" channel="NTV.mn@SD"><title lang="mn">Япон амьдралын хэв маяг</title></programme>
-<programme start="20261226200000 +0000" stop="20261226203000 +0000" channel="NTV.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
 <programme start="20261226220000 +0000" stop="20261226225000 +0000" channel="NTV.mn@SD"><title lang="mn">Шинжлэх ухааны гайхамшиг:Тэг/0/-ээс болсон эрдэмтдийн дуусашгүй маргаан</title></programme>
 <programme start="20261226225000 +0000" stop="20261226231000 +0000" channel="NTV.mn@SD"><title lang="mn">Амьтдын тухай сонирхолтой баримтууд</title></programme>
 <programme start="20261226231000 +0000" stop="20261226232500 +0000" channel="NTV.mn@SD"><title lang="mn">&quot;Хүүхдүүдээ наашаа&quot; хүүхдийн нэвтрүүлэг 3.21</title></programme>
@@ -577,31 +291,6 @@
 <programme start="20261227190000 +0000" stop="20261227195000 +0000" channel="NTV.mn@SD"><title lang="mn">Их Монгол Улсын түүх: Сүбээдэйн эрин</title></programme>
 <programme start="20261227195000 +0000" stop="20261227200000 +0000" channel="NTV.mn@SD"><title lang="mn">Япон амьдралын хэв маяг</title></programme>
 <programme start="20261227200000 +0000" stop="20261227203000 +0000" channel="NTV.mn@SD"><title lang="mn">Эфир завсарлав</title></programme>
-<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Олон Өнцөг” нэвтрүүлэг</title></programme>
-<programme start="20261226010000 +0000" stop="20261226012000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - 7 хоногийн тойм”</title></programme>
-<programme start="20261226012000 +0000" stop="20261226014000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - Дэлхийн тойм”</title></programme>
-<programme start="20261226014000 +0000" stop="20261226015000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
-<programme start="20261226015000 +0000" stop="20261226020000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">&quot;Капитал цаг&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226020000 +0000" stop="20261226070000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">УИХ-ын чуулганы нэгдсэн хуралдаан /давталт/</title></programme>
-<programme start="20261226070000 +0000" stop="20261226080000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Олон Өнцөг” нэвтрүүлэг</title></programme>
-<programme start="20261226080000 +0000" stop="20261226090000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
-<programme start="20261226090000 +0000" stop="20261226092000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - 7 хоногийн тойм”</title></programme>
-<programme start="20261226092000 +0000" stop="20261226094000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - Дэлхийн тойм”</title></programme>
-<programme start="20261226094000 +0000" stop="20261226100000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
-<programme start="20261226100000 +0000" stop="20261226110000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Олон Өнцөг” нэвтрүүлэг</title></programme>
-<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">&quot;Хурц өнцөг&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226120000 +0000" stop="20261226122000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - 7 хоногийн тойм”</title></programme>
-<programme start="20261226122000 +0000" stop="20261226124000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - Дэлхийн тойм”</title></programme>
-<programme start="20261226124000 +0000" stop="20261226130000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
-<programme start="20261226130000 +0000" stop="20261226132000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - 7 хоногийн тойм”</title></programme>
-<programme start="20261226132000 +0000" stop="20261226134000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - Дэлхийн тойм”</title></programme>
-<programme start="20261226134000 +0000" stop="20261226140000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
-<programme start="20261226140000 +0000" stop="20261226141000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">&quot;Капитал цаг&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226141000 +0000" stop="20261226150000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
-<programme start="20261226150000 +0000" stop="20261226152000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - 7 хоногийн тойм”</title></programme>
-<programme start="20261226152000 +0000" stop="20261226154000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - Дэлхийн тойм”</title></programme>
-<programme start="20261226154000 +0000" stop="20261226160000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
-<programme start="20261226160000 +0000" stop="20261226163000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">ЭФИР ЗАВСАРЛАНА</title></programme>
 <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Олон Өнцөг” нэвтрүүлэг</title></programme>
 <programme start="20261227010000 +0000" stop="20261227012000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - 7 хоногийн тойм”</title></programme>
 <programme start="20261227012000 +0000" stop="20261227014000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - Дэлхийн тойм”</title></programme>
@@ -627,30 +316,6 @@
 <programme start="20261227152000 +0000" stop="20261227154000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">“Төв цэг - Дэлхийн тойм”</title></programme>
 <programme start="20261227154000 +0000" stop="20261227160000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">Баримтат нэвтрүүлэг</title></programme>
 <programme start="20261227160000 +0000" stop="20261227163000 +0000" channel="ParliamentTV.mn@SD"><title lang="mn">ЭФИР ЗАВСАРЛАНА</title></programme>
-<programme start="20261226000000 +0000" stop="20261226010000 +0000" channel="SBN.mn@SD"><title lang="mn">SBN news мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226010000 +0000" stop="20261226024000 +0000" channel="SBN.mn@SD"><title lang="mn">Моралаш хүүхдийн инээдмийн цуврал 1,2</title></programme>
-<programme start="20261226024000 +0000" stop="20261226025500 +0000" channel="SBN.mn@SD"><title lang="mn">Инээдмийн толь</title></programme>
-<programme start="20261226025500 +0000" stop="20261226030000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Altura apartments&quot; үзүүлж байна</title></programme>
-<programme start="20261226030000 +0000" stop="20261226045500 +0000" channel="SBN.mn@SD"><title lang="mn">Амралтын хөтөлбөр</title></programme>
-<programme start="20261226045500 +0000" stop="20261226050000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Altura apartments&quot; үзүүлж байна</title></programme>
-<programme start="20261226050000 +0000" stop="20261226061000 +0000" channel="SBN.mn@SD"><title lang="mn">HAPPY 31</title></programme>
-<programme start="20261226061000 +0000" stop="20261226062500 +0000" channel="SBN.mn@SD"><title lang="mn">Нахиа хүүхдийн нэвтрүүлэг 3+</title></programme>
-<programme start="20261226062500 +0000" stop="20261226063000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Altura apartments&quot; үзүүлж байна</title></programme>
-<programme start="20261226063000 +0000" stop="20261226073000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;1883 он&quot; ОАК-6</title></programme>
-<programme start="20261226073000 +0000" stop="20261226083000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;1883 он&quot; ОАК-7</title></programme>
-<programme start="20261226083000 +0000" stop="20261226093000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;1883 он&quot; ОАК-8</title></programme>
-<programme start="20261226093000 +0000" stop="20261226102500 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;1883 он&quot; ОАК-9</title></programme>
-<programme start="20261226102500 +0000" stop="20261226103000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Altura apartments&quot; үзүүлж байна</title></programme>
-<programme start="20261226103000 +0000" stop="20261226113000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;1883 он&quot; ОАК-10</title></programme>
-<programme start="20261226113000 +0000" stop="20261226120000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Хамтдаа хийцгээе&quot; нэвтрүүлэг 12+</title></programme>
-<programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="SBN.mn@SD"><title lang="mn">Баримтат дэлгэц: Чихрээс татгалзах цэг</title></programme>
-<programme start="20261226123000 +0000" stop="20261226132500 +0000" channel="SBN.mn@SD"><title lang="mn">SBN news тойм</title></programme>
-<programme start="20261226132500 +0000" stop="20261226133000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Altura apartments&quot; үзүүлж байна</title></programme>
-<programme start="20261226133000 +0000" stop="20261226142500 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Төрсөн нутаг&quot; ярилцлагын нэвтрүүлэг</title></programme>
-<programme start="20261226142500 +0000" stop="20261226143000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Altura apartments&quot; үзүүлж байна</title></programme>
-<programme start="20261226143000 +0000" stop="20261226154000 +0000" channel="SBN.mn@SD"><title lang="mn">HAPPY 31</title></programme>
-<programme start="20261226154000 +0000" stop="20261226171000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Зул сарын гүнж&quot; УСК</title></programme>
-<programme start="20261226171000 +0000" stop="20261226174000 +0000" channel="SBN.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
 <programme start="20261227000000 +0000" stop="20261227010000 +0000" channel="SBN.mn@SD"><title lang="mn">SBN news тойм</title></programme>
 <programme start="20261227010000 +0000" stop="20261227025500 +0000" channel="SBN.mn@SD"><title lang="mn">Моралаш хүүхдийн инээдмийн цуврал 3,4</title></programme>
 <programme start="20261227025500 +0000" stop="20261227030000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Altura apartments&quot; үзүүлж байна</title></programme>
@@ -672,23 +337,6 @@
 <programme start="20261227143000 +0000" stop="20261227154000 +0000" channel="SBN.mn@SD"><title lang="mn">HAPPY 31</title></programme>
 <programme start="20261227154000 +0000" stop="20261227171000 +0000" channel="SBN.mn@SD"><title lang="mn">&quot;Зул сарын овоохой&quot; УСК</title></programme>
 <programme start="20261227171000 +0000" stop="20261227174000 +0000" channel="SBN.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
-<programme start="20261225235500 +0000" stop="20261226000000 +0000" channel="StarTV.mn@SD"><title lang="mn">Стар телевиз үзүүлж байна</title></programme>
-<programme start="20261226000000 +0000" stop="20261226002500 +0000" channel="StarTV.mn@SD"><title lang="mn">Бамбарууш хүүхэлдэйн кино 123- 126-р анги</title></programme>
-<programme start="20261226002500 +0000" stop="20261226005500 +0000" channel="StarTV.mn@SD"><title lang="mn">Жек ба үлгэрийн орны дээрэмчид 22-23-р анги</title></programme>
-<programme start="20261226005500 +0000" stop="20261226022500 +0000" channel="StarTV.mn@SD"><title lang="mn">Public Science /Туршилт/ хүүхдийн нэвтрүүлэг</title></programme>
-<programme start="20261226022500 +0000" stop="20261226045000 +0000" channel="StarTV.mn@SD"><title lang="mn">Untold by Enkhee |NY special нэвтрүүлэг</title></programme>
-<programme start="20261226045000 +0000" stop="20261226051000 +0000" channel="StarTV.mn@SD"><title lang="mn">&quot;Цагаан алт&quot; үндэсний хөдөлгөөн нэвтрүүлэг</title></programme>
-<programme start="20261226051000 +0000" stop="20261226061000 +0000" channel="StarTV.mn@SD"><title lang="mn">&quot;Тэнгэрээс унасан хүн&quot; ООАК 11-р анги</title></programme>
-<programme start="20261226061000 +0000" stop="20261226072000 +0000" channel="StarTV.mn@SD"><title lang="mn">Монголын гээгдсэн түүх |&quot;1242:ӨРНИЙН БОСГОН ДЭЭР&quot; ДОМОГ УУ, БОДИТ ТҮҮХ ҮҮ</title></programme>
-<programme start="20261226072000 +0000" stop="20261226082000 +0000" channel="StarTV.mn@SD"><title lang="mn">&quot;Хөөстэй яриа&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226082000 +0000" stop="20261226085000 +0000" channel="StarTV.mn@SD"><title lang="mn">&quot;Та хаашаа Би тийшээ&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226085000 +0000" stop="20261226093000 +0000" channel="StarTV.mn@SD"><title lang="mn">&quot;The Moment&quot; гэрэл зургийн нэвтрүүлэг</title></programme>
-<programme start="20261226093000 +0000" stop="20261226100000 +0000" channel="StarTV.mn@SD"><title lang="mn">I&apos;m Teenage /Өсвөр насныхан/ хүүхдийн нэвтрүүлэг</title></programme>
-<programme start="20261226100000 +0000" stop="20261226111500 +0000" channel="StarTV.mn@SD"><title lang="mn">Дугуйтай гэр бүл | GREEN WHEEL нэвтрүүлэг</title></programme>
-<programme start="20261226111500 +0000" stop="20261226134000 +0000" channel="StarTV.mn@SD"><title lang="mn">Солигдсон хайр /Exchange-S2/нэвтрүүлэг 2-р улирал 11-р дугаар</title></programme>
-<programme start="20261226134000 +0000" stop="20261226143000 +0000" channel="StarTV.mn@SD"><title lang="mn">&quot;Чанга шивнээ&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226143000 +0000" stop="20261226164000 +0000" channel="StarTV.mn@SD"><title lang="mn">Ахмад цагдаа 2 /Veteran 2/ УСК</title></programme>
-<programme start="20261226164000 +0000" stop="20261226171000 +0000" channel="StarTV.mn@SD"><title lang="mn">Манай дэлгэцнээ</title></programme>
 <programme start="20261226235500 +0000" stop="20261227000000 +0000" channel="StarTV.mn@SD"><title lang="mn">Стар телевиз үзүүлж байна</title></programme>
 <programme start="20261227000000 +0000" stop="20261227002500 +0000" channel="StarTV.mn@SD"><title lang="mn">Бамбарууш хүүхэлдэйн кино 127-130-р анги</title></programme>
 <programme start="20261227002500 +0000" stop="20261227005500 +0000" channel="StarTV.mn@SD"><title lang="mn">Жек ба үлгэрийн орны дээрэмчид 24-25-р анги</title></programme>
@@ -705,30 +353,6 @@
 <programme start="20261227141000 +0000" stop="20261227150000 +0000" channel="StarTV.mn@SD"><title lang="mn">Хубилай хаан ОАК 48-р анги</title></programme>
 <programme start="20261227150000 +0000" stop="20261227165000 +0000" channel="StarTV.mn@SD"><title lang="mn">Орголт /Escape / УСК</title></programme>
 <programme start="20261227165000 +0000" stop="20261227172000 +0000" channel="StarTV.mn@SD"><title lang="mn">Манай дэлгэцнээ</title></programme>
-<programme start="20261225230000 +0000" stop="20261225233000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Чики&quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261225233000 +0000" stop="20261226013000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Гуталт муурын адал явдал&quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Бизнесийн амжилт</title></programme>
-<programme start="20261226020000 +0000" stop="20261226025500 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Дона Флор ба түүний хоёр нөхөр&quot; ОАК 23-р анги</title></programme>
-<programme start="20261226025500 +0000" stop="20261226030000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Бизнес хөтөч</title></programme>
-<programme start="20261226030000 +0000" stop="20261226044000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Элдорода хүрэх зам &quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261226044000 +0000" stop="20261226062500 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Ерөнхийлөгчийн туслах&quot; МУСК</title></programme>
-<programme start="20261226062500 +0000" stop="20261226063000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Бизнес хөтөч</title></programme>
-<programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Гийнгоо&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226070000 +0000" stop="20261226075500 +0000" channel="SuldTV.mn@SD"><title lang="mn">К Клуб: &quot;Людвиг Фон Мизэс мэндэлсний 145 жил&quot;</title></programme>
-<programme start="20261226075500 +0000" stop="20261226083000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Тайтгарал&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226083000 +0000" stop="20261226090000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Бизнесийн амжилт</title></programme>
-<programme start="20261226090000 +0000" stop="20261226093000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Сод урлан&quot; хүүхдийн нэвтрүүлэг 3+</title></programme>
-<programme start="20261226093000 +0000" stop="20261226095500 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Чики&quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261226095500 +0000" stop="20261226100000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Бизнес хөтөч</title></programme>
-<programme start="20261226100000 +0000" stop="20261226102700 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Гуталт муурын адал явдал&quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261226102700 +0000" stop="20261226105500 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Мэдлэгтэй дэлгэц&quot; нэвтрүүлэг 6+</title></programme>
-<programme start="20261226105500 +0000" stop="20261226110000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Бизнес хөтөч</title></programme>
-<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Дона Флор ба түүний хоёр нөхөр&quot; ОАК 24-р анги</title></programme>
-<programme start="20261226120000 +0000" stop="20261226130000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Өв соёлын хэлхээ&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226130000 +0000" stop="20261226134000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Мартаж болохгүй давтах учиргүй түүх&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226134000 +0000" stop="20261226141000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Хүрээлэн-Амьд ертөнцийн цуврал үзүүлж байна</title></programme>
-<programme start="20261226141000 +0000" stop="20261226162000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Эцэгтээ хүргэх дуудлага&quot; УСК</title></programme>
-<programme start="20261226162000 +0000" stop="20261226165000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Сайхан амраарай</title></programme>
 <programme start="20261226230000 +0000" stop="20261227010600 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Чики&quot; хүүхэлдэйн кино</title></programme>
 <programme start="20261227010600 +0000" stop="20261227013000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Гуталт муурын адал явдал&quot; хүүхэлдэйн кино</title></programme>
 <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Бизнесийн амжилт</title></programme>
@@ -753,33 +377,6 @@
 <programme start="20261227133000 +0000" stop="20261227142000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Зэвт дайчид&quot; нэвтрүүлэг</title></programme>
 <programme start="20261227142000 +0000" stop="20261227163000 +0000" channel="SuldTV.mn@SD"><title lang="mn">&quot;Шимэгч&quot; УСК</title></programme>
 <programme start="20261227163000 +0000" stop="20261227170000 +0000" channel="SuldTV.mn@SD"><title lang="mn">Сайхан амраарай</title></programme>
-<programme start="20261225220000 +0000" stop="20261225230000 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг хөтөлбөр</title></programme>
-<programme start="20261225230000 +0000" stop="20261225230500 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг агаарын мэдээ</title></programme>
-<programme start="20261225230500 +0000" stop="20261225231000 +0000" channel="TV5.mn@SD"><title lang="mn">Монгол зурхай</title></programme>
-<programme start="20261225231000 +0000" stop="20261226002000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Чамтай байх сайхан&quot; 135.136-р анги ЭОАК</title></programme>
-<programme start="20261226002000 +0000" stop="20261226004000 +0000" channel="TV5.mn@SD"><title lang="mn">Шидэт харандаа</title></programme>
-<programme start="20261226004000 +0000" stop="20261226010000 +0000" channel="TV5.mn@SD"><title lang="mn">Хүүхэд бидний өв соёл</title></programme>
-<programme start="20261226010000 +0000" stop="20261226011000 +0000" channel="TV5.mn@SD"><title lang="mn">Өвөг дээдсийн өв соёл</title></programme>
-<programme start="20261226011000 +0000" stop="20261226011500 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг агаарын мэдээ</title></programme>
-<programme start="20261226011500 +0000" stop="20261226020000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Поли&quot; хүүхэлдэйн кино S1 - 16.17.18-р анги</title></programme>
-<programme start="20261226020000 +0000" stop="20261226030000 +0000" channel="TV5.mn@SD"><title lang="mn">Гэгээн өглөө ярилцлага</title></programme>
-<programme start="20261226030000 +0000" stop="20261226031000 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг агаарын мэдээ</title></programme>
-<programme start="20261226031000 +0000" stop="20261226034000 +0000" channel="TV5.mn@SD"><title lang="mn">Өнөөдрийн аялал</title></programme>
-<programme start="20261226034000 +0000" stop="20261226040000 +0000" channel="TV5.mn@SD"><title lang="mn">Үзэсгэлэнт Итали орноор</title></programme>
-<programme start="20261226040000 +0000" stop="20261226043000 +0000" channel="TV5.mn@SD"><title lang="mn">Дуулах өдөр</title></programme>
-<programme start="20261226043000 +0000" stop="20261226081000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Гүрёо Киданы дайн&quot; 11-13-р анги СОАК</title></programme>
-<programme start="20261226081000 +0000" stop="20261226081500 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг агаарын мэдээ</title></programme>
-<programme start="20261226081500 +0000" stop="20261226085000 +0000" channel="TV5.mn@SD"><title lang="mn">Эсгий туургатан</title></programme>
-<programme start="20261226085000 +0000" stop="20261226090000 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг агаарын мэдээ</title></programme>
-<programme start="20261226090000 +0000" stop="20261226094000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Поли&quot; хүүхэлдэйн кино S1 - 19.20.21-р анги</title></programme>
-<programme start="20261226094000 +0000" stop="20261226100000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Miraculous&quot; хүүхэлдэйн кино 18-р анги</title></programme>
-<programme start="20261226100000 +0000" stop="20261226103000 +0000" channel="TV5.mn@SD"><title lang="mn">Дуулах өдөр</title></programme>
-<programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Рийч дэ бьюти&quot; гоо сайхны нэвтрүүлэг</title></programme>
-<programme start="20261226110000 +0000" stop="20261226125500 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Худалч залуу&quot; МУСК</title></programme>
-<programme start="20261226125500 +0000" stop="20261226130000 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг агаарын мэдээ</title></programme>
-<programme start="20261226130000 +0000" stop="20261226140000 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг хөтөлбөр</title></programme>
-<programme start="20261226140000 +0000" stop="20261226150000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Чамтай байх сайхан&quot; 137.138-р анги ЭОАК</title></programme>
-<programme start="20261226150000 +0000" stop="20261226153000 +0000" channel="TV5.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
 <programme start="20261226220000 +0000" stop="20261226230000 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг хөтөлбөр</title></programme>
 <programme start="20261226230000 +0000" stop="20261226230500 +0000" channel="TV5.mn@SD"><title lang="mn">Цаг агаарын мэдээ</title></programme>
 <programme start="20261226230500 +0000" stop="20261226231000 +0000" channel="TV5.mn@SD"><title lang="mn">Монгол зурхай</title></programme>
@@ -809,24 +406,6 @@
 <programme start="20261227130000 +0000" stop="20261227140000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Цаг хөтөлбөр&quot; тойм</title></programme>
 <programme start="20261227140000 +0000" stop="20261227150000 +0000" channel="TV5.mn@SD"><title lang="mn">&quot;Чамтай байх сайхан&quot; 139.140-р анги ЭОАК</title></programme>
 <programme start="20261227150000 +0000" stop="20261227153000 +0000" channel="TV5.mn@SD"><title lang="mn">Эфир завсарласан</title></programme>
-<programme start="20261226004000 +0000" stop="20261226010000 +0000" channel="tv7"><title lang="mn">TV7 эхлэл</title></programme>
-<programme start="20261226010000 +0000" stop="20261226013000 +0000" channel="tv7"><title lang="mn">&quot;Хөвсгөл нуурыг хамгаалах цогц бодлого&quot; үзүүлж байна</title></programme>
-<programme start="20261226013000 +0000" stop="20261226020000 +0000" channel="tv7"><title lang="mn">&quot;Монгол: Төрийн далбаа, төрийн дуулал&quot; үзүүлж байна</title></programme>
-<programme start="20261226020000 +0000" stop="20261226033000 +0000" channel="tv7"><title lang="mn">&quot;Хаан&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226033000 +0000" stop="20261226050000 +0000" channel="tv7"><title lang="mn">&quot;Хүргэн хүү&quot; МУСК</title></programme>
-<programme start="20261226050000 +0000" stop="20261226063000 +0000" channel="tv7"><title lang="mn">&quot;Монгол&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226063000 +0000" stop="20261226065000 +0000" channel="tv7"><title lang="mn">“НҮБ: Олон улсад эзлэх байр сууриа бататгасан чуулган” үзүүлж байна</title></programme>
-<programme start="20261226065000 +0000" stop="20261226074000 +0000" channel="tv7"><title lang="mn">“Монголын уламжлалт анагаах ухаан” үзүүлж байна</title></programme>
-<programme start="20261226074000 +0000" stop="20261226090000 +0000" channel="tv7"><title lang="mn">&quot;Амиараа бэхэлсэн тусгаар тогтнол&quot; баримтат кино</title></programme>
-<programme start="20261226090000 +0000" stop="20261226103000 +0000" channel="tv7"><title lang="mn">&quot;Монгол сугалаа&quot; шууд нэвтрүүлэг</title></programme>
-<programme start="20261226103000 +0000" stop="20261226120000 +0000" channel="tv7"><title lang="mn">&quot;Морьтой ч болоосой&quot; МУСК</title></programme>
-<programme start="20261226120000 +0000" stop="20261226124000 +0000" channel="tv7"><title lang="mn">&quot;Цагаан алт&quot; үндэсний хөдөлгөөн үзүүлж байна</title></programme>
-<programme start="20261226124000 +0000" stop="20261226130000 +0000" channel="tv7"><title lang="mn">“НҮБ: Олон улсад эзлэх байр сууриа бататгасан чуулган” үзүүлж байна</title></programme>
-<programme start="20261226130000 +0000" stop="20261226143000 +0000" channel="tv7"><title lang="mn">&quot;Нүгэл буян&quot; МУСК</title></programme>
-<programme start="20261226143000 +0000" stop="20261226151000 +0000" channel="tv7"><title lang="mn">&quot;Хөвсгөл нуурыг хамгаалах цогц бодлого&quot; үзүүлж байна</title></programme>
-<programme start="20261226151000 +0000" stop="20261226160000 +0000" channel="tv7"><title lang="mn">&quot;Хөрөг&quot; нэвтрүүлэг үзүүлж байна</title></programme>
-<programme start="20261226160000 +0000" stop="20261226175000 +0000" channel="tv7"><title lang="mn">&quot;Хүсэл&quot; МУСК</title></programme>
-<programme start="20261226175000 +0000" stop="20261226182000 +0000" channel="tv7"><title lang="mn">TV7 төгсгөл</title></programme>
 <programme start="20261227005000 +0000" stop="20261227010000 +0000" channel="tv7"><title lang="mn">TV7 эхлэл</title></programme>
 <programme start="20261227010000 +0000" stop="20261227013000 +0000" channel="tv7"><title lang="mn">&quot;Улаанбаатар хотын шинэ Төв цэвэрлэх байгууламж&quot; үзүүлж байна</title></programme>
 <programme start="20261227013000 +0000" stop="20261227020000 +0000" channel="tv7"><title lang="mn">Монгол: Төрийн далбаа, төрийн дуулал</title></programme>
@@ -842,30 +421,6 @@
 <programme start="20261227153000 +0000" stop="20261227161000 +0000" channel="tv7"><title lang="mn">&quot;Хөрөг&quot; нэвтрүүлэг үзүүлж байна</title></programme>
 <programme start="20261227161000 +0000" stop="20261227175000 +0000" channel="tv7"><title lang="mn">&quot;Мартагдсан дууль&quot; МУСК</title></programme>
 <programme start="20261227175000 +0000" stop="20261227182000 +0000" channel="tv7"><title lang="mn">TV7 төгсгөл</title></programme>
-<programme start="20261225223000 +0000" stop="20261225223500 +0000" channel="TV8.mn@SD"><title lang="mn">Эфир эхлэл</title></programme>
-<programme start="20261225223500 +0000" stop="20261225230000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Хэнэггүй зомбинууд&quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Алт хийх мөрөөдлөөс химийн туршилт руу&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226000000 +0000" stop="20261226032500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Төгс гэр бүл&quot; СОАК 3-5-р анги</title></programme>
-<programme start="20261226032500 +0000" stop="20261226040000 +0000" channel="TV8.mn@SD"><title lang="mn">Бизнес амжилт</title></programme>
-<programme start="20261226040000 +0000" stop="20261226050000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Цасан дундах мөнхийн дүр - Г.Гомбосүрэн&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226050000 +0000" stop="20261226063000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Хүйтэн аялал&quot; УСК</title></programme>
-<programme start="20261226063000 +0000" stop="20261226070000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Хөгжмийн хөтөлбөр&quot;</title></programme>
-<programme start="20261226070000 +0000" stop="20261226074500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Хойд насандаа ч Хүн гүрэнтэй байлдав - Цинь Ши Хуанди&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226074500 +0000" stop="20261226081000 +0000" channel="TV8.mn@SD"><title lang="mn">“Өв соёлоо дээдэлье” нэвтрүүлэг</title></programme>
-<programme start="20261226081000 +0000" stop="20261226085000 +0000" channel="TV8.mn@SD"><title lang="mn">“RT” баримтат кино</title></programme>
-<programme start="20261226085000 +0000" stop="20261226092500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Хөгжмийн хөтөлбөр&quot;</title></programme>
-<programme start="20261226092500 +0000" stop="20261226100000 +0000" channel="TV8.mn@SD"><title lang="mn">Бизнес амжилт</title></programme>
-<programme start="20261226100000 +0000" stop="20261226120000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Ах дүү баавгай: Цаг хугацааны гажуудал&quot; хүүхэлдэйн кино</title></programme>
-<programme start="20261226120000 +0000" stop="20261226123000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Хүмүүсийн түүх&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226123000 +0000" stop="20261226124500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Эмээ, үлгэр яриад өгөөч&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226124500 +0000" stop="20261226130000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Түүх 1 минут&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226130000 +0000" stop="20261226133000 +0000" channel="TV8.mn@SD"><title lang="mn">“Өв соёлоо дээдэлье” нэвтрүүлэг</title></programme>
-<programme start="20261226133000 +0000" stop="20261226140000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Арт гэр&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226140000 +0000" stop="20261226160000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Нар хиртэлт&quot; УСК</title></programme>
-<programme start="20261226160000 +0000" stop="20261226165500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Алт хийх мөрөөдлөөс химийн туршилт руу&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226165500 +0000" stop="20261226175500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Цасан дундах мөнхийн дүр - Г.Гомбосүрэн&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226175500 +0000" stop="20261226184000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Хойд насандаа ч Хүн гүрэнтэй байлдав - Цинь Ши Хуанди&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226184000 +0000" stop="20261226191000 +0000" channel="TV8.mn@SD"><title lang="mn">Эфир хаана</title></programme>
 <programme start="20261226223000 +0000" stop="20261226223500 +0000" channel="TV8.mn@SD"><title lang="mn">Эфир эхлэл</title></programme>
 <programme start="20261226223500 +0000" stop="20261226230000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Хэнэггүй зомбинууд&quot; хүүхэлдэйн кино</title></programme>
 <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Арлын шувууд яагаад нисэх чадвараа алддаг вэ?&quot; нэвтрүүлэг</title></programme>
@@ -891,27 +446,6 @@
 <programme start="20261227165000 +0000" stop="20261227180500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Улсын компани урагшилж дээшилдгийг үзүүлэв - Hisense&quot; нэвтрүүлэг</title></programme>
 <programme start="20261227180500 +0000" stop="20261227185500 +0000" channel="TV8.mn@SD"><title lang="mn">&quot;Од Мөндөр: Холбоотнууд Хитлерт дайн зарласан нь&quot; нэвтрүүлэг</title></programme>
 <programme start="20261227185500 +0000" stop="20261227192500 +0000" channel="TV8.mn@SD"><title lang="mn">Эфир хаана</title></programme>
-<programme start="20261225220000 +0000" stop="20261225220500 +0000" channel="TV9.mn@SD"><title lang="mn">Дорнын зурлага</title></programme>
-<programme start="20261225220500 +0000" stop="20261225230000 +0000" channel="TV9.mn@SD"><title lang="mn">Энэ өдөр мэдээллийн хөтөлбөр давталт</title></programme>
-<programme start="20261225230000 +0000" stop="20261226003500 +0000" channel="TV9.mn@SD"><title lang="mn">Царайлаг өдрүүд МУСК</title></programme>
-<programme start="20261226003500 +0000" stop="20261226010000 +0000" channel="TV9.mn@SD"><title lang="mn">Ном хурах цаг</title></programme>
-<programme start="20261226010000 +0000" stop="20261226014000 +0000" channel="TV9.mn@SD"><title lang="mn">&quot;Гарц&quot; нэвтрүүлэг</title></programme>
-<programme start="20261226014000 +0000" stop="20261226023000 +0000" channel="TV9.mn@SD"><title lang="mn">&quot;Хадаас ярилцлага&quot; давталт</title></programme>
-<programme start="20261226023000 +0000" stop="20261226033500 +0000" channel="TV9.mn@SD"><title lang="mn">&quot;Нүдэнд минь чи үзэсгэлэнтэй&quot; СОАК 75.76-р анги давталт</title></programme>
-<programme start="20261226033500 +0000" stop="20261226045500 +0000" channel="TV9.mn@SD"><title lang="mn">Микроны босс МУСК</title></programme>
-<programme start="20261226045500 +0000" stop="20261226064500 +0000" channel="TV9.mn@SD"><title lang="mn">Өвлийн инээмсэглэл 2016</title></programme>
-<programme start="20261226064500 +0000" stop="20261226081500 +0000" channel="TV9.mn@SD"><title lang="mn">Приусны босс МУСК</title></programme>
-<programme start="20261226081500 +0000" stop="20261226094500 +0000" channel="TV9.mn@SD"><title lang="mn">Шарталт МУСК</title></programme>
-<programme start="20261226094500 +0000" stop="20261226101500 +0000" channel="TV9.mn@SD"><title lang="mn">Цагаан алт нэвтрүүлэг</title></programme>
-<programme start="20261226101500 +0000" stop="20261226105500 +0000" channel="TV9.mn@SD"><title lang="mn">АХА цэнгээнт нэвтрүүлэг</title></programme>
-<programme start="20261226105500 +0000" stop="20261226110000 +0000" channel="TV9.mn@SD"><title lang="mn">Хөгжмийн цаг</title></programme>
-<programme start="20261226110000 +0000" stop="20261226115000 +0000" channel="TV9.mn@SD"><title lang="mn">Энэ өдөр мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226115000 +0000" stop="20261226123000 +0000" channel="TV9.mn@SD"><title lang="mn">Цагийн ажилтан нэвтрүүлэг</title></programme>
-<programme start="20261226123000 +0000" stop="20261226133000 +0000" channel="TV9.mn@SD"><title lang="mn">Бөхийн алдар нэвтрүүлэг /МУГТ, Самбо бөхийн дэлхийн 3 удаагийн аварга Г.Үүрцолмон/</title></programme>
-<programme start="20261226133000 +0000" stop="20261226145500 +0000" channel="TV9.mn@SD"><title lang="mn">&quot;Нүдэнд минь чи үзэсгэлэнтэй&quot; СОАК 77.78-р анги</title></programme>
-<programme start="20261226145500 +0000" stop="20261226164500 +0000" channel="TV9.mn@SD"><title lang="mn">Миний сахилгагүй залуу МУСК</title></programme>
-<programme start="20261226164500 +0000" stop="20261226175500 +0000" channel="TV9.mn@SD"><title lang="mn">Энэ өдөр мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226175500 +0000" stop="20261226182500 +0000" channel="TV9.mn@SD"><title lang="mn">Давталтын цаг</title></programme>
 <programme start="20261226220000 +0000" stop="20261226220500 +0000" channel="TV9.mn@SD"><title lang="mn">Дорнын зурлага</title></programme>
 <programme start="20261226220500 +0000" stop="20261226225000 +0000" channel="TV9.mn@SD"><title lang="mn">&quot;Энэ өдөр&quot; мэдээллийн хөтөлбөр давталт</title></programme>
 <programme start="20261226225000 +0000" stop="20261227003000 +0000" channel="TV9.mn@SD"><title lang="mn">Болсон явдал МУСК</title></programme>
@@ -935,25 +469,6 @@
 <programme start="20261227153000 +0000" stop="20261227171000 +0000" channel="TV9.mn@SD"><title lang="mn">Танхай тээгч МУСК</title></programme>
 <programme start="20261227171000 +0000" stop="20261227175500 +0000" channel="TV9.mn@SD"><title lang="mn">АНАЛИЗ ТОЙМ ХӨТӨЛБӨР ДАВТАЛТ</title></programme>
 <programme start="20261227175500 +0000" stop="20261227182500 +0000" channel="TV9.mn@SD"><title lang="mn">Давталтын цаг</title></programme>
-<programme start="20261225223000 +0000" stop="20261225230000 +0000" channel="TV25.mn@SD"><title lang="mn">Эфир. Эхлэл</title></programme>
-<programme start="20261225230000 +0000" stop="20261226000000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Дораэмон&quot; оак</title></programme>
-<programme start="20261226000000 +0000" stop="20261226020000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Мөрөөдлийн шинэ жил&quot;</title></programme>
-<programme start="20261226020000 +0000" stop="20261226022000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Шинэ өдөр&quot; ярилцлага</title></programme>
-<programme start="20261226022000 +0000" stop="20261226042000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Ёо Ёо-г анагаах нь&quot;</title></programme>
-<programme start="20261226042000 +0000" stop="20261226045000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Цуврал баримтат кино&quot;</title></programme>
-<programme start="20261226045000 +0000" stop="20261226075000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Невский&quot; оак 7 бүлэг 27,28,29-р анги</title></programme>
-<programme start="20261226075000 +0000" stop="20261226081000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Шинэ өдөр&quot; ярилцлага</title></programme>
-<programme start="20261226081000 +0000" stop="20261226084500 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Дуучин биш дуучин&quot; цуврал 9</title></programme>
-<programme start="20261226084500 +0000" stop="20261226085000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Soft Laser&quot;</title></programme>
-<programme start="20261226085000 +0000" stop="20261226094000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Хөршүүд&quot; оак 24-р анги</title></programme>
-<programme start="20261226094000 +0000" stop="20261226103000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Дораэмон&quot; оак</title></programme>
-<programme start="20261226103000 +0000" stop="20261226110000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;New Wave&quot;</title></programme>
-<programme start="20261226110000 +0000" stop="20261226120000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;25 цаг&quot; мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226120000 +0000" stop="20261226132000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Невский&quot; оак 8 бүлэг 2-р анги</title></programme>
-<programme start="20261226132000 +0000" stop="20261226140000 +0000" channel="TV25.mn@SD"><title lang="mn">“Цагаан алт” үндэсний хөдөлгөөн</title></programme>
-<programme start="20261226140000 +0000" stop="20261226155000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Урт цагааны гудамж&quot;</title></programme>
-<programme start="20261226155000 +0000" stop="20261226170000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Хөршүүд&quot; оак 25-р анги</title></programme>
-<programme start="20261226170000 +0000" stop="20261226173000 +0000" channel="TV25.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
 <programme start="20261226223000 +0000" stop="20261226230000 +0000" channel="TV25.mn@SD"><title lang="mn">Эфир. Эхлэл</title></programme>
 <programme start="20261226230000 +0000" stop="20261227000000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Дораэмон&quot; оак</title></programme>
 <programme start="20261227000000 +0000" stop="20261227021000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Шинэ жилийн шидэт учрал&quot;</title></programme>
@@ -973,31 +488,6 @@
 <programme start="20261227145000 +0000" stop="20261227155000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Хөршүүд&quot; оак 26-р анги</title></programme>
 <programme start="20261227155000 +0000" stop="20261227161000 +0000" channel="TV25.mn@SD"><title lang="mn">&quot;Гялбаа&quot; хөгжмийн хөтөлбөр</title></programme>
 <programme start="20261227161000 +0000" stop="20261227164000 +0000" channel="TV25.mn@SD"><title lang="mn">Эфир завсарлага</title></programme>
-<programme start="20261225220000 +0000" stop="20261225221500 +0000" channel="UBS.mn@SD"><title lang="mn">UBS эхлэл</title></programme>
-<programme start="20261225221500 +0000" stop="20261225230500 +0000" channel="UBS.mn@SD"><title lang="mn">21 НЬЮС орон нутгийн мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261225230500 +0000" stop="20261226000500 +0000" channel="UBS.mn@SD"><title lang="mn">СИТИ НЬЮС мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226000500 +0000" stop="20261226012500 +0000" channel="UBS.mn@SD"><title lang="mn">Сайн уу УЛААНБААТАР хөтөлбөр</title></programme>
-<programme start="20261226012500 +0000" stop="20261226023500 +0000" channel="UBS.mn@SD"><title lang="mn">Кофе юу? Цай юу?</title></programme>
-<programme start="20261226023500 +0000" stop="20261226025000 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Эксимос охин&quot; Хүүхэлдэйн кино /12/</title></programme>
-<programme start="20261226025000 +0000" stop="20261226025500 +0000" channel="UBS.mn@SD"><title lang="mn">Бизнес мэдээ</title></programme>
-<programme start="20261226025500 +0000" stop="20261226051500 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Өвлийн инээмсэглэл-2014&quot;</title></programme>
-<programme start="20261226051500 +0000" stop="20261226054500 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Амьдралаа өөрчил&quot;</title></programme>
-<programme start="20261226054500 +0000" stop="20261226055000 +0000" channel="UBS.mn@SD"><title lang="mn">EXIT зар сурталчилгаа</title></programme>
-<programme start="20261226055000 +0000" stop="20261226065000 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Москвагийн роман&quot; олон ангит кино /10/</title></programme>
-<programme start="20261226065000 +0000" stop="20261226081000 +0000" channel="UBS.mn@SD"><title lang="mn">Сайн уу УЛААНБААТАР хөтөлбөр</title></programme>
-<programme start="20261226081000 +0000" stop="20261226083000 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Эксимос охин&quot; Хүүхэлдэйн кино /13/</title></programme>
-<programme start="20261226083000 +0000" stop="20261226083500 +0000" channel="UBS.mn@SD"><title lang="mn">EXIT зар сурталчилгаа</title></programme>
-<programme start="20261226083500 +0000" stop="20261226095500 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Супер концерт-Мамма миа&quot;</title></programme>
-<programme start="20261226095500 +0000" stop="20261226100000 +0000" channel="UBS.mn@SD"><title lang="mn">Бизнес мэдээ</title></programme>
-<programme start="20261226100000 +0000" stop="20261226102000 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Яагаад спорт гэж&quot; Хүүхдийн нэвтрүүлэг</title></programme>
-<programme start="20261226102000 +0000" stop="20261226103000 +0000" channel="UBS.mn@SD"><title lang="mn">VIP CAR WASH үзүүлж байна</title></programme>
-<programme start="20261226103000 +0000" stop="20261226113000 +0000" channel="UBS.mn@SD"><title lang="mn">21 НЬЮС орон нутгийн мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226113000 +0000" stop="20261226123500 +0000" channel="UBS.mn@SD"><title lang="mn">СИТИ НЬЮС мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226123500 +0000" stop="20261226134000 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;Москвагийн роман&quot; олон ангит кино /11/</title></programme>
-<programme start="20261226134000 +0000" stop="20261226141000 +0000" channel="UBS.mn@SD"><title lang="mn">&quot;E-Movie&quot;</title></programme>
-<programme start="20261226141000 +0000" stop="20261226150500 +0000" channel="UBS.mn@SD"><title lang="mn">21 НЬЮС орон нутгийн мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226150500 +0000" stop="20261226160500 +0000" channel="UBS.mn@SD"><title lang="mn">СИТИ НЬЮС мэдээллийн хөтөлбөр</title></programme>
-<programme start="20261226160500 +0000" stop="20261226163500 +0000" channel="UBS.mn@SD"><title lang="mn">UBS завсарлага</title></programme>
 <programme start="20261226220000 +0000" stop="20261226221500 +0000" channel="UBS.mn@SD"><title lang="mn">UBS эхлэл</title></programme>
 <programme start="20261226221500 +0000" stop="20261226230500 +0000" channel="UBS.mn@SD"><title lang="mn">21 НЬЮС орон нутгийн мэдээллийн хөтөлбөр</title></programme>
 <programme start="20261226230500 +0000" stop="20261227000500 +0000" channel="UBS.mn@SD"><title lang="mn">СИТИ НЬЮС мэдээллийн хөтөлбөр</title></programme>
